@@ -826,6 +826,194 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
   </div>
 </section>
 
+<!-- GALERIA DE COMENTÁRIOS -->
+<style>
+.botica-feedback {
+    background: var(--papel);
+    padding: 48px 0;
+    overflow: hidden;
+}
+
+.botica-feedback .feedback-wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 18px;
+}
+
+.feedback-sub {
+    text-align: center;
+    color: var(--tinta-2);
+    font-size: 15px;
+    margin: 10px auto 24px;
+}
+
+.feedback-carousel {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 8px 0 20px;
+}
+
+.feedback-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.feedback-card {
+    flex: 0 0 86%;
+    max-width: 340px;
+    min-width: 0;
+    scroll-snap-align: center;
+    background: #fff;
+    border: 1px solid var(--perg-2);
+    border-radius: 16px;
+    padding: 10px;
+    box-shadow: 0 5px 14px rgba(59,34,14,.12);
+}
+
+.feedback-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    cursor: zoom-in;
+}
+
+.feedback-card figcaption {
+    font-size: 13px;
+    text-align: center;
+    color: #5c4f3a;
+    padding: 8px 4px;
+    font-weight: 600;
+}
+
+.feedback-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 8px;
+}
+
+.feedback-controls button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--ouro);
+    border-radius: 50%;
+    background: var(--mata);
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.feedback-controls span {
+    color: var(--tinta-2);
+    font-size: 13px;
+}
+
+@media (min-width: 700px) {
+    .feedback-card {
+        flex-basis: 32%;
+    }
+}
+</style>
+
+<section class="botica-feedback" id="depoimentos">
+    <div class="feedback-wrap">
+
+        <h2>Conversas e comentários ilustrativos</h2>
+
+        <p class="feedback-sub">
+            Exemplos fictícios gerados por IA.
+            Não representam avaliações reais de clientes.
+        </p>
+
+        
+<div class="feedback-carousel" id="feedbackCarousel">
+
+    <figure class="feedback-card">
+        <img src="assets/depoimento-01.png" loading="lazy" alt="Conversa ilustrativa 1">
+        <figcaption>Simulação ilustrativa</figcaption>
+    </figure>
+
+    <figure class="feedback-card">
+        <img src="assets/depoimento-02.png" loading="lazy" alt="Conversa ilustrativa 2">
+        <figcaption>Simulação ilustrativa</figcaption>
+    </figure>
+
+    <figure class="feedback-card">
+        <img src="assets/depoimento-03.png" loading="lazy" alt="Conversa ilustrativa 3">
+        <figcaption>Simulação ilustrativa</figcaption>
+    </figure>
+
+    <figure class="feedback-card">
+        <img src="assets/depoimento-04.png" loading="lazy" alt="Conversa ilustrativa 4">
+        <figcaption>Simulação ilustrativa</figcaption>
+    </figure>
+
+    <figure class="feedback-card">
+        <img src="assets/depoimento-05.png" loading="lazy" alt="Comentário ilustrativo 5">
+        <figcaption>Simulação ilustrativa</figcaption>
+    </figure>
+
+    <figure class="feedback-card">
+        <img src="assets/depoimento-06.png" loading="lazy" alt="Comentário ilustrativo 6">
+        <figcaption>Simulação ilustrativa</figcaption>
+    </figure>
+
+    <figure class="feedback-card">
+        <img src="assets/depoimento-07.png" loading="lazy" alt="Comentário ilustrativo 7">
+        <figcaption>Simulação ilustrativa</figcaption>
+    </figure>
+
+    <figure class="feedback-card">
+        <img src="assets/depoimento-08.png" loading="lazy" alt="Comentário ilustrativo 8">
+        <figcaption>Simulação ilustrativa</figcaption>
+    </figure>
+
+    <figure class="feedback-card">
+        <img src="assets/depoimento-10.png" loading="lazy" alt="Comentário ilustrativo 10">
+        <figcaption>Simulação ilustrativa</figcaption>
+    </figure>
+
+</div>
+
+        <div class="feedback-controls">
+            <button type="button"
+                aria-label="Imagem anterior"
+                onclick="moverFeedback(-1)">
+                &#8249;
+            </button>
+
+            <span>Deslize para ver mais</span>
+
+            <button type="button"
+                aria-label="Próxima imagem"
+                onclick="moverFeedback(1)">
+                &#8250;
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<script>
+function moverFeedback(direcao) {
+    const carousel = document.getElementById('feedbackCarousel');
+    const card = carousel.querySelector('.feedback-card');
+
+    if (card) {
+        carousel.scrollBy({
+            left: direcao * (card.offsetWidth + 14),
+            behavior: 'smooth'
+        });
+    }
+}
+</script>
+<!-- FIM DA GALERIA DE COMENTÁRIOS -->
+
 <!-- 12. OFERTA: tudo o que você recebe -->
 <section class="grao" id="oferta">
   <div class="wrap">
