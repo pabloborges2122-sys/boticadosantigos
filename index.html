@@ -826,6 +826,35 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
   </div>
 </section>
 
+<style>
+#depoimentos .feedback-carousel {
+    align-items: flex-start;
+}
+
+#depoimentos .feedback-card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: top center;
+}
+
+/* Recorte individual das imagens */
+#depoimentos .feedback-card:nth-child(1) img,
+#depoimentos .feedback-card:nth-child(2) img,
+#depoimentos .feedback-card:nth-child(3) img,
+#depoimentos .feedback-card:nth-child(4) img {
+    aspect-ratio: 4 / 5;
+    height: auto;
+}
+
+/* Comentários do Facebook */
+#depoimentos .feedback-card:nth-child(n+5) img {
+    max-height: 320px;
+    object-fit: cover;
+    object-position: top center;
+}
+</style>
+
 <!-- GALERIA DE COMENTÁRIOS -->
 <style>
 .botica-feedback {
