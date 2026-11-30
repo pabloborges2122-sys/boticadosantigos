@@ -249,21 +249,6 @@ h2{font-size:clamp(1.7rem,6vw,2.35rem);text-align:center;margin-bottom:12px;text
 .depois li{display:flex;gap:14px;align-items:flex-start;font-size:1rem;line-height:1.45}
 .depois .num{flex:0 0 32px;height:32px;border-radius:50%;background:var(--mata);color:var(--mel);display:grid;place-items:center;font-family:var(--serif);font-weight:700}
 
-/* DEPOIMENTOS: faixa pequena que corre sozinha; não dá para arrastar nem tocar */
-.depos{padding:40px 0;background:var(--papel);overflow:hidden}
-.depos h2{font-size:1.35rem;margin-bottom:18px}
-.depos-janela{overflow:hidden;pointer-events:none;user-select:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.depos-trilho{display:flex;width:max-content;will-change:transform}
-.depos-trilho .depo{margin-right:14px}
-.depo{flex:0 0 250px;background:#fff;border:1px solid var(--perg-2);border-radius:14px;padding:14px 16px}
-.depo-top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
-.depo-av{position:relative;flex:0 0 46px;width:46px;height:46px;border-radius:50%;overflow:hidden;background:var(--folha);color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.05rem;box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--ouro)}
-.depo-av img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.depo-av img:not(.ok){opacity:0}
-.depo-top b{display:block;font-size:.92rem;line-height:1.2}
-.depo-top small{display:block;font-size:.76rem;color:#6b6152;line-height:1.3}
-.depo-top i{font-style:normal;color:#e0a100;font-size:.8rem;letter-spacing:1px}
-.depo p{font-size:.9rem;line-height:1.4;color:var(--tinta)}
 
 /* PARA QUEM É */
 .para-quem{list-style:none;max-width:32em;margin:0 auto 26px;display:grid;gap:14px}
@@ -531,14 +516,6 @@ footer a{color:#d4c79f}
 .aviso-usos .ic{width:22px;height:22px;color:var(--ouro);margin-top:1px}
 .aviso-usos b{color:var(--tinta)}
 @media (min-width:700px){.usos{grid-template-columns:1fr 1fr}}
-/* depoimentos em print */
-.prints-sec{background:var(--papel);overflow:hidden}
-.prints-trilho{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.prints-trilho::-webkit-scrollbar{display:none}
-.prints-trilho img{flex:0 0 72%;max-width:280px;scroll-snap-align:center;border-radius:16px;border:1px solid var(--perg-2);box-shadow:0 18px 34px -20px rgba(59,34,14,.55);background:#fff;object-fit:contain}
-.prints-dica{text-align:center;font-size:.88rem;color:var(--tinta-2);margin-top:4px}
-@media (min-width:700px){.prints-trilho{justify-content:center}.prints-trilho img{flex-basis:240px}}
-
 /* carta do Seu Antônio: retrato tipo foto de álbum + carta em papel */
 .carta-sec{background:linear-gradient(180deg,var(--papel) 0%,#f1e3c0 100%)}
 .carta-sec h2{margin-bottom:26px}
@@ -718,12 +695,6 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
       <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
     </div>
   </div>
-</section>
-
-<!-- 6. DEPOIMENTOS (aparece sozinho quando você preencher DEPOIMENTOS lá embaixo) -->
-<section class="depos" id="depoimentos" hidden>
-  <div class="wrap"><h2>Quem já montou a sua botica</h2></div>
-  <div class="depos-janela"><div class="depos-trilho" id="deposTrilho"></div></div>
 </section>
 
 <!-- 7. O QUE ACONTECE DEPOIS -->
@@ -910,16 +881,6 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
   </div>
 </section>
 
-<!-- 13b. DEPOIMENTOS EM PRINT/FOTO (fica escondido até você preencher PRINTS lá embaixo) -->
-<section class="prints-sec" id="prints" hidden>
-  <div class="wrap">
-    <h2>Veja o que o pessoal está falando</h2>
-    <p class="intro">Mensagens de quem já montou a sua botica.</p>
-  </div>
-  <div class="prints-trilho" id="printsTrilho"></div>
-  <p class="prints-dica">Arraste para o lado para ver mais →</p>
-</section>
-
 <!-- 14. PARA QUEM É / NÃO É -->
 <section class="grao">
   <div class="wrap">
@@ -1008,43 +969,6 @@ const CONFIG = {
   suporte: "",  // ex.: "contato@seudominio.com.br" — vazio esconde a linha de suporte no rodapé
 };
 
-/* ==========================================================================
-   DEPOIMENTOS — PREENCHA AQUI SÓ COM DEPOIMENTOS REAIS DE QUEM COMPROU
-   Escreva sempre entre aspas "". Espaço com nome ou texto vazio não aparece.
-   Se todos ficarem vazios, a seção inteira fica escondida.
-   - foto → nome do arquivo na pasta assets/depoimentos/ (ou "" para a inicial)
-   ========================================================================== */
-const DEPOIMENTOS = [
-  { nome: "Sueli Martins", idade: "54", cidade: "Jatais", foto: "depoimento-01", texto: "Olá" },
-  { nome: "", idade: "", cidade: "", foto: "", texto: "" },
-  { nome: "", idade: "", cidade: "", foto: "", texto: "" },
-];
-/* ===================== FIM DOS DEPOIMENTOS ===================== */
-
-/* ==========================================================================
-   DEPOIMENTOS EM PRINT/FOTO — SÓ PRINTS REAIS, COM AUTORIZAÇÃO DE QUEM MANDOU
-   1. Salve as imagens na pasta assets/depoimentos/ (ex.: print-1.jpg)
-   2. Escreva o nome do arquivo entre aspas abaixo. Vazio não aparece.
-   Se todos ficarem vazios, a seção inteira fica escondida.
-   Dica: apague ou borre o número de telefone e a foto de quem mandou.
-   ========================================================================== */
-const PRINTS = [
-  "depoimento-01",
-  "depoimento-02",
-  "depoimento-03",
-  "depoimento-04",
-  "depoimento-05",
-  "depoimento-06",
-  "depoimento-07",
-  "depoimento-08",
-  "depoimento-09",
-  "depoimento-10",
-];
-/* ===================== FIM DOS PRINTS ===================== */
-CONFIG.depoimentos = DEPOIMENTOS
-  .filter(d => String(d.nome || '').trim() && String(d.texto || '').trim())
-  .map(d => ({ ...d, foto: d.foto && !d.foto.includes('/') ? 'assets/depoimentos/' + d.foto : d.foto }));
-
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const num = v => parseFloat(String(v).replace('.', '').replace(',', '.'));
@@ -1070,50 +994,6 @@ const track = (ev, data) => {
 $$('[data-checkout]').forEach(a => a.addEventListener('click', e => {
   track('InitiateCheckout', { value: num(CONFIG.precos[a.dataset.checkout]), currency: 'BRL', content_name: a.dataset.checkout });
 }));
-
-// Depoimentos (faixa que corre sozinha)
-if (CONFIG.depoimentos.length) {
-  const card = d => {
-    const el = document.createElement('div'); el.className = 'depo';
-    el.innerHTML = '<div class="depo-top"><span class="depo-av"></span><div><b></b><small></small><i>★★★★★</i></div></div><p></p>';
-    const av = el.querySelector('.depo-av');
-    if (d.foto) { const img = new Image(); img.src = d.foto; img.alt = ''; img.onload = () => img.classList.add('ok'); img.onerror = () => { av.textContent = d.nome.trim()[0]; }; av.appendChild(img); }
-    else av.textContent = d.nome.trim()[0];
-    el.querySelector('b').textContent = d.nome;
-    const info = [String(d.idade || '').trim() ? String(d.idade).trim().replace(/\s*anos$/i, '') + ' anos' : '', String(d.cidade || '').trim()].filter(Boolean).join(' · ');
-    const sm = el.querySelector('small'); if (info) sm.textContent = info; else sm.remove();
-    el.querySelector('p').textContent = d.texto;
-    return el;
-  };
-  const trilho = $('#deposTrilho'), janela = trilho.parentElement;
-  $('#depoimentos').hidden = false;
-  let anim;
-  const montar = () => {
-    if (anim) anim.cancel(); trilho.textContent = '';
-    CONFIG.depoimentos.forEach(d => trilho.appendChild(card(d)));
-    const volta = trilho.scrollWidth; if (!volta) return;
-    const copias = Math.ceil(janela.clientWidth / volta) + 1;
-    for (let i = 0; i < copias; i++) CONFIG.depoimentos.forEach(d => trilho.appendChild(card(d)));
-    if (calmo || !trilho.animate) return;
-    anim = trilho.animate([{ transform: 'translate3d(0,0,0)' }, { transform: `translate3d(${-volta}px,0,0)` }], { duration: volta / 20 * 1000, iterations: Infinity, easing: 'linear' });
-  };
-  montar();
-  let larg = innerWidth; addEventListener('resize', () => { if (innerWidth !== larg) { larg = innerWidth; montar(); } });
-}
-
-// Depoimentos em print (carrossel de arrastar; some se nenhuma imagem carregar)
-(function () {
-  const lista = PRINTS.map(f => String(f || '').trim()).filter(Boolean).map(f => f.includes('/') ? f : 'assets/depoimentos/' + f);
-  if (!lista.length) return;
-  const sec = $('#prints'), trilho = $('#printsTrilho');
-  let vivos = lista.length;
-  lista.forEach(src => {
-    const img = new Image(); img.src = src; img.alt = 'Depoimento de cliente'; img.loading = 'lazy'; img.decoding = 'async';
-    img.onerror = () => { img.remove(); if (--vivos === 0) sec.hidden = true; };
-    trilho.appendChild(img);
-  });
-  sec.hidden = false;
-})();
 
 // Suporte no rodapé
 if (CONFIG.suporte) { const sup = $('#suporte'), a = sup.querySelector('a'); a.href = 'mailto:' + CONFIG.suporte; a.textContent = CONFIG.suporte; sup.hidden = false; }
