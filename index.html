@@ -543,6 +543,25 @@ footer a{color:#d4c79f}
 .sub-destaque{display:inline-block;font-weight:700;color:var(--mel);font-size:1rem;margin:0 auto 4px}
 .hero .sub-destaque+.capa-box{margin-top:16px}
 .hero .acao+.cards-prova{margin-top:26px}
+/* Topo reforçado: a oferta inteira aparece para quem só vê o topo */
+.hero .aspas{font-size:clamp(1.85rem,7.6vw,2.7rem)}
+.hero .quem{margin-bottom:10px}
+.hero .sub-topo{margin-bottom:6px}
+.hero .sub-topo+.capa-box{margin-top:14px}
+.hero .capa-box:has(.mockup){max-width:320px}
+.recebe{max-width:440px;margin:26px auto 22px;text-align:left;background:rgba(255,255,255,.06);border:1px solid rgba(226,199,132,.3);border-radius:16px;padding:18px 16px 16px}
+.recebe-tit{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:#fbf2da;text-align:center;margin:0 0 12px}
+.recebe-item{display:flex;gap:12px;align-items:flex-start;font-size:.97rem;line-height:1.4;color:#e3d6ae;margin:0 0 10px}
+.recebe-item i{font-style:normal;font-size:1.35rem;flex:none;line-height:1.1}
+.recebe-item b{color:#fbf2da}
+.recebe-capas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 14px}
+.recebe-capas figure{margin:0;text-align:center}
+.recebe-capas img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:5px;box-shadow:0 8px 16px -8px rgba(0,0,0,.7)}
+.recebe-capas figcaption{font-size:.68rem;line-height:1.2;color:#d9cca4;margin-top:5px}
+.recebe-preco{text-align:center;margin:12px 0 0;padding-top:12px;border-top:1px dashed rgba(226,199,132,.35);color:#e3d6ae;font-size:1rem}
+.recebe-preco b{color:var(--mel);font-size:1.3rem}
+.hero .selos-conf{color:#d9cca4;margin-top:14px}
+.hero .selos-conf .ic{color:var(--mel)}
 </style>
 <script>
 /* Foto da etapa ainda não colocada em assets/etapas/: some no site no ar; aparece como espaço tracejado só quando a página é aberta no seu computador. */
@@ -598,8 +617,7 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
     <span class="etiqueta">Do caderno do Seu Antônio</span>
     <p class="aspas">“Minha avó tinha um armário só de vidrinhos. <em>Hoje eu te ensino a montar o seu.</em>”</p>
     <p class="quem">— Seu Antônio</p>
-    <p class="sub sub-topo">Descubra o passo a passo para transformar plantas comuns — muitas que você já tem no quintal — em <b>gotinhas concentradas (tinturas) que duram 1 ano</b> no armário. Uns 10 minutos de preparo por vidrinho, com a medida certa de cada um.</p>
-    <p class="sub-destaque">Mais prático do que ferver chá todo dia.</p>
+    <p class="sub sub-topo">Plantas comuns, muitas do seu quintal, viram <b>gotinhas (tinturas) que duram 1 ano</b> no armário. Uns 10 minutos por vidrinho, com a medida certa.</p>
     <div class="capa-box">
       <img class="mockup" src="assets/hero-mockup.jpg" alt="O livro A Botica dos Antigos impresso e no celular, com vidrinhos de tintura" width="1000" height="1000" fetchpriority="high" onerror="this.outerHTML=document.getElementById('capaCss').innerHTML">
     </div>
@@ -607,14 +625,22 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
       <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero a Botica por <span class="nw">R$ <span data-preco="completo">37,00</span></span><small>acesso na hora, no e-mail</small></a>
       <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
     </div>
-    <div class="cards-prova">
-      <div><i>📖</i><span><b>31 tinturas e garrafadas</b> com a medida certa de cada uma</span></div>
-      <div><i>⚠️</i><span><b>Os cuidados de cada vidrinho:</b> quem pode e quem não pode tomar</span></div>
-      <div><i>🍯</i><span><b>Versão sem álcool</b> de cada vidrinho, para quem não pode beber</span></div>
+    <div class="recebe">
+      <p class="recebe-tit">O que chega no seu e-mail</p>
+      <div class="recebe-item"><i>📖</i><span><b>O livro: 31 tinturas e garrafadas</b>, cada uma com a medida certa e quem não pode tomar</span></div>
+      <div class="recebe-item"><i>🎁</i><span><b>+ 4 presentes</b>, incluindo a versão sem álcool de cada vidrinho</span></div>
+      <div class="recebe-capas">
+        <figure><img src="assets/presente-1.jpg" alt="" width="450" height="600" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Farmacinha Sem Álcool</figcaption></figure>
+        <figure><img src="assets/presente-2.jpg" alt="" width="450" height="600" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Do Quintal pro Vidrinho</figcaption></figure>
+        <figure><img src="assets/presente-3.jpg" alt="" width="450" height="600" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Vidrinhos de Presente</figcaption></figure>
+        <figure><img src="assets/presente-4.jpg" alt="" width="450" height="600" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Não Jogue Fora</figcaption></figure>
+      </div>
+      <div class="recebe-item"><i>📱</i><span><b>Na hora, no seu e-mail.</b> Abre no celular e dá para imprimir</span></div>
+      <p class="recebe-preco">Tudo por <b>R$ <span data-preco="completo">37,00</span></b> · pagamento único</p>
     </div>
     <div class="acao">
       <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero minha botica em casa<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
-      <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
+      <div class="selos-conf"><span><svg class="ic"><use href="#i-cadeado"/></svg>Compra segura</span><span><svg class="ic"><use href="#i-escudo"/></svg>Garantia de 7 dias</span><span><svg class="ic"><use href="#i-celular"/></svg>Acesso vitalício</span></div>
     </div>
   </div>
 </header>
