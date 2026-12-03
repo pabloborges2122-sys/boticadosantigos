@@ -9,6 +9,22 @@
 <link rel="preload" as="image" href="assets/imagem-topo-head.jpg">
 <!-- Sem animação de entrada: a página inteira aparece de uma vez (antes as seções ficavam invisíveis até rolar) -->
 
+<!-- Filtro de erro do navegador do Facebook/Instagram no Android: o app injeta um código próprio que chama postMessage
+     numa ponte nativa já fechada. O erro não vem desta página; aqui ele é descartado antes de chegar ao Clarity.
+     Fica antes do pixel e do Clarity de propósito (o primeiro ouvinte registrado roda primeiro). -->
+<script>
+(function(){
+  var ruido = /postMessage|Java object is gone|webkit\.messageHandlers/i;
+  window.addEventListener('error', function(e){
+    if (ruido.test((e && e.message) || '')) { e.preventDefault(); e.stopImmediatePropagation(); }
+  }, true);
+  window.addEventListener('unhandledrejection', function(e){
+    var r = e && e.reason, m = (r && (r.message || r)) || '';
+    if (ruido.test(String(m))) { e.preventDefault(); e.stopImmediatePropagation(); }
+  }, true);
+})();
+</script>
+
 <!-- Meta Pixel Code (pixel da Botica) -->
 <script>
 !function(f,b,e,v,n,t,s)
