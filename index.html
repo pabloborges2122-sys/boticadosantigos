@@ -565,6 +565,8 @@ footer a{color:#d4c79f}
 .hero .sub-topo{margin-bottom:6px}
 .hero .sub-topo+.capa-box{margin-top:14px}
 .hero .capa-box:has(.mockup){max-width:320px}
+/* A imagem do topo leva ao checkout: era o ponto mais tocado no mapa do Clarity (04/12) e não fazia nada */
+.capa-link{display:block;-webkit-tap-highlight-color:transparent}
 .recebe{max-width:440px;margin:26px auto 22px;text-align:left;background:rgba(255,255,255,.06);border:1px solid rgba(226,199,132,.3);border-radius:16px;padding:18px 16px 16px}
 .recebe-tit{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:#fbf2da;text-align:center;margin:0 0 12px}
 .recebe-item{display:flex;gap:12px;align-items:flex-start;font-size:.97rem;line-height:1.4;color:#e3d6ae;margin:0 0 10px}
@@ -636,7 +638,7 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
     <p class="sub sub-topo">O passo a passo definitivo para <b>transformar plantas comuns em tinturas concentradas.</b> Fáceis de preparar, com validade de 1 ano no armário e custo de menos de R$ 10 por frasco.
 </p>
     <div class="capa-box">
-      <img class="mockup" src="assets/imagem-topo-head.jpg" alt="O livro A Botica dos Antigos ao lado de um vidro de gengibre em tintura dourada" width="800" height="864" fetchpriority="high" onerror="this.outerHTML=document.getElementById('capaCss').innerHTML">
+      <a class="capa-link" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" aria-label="Quero a Botica dos Antigos por R$ 37,00"><img class="mockup" src="assets/imagem-topo-head.jpg" alt="O livro A Botica dos Antigos ao lado de um vidro de gengibre em tintura dourada" width="800" height="864" fetchpriority="high" onerror="this.outerHTML=document.getElementById('capaCss').innerHTML"></a>
     </div>
     <div class="acao">
       <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero a Botica por <span class="nw">R$ <span data-preco="completo">37,00</span></span><small>acesso na hora, no e-mail</small></a>
