@@ -71,7 +71,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
   --ease:cubic-bezier(.22,.8,.24,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:58px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);font-size:18px;line-height:1.6;color:var(--tinta);background:var(--perg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
@@ -567,6 +567,22 @@ footer a{color:#d4c79f}
 .hero .capa-box:has(.mockup){max-width:320px}
 /* A imagem do topo leva ao checkout: era o ponto mais tocado no mapa do Clarity (04/12) e não fazia nada */
 .capa-link{display:block;-webkit-tap-highlight-color:transparent}
+/* 05/12: sem a barra do Seu Antônio e sem a etiqueta, o topo respira e a imagem cresce um pouco */
+.hero{padding-top:26px}
+.hero .capa-box:has(.mockup){max-width:340px}
+/* 05/12: as 3 razões do vidrinho mais enxutas (mesmo texto, cards menores) */
+.porque{border-radius:14px;margin-bottom:14px}
+.porque>img{aspect-ratio:16/9}
+.porque>div:last-child{padding:14px 16px 16px}
+.porque h3{font-size:1.1rem;margin-bottom:6px}
+.porque p{font-size:.9rem;line-height:1.5}
+.porque-topo{flex-direction:row;justify-content:center;gap:10px;padding:12px 14px}
+.porque-topo .ic{width:26px;height:26px;margin-bottom:0}
+.porque-topo b{font-size:1.5rem;white-space:nowrap}
+.porque-topo span{font-size:.84rem;line-height:1.25;text-align:left;max-width:9.5em}
+.porque .regra-card{gap:8px;padding:12px 12px 0}
+.porque .regra-card div{padding:8px 4px;border-radius:12px;font-size:.76rem}
+.porque .regra-card b{font-size:1.35rem}
 .recebe{max-width:440px;margin:26px auto 22px;text-align:left;background:rgba(255,255,255,.06);border:1px solid rgba(226,199,132,.3);border-radius:16px;padding:18px 16px 16px}
 .recebe-tit{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:#fbf2da;text-align:center;margin:0 0 12px}
 .recebe-item{display:flex;gap:12px;align-items:flex-start;font-size:.97rem;line-height:1.4;color:#e3d6ae;margin:0 0 10px}
@@ -621,18 +637,11 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
 </svg>
 
-<!-- 1. PERFIL -->
-<div class="perfil">
-  <img src="assets/avatar-antonio-alpendre.jpg" alt="" width="38" height="38" onerror="this.remove()">
-  <div><b>A Botica dos Antigos</b><small>com o Seu Antônio</small></div>
-</div>
-
 <template id="capaCss"><div class="capa-css"><div class="v">🏺</div><small>A Botica</small><b>dos Antigos</b><span>31 tinturas e garrafadas</span></div></template>
 
 <!-- 2. HERO -->
 <header class="hero grao" id="topo">
   <div class="wrap">
-    <span class="etiqueta">Do caderno do Seu Antônio</span>
     <p class="aspas">“O segredo que me fez parar de correr pra farmácia toda semana. <em>Hoje eu preparo minha própria farmacinha natural direto do meu quintal!</em>”</p>
   
     <p class="sub sub-topo">O passo a passo definitivo para <b>transformar plantas comuns em tinturas concentradas.</b> Fáceis de preparar, com validade de 1 ano no armário e custo de menos de R$ 10 por frasco.
