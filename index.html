@@ -596,6 +596,38 @@ footer a{color:#d4c79f}
 .recebe-preco b{color:var(--mel);font-size:1.3rem}
 .hero .selos-conf{color:#d9cca4;margin-top:14px}
 .hero .selos-conf .ic{color:var(--mel)}
+/* 06/12 (CRO): headline diz o que é o produto; linha da oferta; microcopy padrão dos botões */
+.hero h1.aspas{font-size:clamp(1.7rem,7.4vw,2.55rem);line-height:1.12;max-width:15em;margin:0 auto 10px}
+.hero h1.aspas em{display:block}
+.hero .sub-topo{max-width:26em;font-size:1rem;line-height:1.45}
+.hero .sub-topo b{font-weight:600}
+.oferta-linha{font-size:.86rem;font-weight:800;letter-spacing:.04em;color:var(--mel);margin:8px auto 0}
+.oferta-linha i,.micro-cta i{font-style:normal;opacity:.6;margin:0 3px}
+.oferta-linha span{white-space:nowrap}
+@media (max-width:340px){.oferta-linha{font-size:.78rem;letter-spacing:.02em}.oferta-linha i{margin:0 1px}}
+/* telas baixas (iPhone SE e afins): imagem um pouco menor para o primeiro botão aparecer sem rolar muito */
+@media (max-width:767px) and (max-height:700px){.hero{padding-top:18px}.hero .capa-box:has(.mockup){max-width:235px}}
+.hero .sub-topo+.oferta-linha+.capa-box{margin-top:12px}
+.hero .btn small b{font-weight:800}
+.micro-cta{margin-top:11px;font-size:.84rem;color:var(--tinta-2);text-align:center;line-height:1.4}
+.hero .micro-cta,.escuro .micro-cta{color:#e3d6ae}
+/* demonstração logo depois do topo: compacta */
+.demo{padding:44px 0 40px}
+.demo h2{margin-bottom:8px}
+.demo .intro{margin-bottom:18px;font-size:1rem}
+.demo .trilho{padding-bottom:16px}
+/* barra fixa de compra: só no celular, discreta, respeita a área segura do iPhone */
+.barra-fixa{display:none}
+@media (max-width:767px){
+  .barra-fixa{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:80;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--mata-2);border-top:1px solid rgba(226,199,132,.35);box-shadow:0 -10px 24px -12px rgba(0,0,0,.55);transform:translateY(110%);visibility:hidden;transition:transform .28s var(--ease),visibility 0s .28s}
+  .barra-fixa.on{transform:none;visibility:visible;transition:transform .28s var(--ease),visibility 0s}
+  .barra-preco{flex:none;line-height:1.1;color:#d4c79f}
+  .barra-preco b{display:block;font-family:var(--serif);font-size:1.3rem;color:#fbf2da;white-space:nowrap}
+  .barra-preco small{display:block;font-size:.68rem;line-height:1.25;margin-top:2px}
+  .barra-fixa .btn{flex:1;width:auto;min-height:50px;padding:8px 12px;font-size:.84rem;line-height:1.2;border-radius:12px;box-shadow:0 3px 0 #b67812}
+  .barra-fixa .btn::after{display:none}
+  footer{padding-bottom:calc(34px + 74px + env(safe-area-inset-bottom))}
+}
 </style>
 <script>
 /* Foto da etapa ainda não colocada em assets/etapas/: some no site no ar; aparece como espaço tracejado só quando a página é aberta no seu computador. */
@@ -642,16 +674,15 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
 <!-- 2. HERO -->
 <header class="hero grao" id="topo">
   <div class="wrap">
-    <p class="aspas">“O segredo que me fez parar de correr pra farmácia toda semana. <em>Hoje eu preparo minha própria farmacinha natural direto do meu quintal!</em>”</p>
-  
-    <p class="sub sub-topo">O passo a passo definitivo para <b>transformar plantas comuns em tinturas concentradas.</b> Fáceis de preparar, com validade de 1 ano no armário e custo de menos de R$ 10 por frasco.
-</p>
+    <h1 class="aspas">Transforme as plantas do seu quintal em <em>31 tinturas e garrafadas dos antigos</em></h1>
+    <p class="sub sub-topo">Com o guia do Seu Antônio, você aprende a preparar seus próprios vidrinhos: <b>ingredientes fáceis de achar, a medida certa, o passo a passo</b> e os cuidados de cada receita.</p>
+    <p class="oferta-linha"><span>31 receitas</span> <i>•</i> <span>4 presentes</span> <i>•</i> <span>acesso imediato</span></p>
     <div class="capa-box">
-      <a class="capa-link" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" aria-label="Quero a Botica dos Antigos por R$ 37,00"><img class="mockup" src="assets/imagem-topo-head.jpg" alt="O livro A Botica dos Antigos ao lado de um vidro de gengibre em tintura dourada" width="800" height="864" fetchpriority="high" onerror="this.outerHTML=document.getElementById('capaCss').innerHTML"></a>
+      <a class="capa-link" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="imagem-topo" aria-label="Quero a Botica dos Antigos por R$ 37,00"><img class="mockup" src="assets/imagem-topo-head.jpg" alt="O livro A Botica dos Antigos ao lado de um vidro de gengibre em tintura dourada" width="800" height="864" fetchpriority="high" onerror="this.outerHTML=document.getElementById('capaCss').innerHTML"></a>
     </div>
     <div class="acao">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero a Botica por <span class="nw">R$ <span data-preco="completo">37,00</span></span><small>acesso na hora, no e-mail</small></a>
-      <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
+      <a class="btn" id="cta-topo" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="topo">Quero minha Botica completa<small>por <b class="nw">R$ <span data-preco="completo">37,00</span></b> com os 4 presentes</small></a>
+      <p class="micro-cta">Pagamento único <i>•</i> Acesso imediato <i>•</i> Garantia de 7 dias</p>
     </div>
     <div class="recebe">
       <p class="recebe-tit">O que chega no seu e-mail</p>
@@ -667,11 +698,31 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
       <p class="recebe-preco">Tudo por <b>R$ <span data-preco="completo">37,00</span></b> · pagamento único</p>
     </div>
     <div class="acao">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero minha botica em casa<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="topo-2">Quero acessar as 31 receitas<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
       <div class="selos-conf"><span><svg class="ic"><use href="#i-cadeado"/></svg>Compra segura</span><span><svg class="ic"><use href="#i-escudo"/></svg>Garantia de 7 dias</span><span><svg class="ic"><use href="#i-celular"/></svg>Acesso vitalício</span></div>
     </div>
   </div>
 </header>
+
+<!-- 2b. POR DENTRO (prints reais do livro): veio de baixo para logo depois da oferta do topo -->
+<section class="dentro demo grao" id="por-dentro">
+  <div class="wrap">
+    <h2>Veja por dentro da Botica dos Antigos</h2>
+    <p class="intro">Mais do que um livro de receitas: um guia organizado para você consultar seus preparos direto pelo celular.</p>
+    <div class="trilho" id="trilho">
+      <div class="tela"><div class="celular"><img src="assets/dentro-1.jpg" alt="Capa do livro no celular" width="480" height="985" loading="lazy"></div><p><b>Abre no celular</b>Sem baixar nada, direto do e-mail.</p></div>
+      <div class="tela"><div class="celular"><img src="assets/dentro-2.jpg" alt="Atalhos Quando bate" width="480" height="985" loading="lazy"></div><p><b>Ache pelo que sente</b>Toque em “não consigo dormir” e vá direto.</p></div>
+      <div class="tela"><div class="celular"><img src="assets/dentro-3.jpg" alt="Receita aberta com aviso de cuidado" width="480" height="985" loading="lazy"></div><p><b>Avisa o que é perigoso para você</b>Marque seus remédios e o livro destaca em amarelo.</p></div>
+      <div class="tela"><div class="celular"><img src="assets/dentro-4.jpg" alt="Meus vidrinhos com datas" width="480" height="985" loading="lazy"></div><p><b>Lembra o dia de coar</b>E o dia em que o vidrinho vence.</p></div>
+      <div class="tela"><div class="celular"><img src="assets/dentro-5.jpg" alt="Rótulos para imprimir" width="480" height="985" loading="lazy"></div><p><b>Rótulos prontos</b>Imprima, recorte e cole nos vidros.</p></div>
+    </div>
+    <div class="pontos" id="pontos" aria-hidden="true"></div>
+    <div class="acao" style="margin-top:26px">
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="demo">Quero acessar as 31 receitas<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
+      <p class="micro-cta">Pagamento único <i>•</i> Acesso imediato <i>•</i> Garantia de 7 dias</p>
+    </div>
+  </div>
+</section>
 
 <!-- 3. TRÊS GANHOS -->
 <section class="ganhos-sec" style="background:var(--papel)">
@@ -685,9 +736,9 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
 </section>
 
 <!-- 4. FAIXA DE GARANTIA QUE CORRE -->
-<div class="marquee" aria-label="Garantia de 7 dias: faça o seu primeiro vidrinho ou seu dinheiro de volta">
+<div class="marquee" aria-label="Garantia incondicional de 7 dias: não gostou, seu dinheiro de volta">
   <div class="marquee-trilho" aria-hidden="true">
-    <span>GARANTIA DE 7 DIAS: FAÇA O SEU PRIMEIRO VIDRINHO OU SEU DINHEIRO DE VOLTA ●</span><span>GARANTIA DE 7 DIAS: FAÇA O SEU PRIMEIRO VIDRINHO OU SEU DINHEIRO DE VOLTA ●</span><span>GARANTIA DE 7 DIAS: FAÇA O SEU PRIMEIRO VIDRINHO OU SEU DINHEIRO DE VOLTA ●</span><span>GARANTIA DE 7 DIAS: FAÇA O SEU PRIMEIRO VIDRINHO OU SEU DINHEIRO DE VOLTA ●</span>
+    <span>GARANTIA INCONDICIONAL DE 7 DIAS: NÃO GOSTOU, SEU DINHEIRO DE VOLTA ●</span><span>GARANTIA INCONDICIONAL DE 7 DIAS: NÃO GOSTOU, SEU DINHEIRO DE VOLTA ●</span><span>GARANTIA INCONDICIONAL DE 7 DIAS: NÃO GOSTOU, SEU DINHEIRO DE VOLTA ●</span><span>GARANTIA INCONDICIONAL DE 7 DIAS: NÃO GOSTOU, SEU DINHEIRO DE VOLTA ●</span>
   </div>
 </div>
 
@@ -727,7 +778,7 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
     </article>
 
     <div class="acao rv">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero aprender a fazer meus vidrinhos<small>R$ <span data-preco="completo">37,00</span>, acesso na hora</small></a>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="razoes">Quero minha Botica completa<small>R$ <span data-preco="completo">37,00</span>, acesso na hora</small></a>
       <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
     </div>
   </div>
@@ -753,7 +804,7 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
     </div>
     <div class="aviso-usos rv"><svg class="ic"><use href="#i-escudo"/></svg><p>São usos da tradição popular, para o conforto do dia a dia. <b>Não tratam doença e não substituem o remédio do médico.</b> Dor forte, febre, ou incômodo que não passa ou que sempre volta: procure o médico. E cada vidrinho do livro diz quem não pode usar.</p></div>
     <div class="acao rv" style="margin-top:30px">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero os vidrinhos da vó<small>R$ <span data-preco="completo">37,00</span>, acesso na hora</small></a>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="usos">Quero acessar as 31 receitas<small>R$ <span data-preco="completo">37,00</span>, acesso na hora</small></a>
       <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
     </div>
   </div>
@@ -769,82 +820,46 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
       <li class="rv"><small>🏡 Em 1 a 2 meses</small><h3>A botica montada, e a família percebe.</h3><p>Almoço pesado? Tem o vidrinho amargo. Perna cansada no fim do dia? Tem a fricção de alecrim. Você vira a pessoa da família que sabe o que fazer, como a vó era. E cada vidrinho dura 1 ano.</p><figure class="etapa-foto"><img src="assets/etapas/etapa-3.jpg" width="1000" height="750" alt="A botica montada, e a família percebe." loading="lazy" onerror="fotoEtapaFalta(this,3)"></figure></li>
     </ol>
     <div class="acao rv">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Começar minha botica hoje<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="etapas">Quero minha Botica completa<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
       <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
     </div>
   </div>
 </section>
 
-<!-- 8. COMPARATIVO -->
-<section class="grao">
-  <div class="wrap">
-    <h2 class="rv">O vidrinho é o jeito mais prático de ter a erva sempre à mão</h2>
-    <div class="compara rv">
-      <div class="cmp-cab"><span></span><b>🏺 Vidrinho</b><b>🍵 Chá</b><b>🍾 Garrafada de feira</b></div>
-      <div class="cmp-linha"><span>Dura quanto tempo</span><em class="sim">1 ano</em><em class="nao">Algumas horas</em><em class="ta">Não diz</em></div>
-      <div class="cmp-linha"><span>Tempo no dia a dia</span><em class="sim">10 segundos</em><em class="nao">15 min de preparo</em><em class="sim">Rápido</em></div>
-      <div class="cmp-linha"><span>Você sabe o que tem dentro</span><em class="sim">Fez com as próprias mãos</em><em class="sim">Sim</em><em class="nao">Não tem rótulo</em></div>
-      <div class="cmp-linha"><span>A medida certa</span><em class="sim">Escrita no livro</em><em class="ta">No olho</em><em class="nao">Ninguém diz</em></div>
-      <div class="cmp-linha"><span>Avisa quem não pode tomar</span><em class="sim">Em cada vidrinho</em><em class="ta">Depende</em><em class="nao">Promete curar tudo</em></div>
-    </div>
-    <p class="intro rv" style="margin:22px auto 0;font-size:.95rem">O chá da vó continua bom. O vidrinho é para ter a erva pronta no dia em que não dá tempo de ferver.</p>
-  </div>
-</section>
-
-<!-- 9. A HISTÓRIA: O SABER QUE ESTÁ SUMINDO -->
+<!-- 9. A HISTÓRIA: O SABER QUE ESTÁ SUMINDO (06/12: enxuta; o comparativo que repetia as 3 razões saiu) -->
 <section style="background:var(--papel)">
   <div class="wrap historia">
     <h2 class="rv">O armário de vidrinhos da vó está sumindo em uma geração.</h2>
-    <p class="destaque rv">Sua avó sabia. Sua bisavó sabia.</p>
-    <p class="rv">Elas olhavam o quintal e sabiam qual folha ia para o vidro, qual raiz ia de molho na cachaça, qual álcool era de passar e qual era de pingar no copo. Ninguém anotava: passava de mãe para filha, na cozinha.</p>
-    <p class="rv">Quem cresceu perto dos mais velhos ainda guarda estas lembranças:</p>
+    <p class="rv">Sua avó olhava o quintal e sabia qual folha ia para o vidro, qual raiz ia de molho na cachaça, qual álcool era de passar e qual era de pingar no copo. Ninguém anotava: passava de mãe para filha, na cozinha.</p>
     <ul class="lembra rv">
       <li><svg class="ic"><use href="#i-gota"/></svg><span>O vidrinho amargo que aparecia depois do almoço de domingo, umas gotas num copo d'água e pronto.</span></li>
-      <li><svg class="ic"><use href="#i-gota"/></svg><span>O álcool de arnica que a vó passava na pancada.</span></li>
       <li><svg class="ic"><use href="#i-gota"/></svg><span>A fricção de álcool de alecrim nas pernas cansadas, no fim do dia.</span></li>
       <li><svg class="ic"><use href="#i-gota"/></svg><span>O papelzinho escrito a lápis colado em cada vidro, para ninguém confundir.</span></li>
     </ul>
-    <p class="destaque rv">Até que, em uma geração, isso sumiu. E o que sobrou foi:</p>
+    <p class="destaque rv">O que sobrou foi:</p>
     <ul class="xlist rv">
       <li class="x">Garrafada de feira sem rótulo, sem dizer o que tem dentro, prometendo curar de tudo;</li>
       <li class="x">Receita solta na internet mandando usar álcool de farmácia, que <b>não é de beber</b>;</li>
       <li class="x">E você, com um pé de alecrim na janela, sem saber a medida.</li>
     </ul>
-    <p class="rv">Não é culpa sua. Ninguém anotou a medida. E é aí que mora o perigo: erva errada, na medida errada, para a pessoa errada. É assim que gente bem-intencionada se arrisca achando que está se cuidando.</p>
-    <p class="destaque rv">Existem só dois caminhos:</p>
-    <ul class="xlist rv">
-      <li class="x">Continuar no improviso, com receita solta e garrafada sem rótulo;</li>
-      <li class="v">Ou recuperar o costume do jeito certo: com a medida escrita e os cuidados de cada vidrinho.</li>
-    </ul>
+    <p class="rv">Não é culpa sua: ninguém anotou a medida. A Botica recupera o costume do jeito certo, com a medida escrita e os cuidados de cada vidrinho.</p>
     <div class="acao rv">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero recuperar esse costume<small>R$ <span data-preco="completo">37,00</span>, acesso na hora</small></a>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="historia">Quero minha Botica completa<small>R$ <span data-preco="completo">37,00</span>, acesso na hora</small></a>
       <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
     </div>
   </div>
 </section>
 
-<!-- 10. AMOSTRA: POR DENTRO + SUMÁRIO + CUIDADOS -->
-<section class="dentro grao">
+<!-- 10. AMOSTRA: SUMÁRIO + CUIDADOS (o carrossel de prints subiu para logo depois do topo) -->
+<section class="grao">
   <div class="wrap">
     <h2 class="rv">Veja uma pequena amostra do que tem na Botica</h2>
-    <p class="intro rv">Não é um PDF qualquer: é um livro que funciona no celular, feito para quem não tem paciência com letra miúda.</p>
-    <div class="trilho rv" id="trilho">
-      <div class="tela"><div class="celular"><img src="assets/dentro-1.jpg" alt="Capa do livro no celular" loading="lazy"></div><p><b>Abre no celular</b>Sem baixar nada, direto do e-mail.</p></div>
-      <div class="tela"><div class="celular"><img src="assets/dentro-2.jpg" alt="Atalhos Quando bate" loading="lazy"></div><p><b>Ache pelo que sente</b>Toque em “não consigo dormir” e vá direto.</p></div>
-      <div class="tela"><div class="celular"><img src="assets/dentro-3.jpg" alt="Receita aberta com aviso de cuidado" loading="lazy"></div><p><b>Avisa o que é perigoso para você</b>Marque seus remédios e o livro destaca em amarelo.</p></div>
-      <div class="tela"><div class="celular"><img src="assets/dentro-4.jpg" alt="Meus vidrinhos com datas" loading="lazy"></div><p><b>Lembra o dia de coar</b>E o dia em que o vidrinho vence.</p></div>
-      <div class="tela"><div class="celular"><img src="assets/dentro-5.jpg" alt="Rótulos para imprimir" loading="lazy"></div><p><b>Rótulos prontos</b>Imprima, recorte e cole nos vidros.</p></div>
-    </div>
-    <div class="pontos" id="pontos" aria-hidden="true"></div>
 
     <ul class="amostra rv">
-      <li><b>A regra de ouro:</b> 1 para 5, 15 dias, 1 ano. Aprendeu o primeiro vidrinho, sabe fazer todos.</li>
-      <li><b>O álcool certo:</b> qual comprar, e por que o de farmácia, o de limpeza e o em gel nunca servem.</li>
       <li><b>Como tomar:</b> quantas gotas, em quanta água e quantas vezes, escrito em cada vidrinho.</li>
       <li><b>O amargo de domingo:</b> boldo, carqueja, espinheira-santa e os outros vidrinhos da digestão.</li>
       <li><b>Os vidrinhos da calma:</b> camomila, melissa, maracujá, capim-santo e mulungu, para o fim do dia.</li>
       <li><b>Os de passar:</b> arnica, alecrim e erva-baleeira, com o “não beber” bem marcado no rótulo.</li>
-      <li><b>As garrafadas, do jeito seguro:</b> e por que fugir da garrafada de feira sem rótulo.</li>
     </ul>
 
     <div class="sumario rv">
@@ -870,7 +885,7 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
     <p class="intro rv" style="margin:22px auto 30px;font-size:.95rem">Tudo aqui é tradição popular: anda junto com o que o médico receitou, nunca no lugar.</p>
 
     <div class="acao rv">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero aprender tudo isso<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="amostra">Quero acessar as 31 receitas<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
       <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
     </div>
   </div>
@@ -1014,7 +1029,7 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
 <section class="botica-feedback" id="depoimentos">
     <div class="feedback-wrap">
 
-        <h2>Veja oque falam da Botica.</h2>
+        <h2>Veja o que falam da Botica.</h2>
 
         <p class="feedback-sub">
             Quem adquiriu e já está fazendo as tinturas.
@@ -1121,7 +1136,7 @@ function moverFeedback(direcao) {
       <p class="stack-hoje">Hoje você leva tudo por apenas</p>
       <p class="preco"><sup>R$</sup><span data-preco="completo">37,00</span></p>
       <p class="unico">pagamento único · <b>acesso imediato no e-mail</b></p>
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero a Botica completa agora<small>com os 4 presentes</small></a>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="oferta">Quero minha Botica completa<small>com os 4 presentes</small></a>
       <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
       <div class="selos-conf"><span><svg class="ic"><use href="#i-cadeado"/></svg>Compra 100% segura</span><span><svg class="ic"><use href="#i-escudo"/></svg>Garantia de 7 dias</span><span><svg class="ic"><use href="#i-celular"/></svg>Acesso vitalício</span></div>
     </div>
@@ -1189,7 +1204,7 @@ function moverFeedback(direcao) {
     </figure>
     <div class="carta-papel rv">
       <p class="capitular">Eu cresci vendo minha avó encher o armário de vidrinhos. Cada um com seu papelzinho escrito a lápis, cada um com a sua hora de usar.</p>
-      <p>Hoje muita gente da minha idade lembra desse armário, mas ninguém anotou a medida. E o que eu vejo por aí me preocupa: garrafada sem rótulo prometendo curar de tudo, receita mandando usar álcool de farmácia, tintura com álcool sendo dada para criança.</p>
+      <p>Hoje o que eu vejo por aí me preocupa: tintura com álcool sendo dada para criança, gente misturando erva com remédio sem saber.</p>
       <blockquote>“Eu juntei neste livro o jeito certo de fazer: a erva, a medida, os dias de molho, como tomar e, principalmente, quem não pode.”</blockquote>
       <p>Para cada vidrinho com álcool, tem a versão sem álcool. E em todo vidrinho eu escrevo com todas as letras: não é remédio de médico. É o costume dos antigos, devolvido para dentro da sua casa.</p>
       <p class="assina"><span>Seu Antônio</span><small>do Manual dos Antigos</small></p>
@@ -1214,15 +1229,14 @@ function moverFeedback(direcao) {
 <section class="escuro grao final">
   <div class="wrap">
     <h2>Daqui a 15 dias, o seu primeiro vidrinho pode estar pronto.</h2>
-    <p class="intro">Um almoço pesado. Uma perna cansada no fim do dia. Um presente de Natal que você queria fazer com as mãos.</p>
-    <p class="intro">Você pode continuar como sempre: procurando receita solta na internet, sem saber a medida. Ou abrir o armário, pegar o vidrinho âmbar que você mesmo preparou e cuidar de quem você ama, como a vó fazia.</p>
-    <p class="intro"><b style="color:#fbf2da">O costume é o mesmo. A escolha é sua. E hoje custa menos que uma pizza.</b></p>
+    <p class="intro">Um almoço pesado. Uma perna cansada no fim do dia. Você abre o armário, pega o vidrinho âmbar que você mesmo preparou e cuida de quem você ama, como a vó fazia.</p>
+    <p class="intro"><b style="color:#fbf2da">E hoje custa menos que uma pizza.</b></p>
     <div class="preco-final">
       <p class="preco"><sup>R$</sup><span data-preco="completo">37,00</span></p>
       <p class="unico">pagamento único · acesso na hora</p>
     </div>
     <div class="acao">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo">Quero fazer meus vidrinhos<small>com os 4 presentes</small></a>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="final">Quero minha Botica completa<small>com os 4 presentes</small></a>
       <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
     </div>
   </div>
@@ -1236,6 +1250,12 @@ function moverFeedback(direcao) {
     <p id="suporte" hidden>Dúvidas antes de comprar? Escreva para <a href="#"></a></p>
   </div>
 </footer>
+
+<!-- BARRA FIXA DE COMPRA (só no celular): aparece depois que o primeiro botão sai da tela e some quando outro botão de compra está à vista -->
+<div class="barra-fixa" id="barraFixa" aria-hidden="true">
+  <div class="barra-preco"><b>R$ <span data-preco="completo">37,00</span></b><small>pagamento único<br>acesso imediato</small></div>
+  <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="fixo" tabindex="-1">Quero minha Botica completa</a>
+</div>
 
 <script>
 /* ===== CONFIGURAÇÃO: troque aqui preços, links do checkout e e-mail de suporte ===== */
@@ -1272,6 +1292,36 @@ const track = (ev, data) => {
 $$('[data-checkout]').forEach(a => a.addEventListener('click', e => {
   track('InitiateCheckout', { value: num(CONFIG.precos[a.dataset.checkout]), currency: 'BRL', content_name: a.dataset.checkout });
 }));
+
+// Clique em cada botão vira um evento no Clarity (cta_topo, cta_fixo, cta_final...). Não vai para o Meta: o InitiateCheckout continua só o de cima.
+$$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (window.clarity) clarity('event', 'cta_' + a.dataset.cta); } catch (e) {} }));
+
+// Barra fixa de compra (celular): aparece depois que o primeiro botão sai por cima da tela,
+// some quando algum botão de compra está bem à vista ou quando chega no rodapé
+(function () {
+  const barra = $('#barraFixa'), topo = $('#cta-topo'), rodape = $('footer');
+  if (!barra || !topo || !('IntersectionObserver' in window)) return;
+  const link = barra.querySelector('a'), mq = matchMedia('(max-width: 767px)');
+  const vistos = new Set(); let noRodape = false, pedido = false;
+  const atualizar = () => {
+    pedido = false;
+    const passou = topo.getBoundingClientRect().bottom < 0;  // medido na hora: vale também para saltos rápidos de rolagem
+    const mostrar = mq.matches && passou && vistos.size === 0 && !noRodape;
+    barra.classList.toggle('on', mostrar);
+    barra.setAttribute('aria-hidden', mostrar ? 'false' : 'true');
+    link.tabIndex = mostrar ? 0 : -1;
+  };
+  const io = new IntersectionObserver(ents => {
+    ents.forEach(en => {
+      if (en.target === rodape) { noRodape = en.isIntersecting; return; }
+      if (en.intersectionRatio >= .6) vistos.add(en.target); else vistos.delete(en.target);
+    });
+    atualizar();
+  }, { threshold: [0, .6] });
+  addEventListener('scroll', () => { if (!pedido) { pedido = true; requestAnimationFrame(atualizar); } }, { passive: true });
+  $$('.acao .btn[data-checkout]').forEach(b => io.observe(b)); io.observe(rodape);
+  if (mq.addEventListener) mq.addEventListener('change', atualizar); else if (mq.addListener) mq.addListener(atualizar);
+})();
 
 // Suporte no rodapé
 if (CONFIG.suporte) { const sup = $('#suporte'), a = sup.querySelector('a'); a.href = 'mailto:' + CONFIG.suporte; a.textContent = CONFIG.suporte; sup.hidden = false; }
