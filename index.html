@@ -6,7 +6,7 @@
 <title>A Botica dos Antigos | 31 tinturas e garrafadas com a medida certa</title>
 <meta name="description" content="31 tinturas e garrafadas dos antigos, com a medida certa e os cuidados de cada vidrinho. Livro digital no celular, com versão sem álcool e 4 presentes.">
 <meta name="theme-color" content="#2e1a0b">
-<link rel="preload" as="image" href="assets/imagem-topo-head-v2.jpg">
+<link rel="preload" as="image" href="assets/imagem-topo-head-v3.jpg">
 <!-- Sem animação de entrada: a página inteira aparece de uma vez (antes as seções ficavam invisíveis até rolar) -->
 
 <!-- Filtro de erro do navegador do Facebook/Instagram no Android: o app injeta um código próprio que chama postMessage
@@ -605,11 +605,11 @@ footer a{color:#d4c79f}
 .oferta-linha i,.micro-cta i{font-style:normal;opacity:.6;margin:0 3px}
 .oferta-linha span{white-space:nowrap}
 @media (max-width:340px){.oferta-linha{font-size:.78rem;letter-spacing:.02em}.oferta-linha i{margin:0 1px}}
-/* telas baixas (iPhone SE e afins): imagem um pouco menor para o primeiro botão aparecer sem rolar muito */
 /* 06/12: imagem nova do topo é quadrada (livro + celular + 4 presentes): ocupa a largura toda para os textos dela ficarem legíveis */
-.hero .capa-box:has(.mockup){max-width:420px}
+.hero .capa-box:has(.mockup){max-width:540px}
 .hero .capa-box img.mockup{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
-@media (max-width:767px) and (max-height:700px){.hero{padding-top:18px}.hero .capa-box:has(.mockup){max-width:235px}}
+/* 06/12: no celular a imagem vai de ponta a ponta da tela (sem encolher em tela baixa) para os textos dela ficarem legíveis */
+@media (max-width:767px){.hero .capa-box:has(.mockup){max-width:none;margin-left:-10px;margin-right:-10px}.hero .capa-box img.mockup{border-radius:0;box-shadow:0 18px 34px -18px rgba(0,0,0,.8)}}
 .hero .sub-topo+.oferta-linha+.capa-box{margin-top:12px}
 .hero .btn small b{font-weight:800}
 .micro-cta{margin-top:11px;font-size:.84rem;color:var(--tinta-2);text-align:center;line-height:1.4}
@@ -680,7 +680,7 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
     <h1 class="aspas">Transforme as plantas do seu quintal em <em>31 tinturas e garrafadas dos antigos</em></h1>
     <p class="sub sub-topo">Com o guia do Seu Antônio, você aprende a preparar seus próprios vidrinhos: <b>ingredientes fáceis de achar, a medida certa, o passo a passo</b> e os cuidados de cada receita.</p>
     <div class="capa-box">
-      <a class="capa-link" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="imagem-topo" aria-label="Quero a Botica dos Antigos por R$ 37,00"><img class="mockup" src="assets/imagem-topo-head-v2.jpg" alt="O livro A Botica dos Antigos com o Seu Antônio na capa, o livro aberto no celular e os 4 presentes: Farmacinha Sem Álcool, Do Quintal pro Vidrinho, Vidrinhos de Presente e Não Jogue Fora" width="900" height="900" fetchpriority="high" onerror="this.outerHTML=document.getElementById('capaCss').innerHTML"></a>
+      <a class="capa-link" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="imagem-topo" aria-label="Quero a Botica dos Antigos por R$ 37,00"><img class="mockup" src="assets/imagem-topo-head-v3.jpg" alt="O livro A Botica dos Antigos com o Seu Antônio na capa, o livro aberto no celular e os 4 presentes: Farmacinha Sem Álcool, Do Quintal pro Vidrinho, Vidrinhos de Presente e Não Jogue Fora" width="1200" height="1200" fetchpriority="high" onerror="this.outerHTML=document.getElementById('capaCss').innerHTML"></a>
     </div>
     <div class="acao">
       <a class="btn" id="cta-topo" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="topo">Quero minha Botica completa<small>por <b class="nw">R$ <span data-preco="completo">37,00</span></b> com os 4 presentes</small></a>
