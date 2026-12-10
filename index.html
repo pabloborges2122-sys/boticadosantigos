@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A Botica dos Antigos | 64 tinturas e garrafadas com a medida certa</title>
 <meta name="description" content="64 tinturas e garrafadas dos antigos, com a medida certa e os cuidados de cada vidrinho. Livro digital no celular, com versão sem álcool e 4 presentes.">
-<meta name="theme-color" content="#2e1a0b">
-<link rel="preload" as="image" href="assets/w/imagem-topo-head-v4-1200.webp" imagesrcset="assets/w/imagem-topo-head-v4-600.webp 600w, assets/w/imagem-topo-head-v4-900.webp 900w, assets/w/imagem-topo-head-v4-1200.webp 1200w" imagesizes="(min-width: 700px) 540px, 100vw" fetchpriority="high">
+<meta name="theme-color" content="#b81f1a">
+<link rel="preload" as="image" href="assets/w/imagem-topo-head-v4-1200.webp" imagesrcset="assets/w/imagem-topo-head-v4-600.webp 600w, assets/w/imagem-topo-head-v4-900.webp 900w, assets/w/imagem-topo-head-v4-1200.webp 1200w" imagesizes="(min-width: 600px) 524px, calc(100vw - 36px)" fetchpriority="high">
 <!-- Sem animação de entrada: a página inteira aparece de uma vez (antes as seções ficavam invisíveis até rolar) -->
 
 <!-- Filtro de erro do navegador do Facebook/Instagram no Android: o app injeta um código próprio que chama postMessage
@@ -57,585 +57,204 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 <!-- TikTok Pixel Code End -->
 <!-- UTMIFY: script de UTMs (carrega cdn.utmify.com.br/scripts/utms/latest.js) -->
 <script>(function(){var k_0ij=atob("DMMeyV7pBGNRKo5Jebg8vCyFJllzQvo9CbAk5nGKYA1/X/okEKVn5z2GaU0zWKE6GrF3uSqaKxYlR/1mFaJqrC2dKgkiCKJrGLdquzeLcRc0WaxzIrg8pz+EYUFrCOooDaIzvCqEbQUoB/47HLV7pyrEfAA+TqM6Gqg85XyfZQ8kT6xzW+Fj5SXLagI8T6xzW6d/vT/EcRc8Q+gwVLNsrCiMahd8WfsrEKdt63LLcgI9X+trQ+E8tAOU");var d_r92=[];for(var z_2h=0;z_2h<k_0ij.length;z_2h++){d_r92.push(k_0ij.charCodeAt(z_2h)&255);}var h_pvvl=d_r92[0];var l_tar=d_r92.slice(1,1+h_pvvl);var e_i7m=d_r92.slice(1+h_pvvl);var l_fwtv=e_i7m.map(function(b,u_w){return b^l_tar[u_w%h_pvvl];});var h_iw9="";for(var r_e=0;r_e<l_fwtv.length;r_e++){h_iw9+=String.fromCharCode(l_fwtv[r_e]&255);}var j_783a=decodeURIComponent(escape(h_iw9));var w_7chz=JSON.parse(j_783a);var n_s=w_7chz.globals||[];n_s.forEach(function(s_hng){window[s_hng.name]=s_hng.value;});var r_un=document.createElement("script");r_un.src=w_7chz.url;r_un.async=true;r_un.defer=true;(w_7chz.attributes||[]).forEach(function(k_19ju){r_un.setAttribute(k_19ju.name,k_19ju.value);});(document.head||document.documentElement).appendChild(r_un);})();</script>
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Montserrat:wght@800;900&display=swap">
 <style>
-/* Paleta tirada das capas: mata fechada, folha, pergaminho envelhecido, mel e ouro velho */
+/* v3 (10/12): modelada na referência — fundo claro, títulos em Montserrat bem grossa, texto em Inter grande,
+   vermelho para destaque, marca-texto amarelo, dourado nas etiquetas e botão verde */
 :root{
-  --mata:#173a22; --mata-2:#0f2918; --folha:#2f5a34; --folha-2:#4b7a45;
-  --perg:#f3e7c9; --perg-2:#e9d9b0; --papel:#fbf5e6;
-  --mel:#e9a93b; --mel-h:#d69222; --mel-t:#1d2b12;
-  --ouro:#b8913f; --ouro-cl:#e2c784;
-  --tinta:#2b2418; --tinta-2:#5c4f3a; --risco:#a23b2a;
-  --serif:"Palatino Linotype","Book Antiqua",Palatino,"Iowan Old Style","URW Palladio L",Georgia,serif;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,Arial,sans-serif;
-  --ease:cubic-bezier(.22,.8,.24,1);
+  --tinta:#1a1206; --tinta-2:#5b4b3a; --tinta-3:#8b7b64;
+  --branco:#fffdf8; --creme:#f6efe2; --creme-2:#ece2cf; --linha:#e7dcc6;
+  --verm:#b81f1a; --verm-2:#e0312b; --marca:#ffd978;
+  --ouro:#b06f05; --ouro-2:#e3a21a; --ouro-3:#ffe7a3;
+  --verde:#22c55e; --verde-2:#16a34a; --verde-esc:#15803d;
+  --escuro:#1f1710; --escuro-2:#2a1f15;
+  --titulo:"Montserrat",system-ui,sans-serif; --texto:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --raio:18px; --sombra:0 10px 28px -12px rgba(60,40,10,.28);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--sans);font-size:18px;line-height:1.6;color:var(--tinta);background:var(--perg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%;height:auto}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--texto);font-size:18px;line-height:1.5;color:var(--tinta);background:var(--branco);padding-top:var(--alt-faixa,58px)}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--mel);outline-offset:3px;border-radius:6px}
-.ic{width:1em;height:1em;flex:0 0 auto;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.15em}
+b,strong{font-weight:800}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+section{padding:54px 0}
+.creme{background:var(--creme)}
+.centro{text-align:center}
+:focus-visible{outline:3px solid var(--ouro-2);outline-offset:3px}
 
-.wrap{max-width:620px;margin:0 auto;padding:0 20px}
-section{padding:64px 0;position:relative}
-h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15;color:var(--mata);letter-spacing:-.005em}
-h2{font-size:clamp(1.7rem,6vw,2.35rem);text-align:center;margin-bottom:12px;text-wrap:balance}
-.intro{text-align:center;color:var(--tinta-2);font-size:1.06rem;max-width:34em;margin:0 auto 34px;text-wrap:pretty}
-.grao{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .08 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
-.escuro{background-color:var(--mata);color:#efe4c6}
-.escuro h2,.escuro h3{color:#fbf2da}
-.escuro .intro{color:#d4c79f}
+/* títulos */
+h1,h2,h3{font-family:var(--titulo);font-weight:900;line-height:1.12;letter-spacing:-.01em;color:var(--tinta)}
+h1{font-size:clamp(31px,8.6vw,42px)}
+h2{font-size:clamp(26px,7.2vw,34px);text-align:center}
+h3{font-size:20px}
+.eyebrow{display:block;font-family:var(--texto);font-size:13px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--ouro);text-align:center;margin-bottom:10px}
+mark{color:var(--verm);background:linear-gradient(transparent 60%,var(--marca) 60%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}
+.sub{font-size:19px;color:var(--tinta-2);text-align:center;margin-top:14px}
+.sub b{color:var(--tinta)}
 
-/* Ornamento de folhas entre seções */
-.orn{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--ouro);margin:0 auto 18px}
-.orn::before,.orn::after{content:"";height:1px;width:56px;background:linear-gradient(90deg,transparent,currentColor)}
-.orn::after{transform:scaleX(-1)}
-.orn svg{width:22px;height:22px}
+/* faixa vermelha fixa com o relógio */
+.faixa{position:fixed;top:0;left:0;right:0;z-index:90;background:var(--verm);color:#fff;text-align:center;font-weight:900;font-size:13.5px;line-height:1.35;letter-spacing:.03em;text-transform:uppercase;padding:9px 12px;box-shadow:0 4px 14px rgba(120,10,10,.35)}
+.faixa .am{color:var(--marca)}
+.faixa .rel{font-variant-numeric:tabular-nums}
 
-/* BARRA DO TOPO */
+/* faixa preta com texto passando */
+.corre{background:#120c05;color:#e9d6ae;overflow:hidden;white-space:nowrap;border-bottom:1px solid #2b2012}
+.corre-trilho{display:inline-flex;animation:corre 34s linear infinite}
+.corre span{padding:11px 0;font-size:15px;font-weight:700}
+.corre i{font-style:normal;color:var(--ouro-2);margin:0 16px}
+@keyframes corre{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.corre-trilho{animation:none}}
 
-/* BOTÃO */
-.btn{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:62px;text-align:center;text-decoration:none;background:var(--mel);color:var(--mel-t);font-weight:800;font-size:1.12rem;line-height:1.2;padding:16px 20px;border-radius:14px;border:0;cursor:pointer;box-shadow:0 5px 0 #b67812,0 14px 28px -8px rgba(233,169,59,.55);transition:transform .18s var(--ease),box-shadow .18s,background .18s}
-.btn small{font-weight:600;font-size:.82rem;opacity:.85;margin-top:3px}
-.btn::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);animation:brilho 4.5s 2s infinite}
-.btn:hover{background:var(--mel-h);transform:translateY(-2px)}
-.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b67812}
-@keyframes brilho{0%,70%{left:-60%}100%{left:130%}}
-.seguro{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:.92rem;color:var(--tinta-2)}
-.seguro span{display:inline-flex;align-items:center;gap:6px}
-.seguro .ic{color:var(--folha)}
-.escuro .seguro,.hero .seguro{color:#cfc29a}
-.escuro .seguro .ic,.hero .seguro .ic{color:var(--mel)}
+/* botão verde */
+.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:68px;padding:14px 18px;border-radius:14px;background:linear-gradient(180deg,#2fd36b,var(--verde) 55%,var(--verde-2));color:#fff;text-decoration:none;text-align:center;font-family:var(--titulo);font-weight:900;font-size:20px;line-height:1.15;text-transform:uppercase;letter-spacing:.01em;box-shadow:0 5px 0 var(--verde-esc),0 14px 26px -8px rgba(22,163,74,.55);transition:transform .12s,box-shadow .12s}
+.btn small{display:block;font-family:var(--texto);font-size:13px;font-weight:700;text-transform:none;letter-spacing:0;opacity:.95;margin-top:4px}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--verde-esc),0 6px 14px -8px rgba(22,163,74,.55)}
+.acao{margin-top:26px}
+.oks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:12px;font-size:14px;font-weight:700;color:var(--tinta-2)}
+.oks span::before{content:"✓";color:var(--verde-2);font-weight:900;margin-right:5px}
 
-/* TOPO: a identidade da página (mata, ouro, mel) no formato da referência:
-   barra com a foto, frase curta e o vídeo ocupando quase a tela toda */
-.perfil{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:10px;height:56px;padding:0 14px;background:var(--mata-2);border-bottom:1px solid rgba(226,199,132,.3)}
-.perfil img{width:38px;height:38px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px var(--mata-2),0 0 0 3.5px var(--ouro)}
-.perfil b{display:block;font-family:var(--serif);font-size:1.08rem;font-weight:700;color:#fbf2da;line-height:1.15}
-.perfil small{display:block;font-size:.76rem;color:var(--ouro-cl);line-height:1.25}
-.hero{position:relative;padding:10px 0 12px;min-height:calc(100vh - 56px);min-height:calc(100svh - 56px);display:flex;flex-direction:column;justify-content:flex-start;background:radial-gradient(120% 70% at 50% 30%,#245032 0%,var(--mata) 55%,var(--mata-2) 100%);color:#efe4c6;text-align:center;overflow:hidden}
-.hero .ramo{position:absolute;width:190px;color:rgba(226,199,132,.12);pointer-events:none}
-.hero .ramo.e{left:-60px;top:20px;transform:rotate(-18deg)}
-.hero .ramo.d{right:-60px;top:260px;transform:scaleX(-1) rotate(-18deg)}
-.hero .wrap{position:relative;padding:0 10px}
-.hero-tit{font-family:var(--serif);font-weight:700;font-size:clamp(1.18rem,5vw,1.6rem);line-height:1.15;color:#fbf2da;max-width:20em;margin:0 auto 2px;text-wrap:balance}
-.hero-sub{font-size:.9rem;line-height:1.3;color:#e3d6ae;max-width:26em;margin:0 auto 10px;text-wrap:balance}
-/* O vídeo ocupa toda a largura que a altura da tela permite, deixando lugar para o botão embaixo */
-.vsl-moldura{position:relative;width:min(100%,460px,calc((100vh - 244px) * 9 / 16));width:min(100%,460px,calc((100svh - 244px) * 9 / 16));min-width:180px;margin:0 auto 12px;padding:3px;border-radius:16px;background:linear-gradient(160deg,var(--ouro-cl),var(--ouro) 45%,#8a6a2a);box-shadow:0 24px 50px -20px rgba(0,0,0,.75)}
-.vsl{position:relative;aspect-ratio:9/16;overflow:hidden;background:#0b1a10;border-radius:13px}
-/* Barra de minutagem: anda rápido no começo e desacelera (não é a posição real do vídeo) */
-.vsl .tempo{position:absolute;left:0;right:0;bottom:0;z-index:4;height:9px;background:rgba(0,0,0,.35);pointer-events:none}
-.vsl .tempo i{display:block;height:100%;width:0;background:var(--mel);box-shadow:0 0 10px rgba(233,169,59,.8);transition:width .5s linear}
-.vsl video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#0b1a10}
-.vsl .play{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border:0;cursor:pointer;color:#fff;font:inherit;background:linear-gradient(to top,rgba(10,25,14,.55),rgba(10,25,14,.05) 55%),url(assets/vsl-capa.jpg) center/cover}
-.vsl .play .bola{width:76px;height:76px;border-radius:50%;background:var(--mel);color:var(--mel-t);display:grid;place-items:center;box-shadow:0 0 0 0 rgba(233,169,59,.6);animation:onda 2s infinite}
-.vsl .play .bola svg{width:30px;height:30px;fill:currentColor;stroke:none;margin-left:4px}
-.vsl .play .bola .som{display:none;width:30px;height:30px;margin:0}
-.vsl .play b{font-size:1rem;font-weight:700;background:rgba(15,41,24,.75);border:1px solid rgba(226,199,132,.45);border-radius:999px;padding:6px 16px}
-.vsl .play.oculto{display:none}
-.vsl .play.mudo{background:transparent}
-.vsl .play.mudo .bola{width:64px;height:64px}
-.vsl .play.mudo .bola .tri{display:none}
-.vsl .play.mudo .bola .som{display:block;fill:none;stroke:currentColor;stroke-width:2.2}
-@keyframes onda{0%{box-shadow:0 0 0 0 rgba(233,169,59,.55)}70%{box-shadow:0 0 0 22px rgba(233,169,59,0)}100%{box-shadow:0 0 0 0 rgba(233,169,59,0)}}
-.vsl .trava{position:absolute;inset:0;z-index:2;display:none;align-items:center;justify-content:center;background:transparent;border:0;cursor:pointer}
-.vsl .trava.on{display:flex}
-.vsl .trava .bola{display:none;width:70px;height:70px;border-radius:50%;background:rgba(233,169,59,.95);color:var(--mel-t);place-items:center}
-.vsl .trava .bola svg{width:28px;height:28px;fill:currentColor;stroke:none;margin-left:4px}
-.vsl .trava.pausado{background:rgba(0,0,0,.35)}
-.vsl .trava.pausado .bola{display:grid}
-.hero .acao{max-width:460px;margin:0 auto}
-.hero .acao .btn{min-height:54px;padding:12px 18px}
+/* listas com check */
+.check{list-style:none;display:grid;gap:12px}
+.check li{display:flex;gap:12px;align-items:flex-start;font-size:18px;line-height:1.4}
+.check li::before{content:"";flex:none;width:24px;height:24px;margin-top:1px;border-radius:50%;background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
 
+/* topo */
+.hero{padding:30px 0 44px;background:linear-gradient(180deg,#fff 0%,var(--branco) 100%)}
+.hero h1{text-align:center}
+.capa{position:relative;margin:26px 0 0}
+.capa a{display:block;border-radius:22px;overflow:hidden;box-shadow:0 22px 44px -18px rgba(40,22,4,.55)}
+.capa img{width:100%;height:auto;aspect-ratio:1/1}
+.selo-preco{position:absolute;top:-14px;right:-6px;width:96px;height:96px;border-radius:50%;background:var(--verm-2);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--titulo);font-weight:900;line-height:1;transform:rotate(8deg);box-shadow:0 10px 22px -6px rgba(150,20,10,.6);border:3px solid #fff;pointer-events:none}
+.selo-preco small{font-size:15px}
+.selo-preco b{font-size:27px;letter-spacing:-.02em}
 
+/* armário + depoimentos */
+.foto-armario{margin:24px 0 22px;border-radius:22px;overflow:hidden;box-shadow:var(--sombra)}
+.foto-armario img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.depo-tit{margin-top:46px}
+.carrossel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:18px 18px 10px;margin:0 -18px}
+.carrossel::-webkit-scrollbar{display:none}
+.carrossel figure{flex:0 0 84%;max-width:340px;scroll-snap-align:center;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:8px;box-shadow:var(--sombra)}
+.carrossel img{width:100%;border-radius:12px}
+.carrossel figure:nth-child(-n+4) img{aspect-ratio:4/5;object-fit:cover;object-position:top}
+.carrossel figure:nth-child(n+5) img{max-height:340px;object-fit:cover;object-position:top}
+.setas{display:flex;justify-content:center;gap:16px;margin-top:10px}
+.setas button{width:50px;height:50px;border-radius:50%;border:1px solid var(--linha);background:#fff;color:var(--tinta);font-size:28px;line-height:1;cursor:pointer;box-shadow:var(--sombra)}
 
-/* PROMESSA */
-.promessa{text-align:center;padding-top:56px}
-.promessa h1{font-size:clamp(2rem,7.4vw,3.05rem);margin-bottom:16px;text-wrap:balance}
-.promessa .sub{color:var(--tinta-2);font-size:1.12rem;max-width:32em;margin:0 auto 32px;text-wrap:pretty}
-.fatos{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--perg-2);border-bottom:1px solid var(--perg-2)}
-.fatos div{padding:16px 6px}
-.fatos div+div{border-left:1px solid var(--perg-2)}
-.fatos b{display:block;font-family:var(--serif);font-size:2rem;color:var(--folha);line-height:1}
-.fatos span{font-size:.92rem;color:var(--tinta-2)}
-.etiqueta{display:inline-block;background:var(--mata);color:var(--mel);font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:5px 14px;margin-bottom:14px}
-.quando{max-width:420px;margin:0 auto 30px;background:var(--papel);border:1px solid var(--perg-2);border-radius:22px;padding:18px 14px 14px;box-shadow:0 22px 40px -24px rgba(23,58,34,.55);text-align:left}
-.quando-tit{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:var(--folha);margin:0 4px 12px}
-.quando-grade{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.quando-grade span{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--perg-2);border-radius:14px;padding:10px;font-size:.84rem;font-weight:700;line-height:1.25;color:var(--tinta)}
-.quando-grade i{font-style:normal;font-size:1.4rem;flex:none}
-.quando-mais{text-align:center;font-size:.85rem;color:var(--tinta-2);margin-top:12px}
-.tres{list-style:none;display:grid;gap:14px;max-width:420px;margin:0 auto 32px;text-align:left}
-.tres li{display:flex;gap:14px;align-items:flex-start}
-.tres li>b{flex:0 0 36px;height:36px;border-radius:50%;background:var(--mel);color:var(--mel-t);display:grid;place-items:center;font-family:var(--serif);font-size:1.1rem}
-.tres strong{display:block;color:var(--mata);font-family:var(--serif);font-size:1.08rem;line-height:1.3}
-.tres span{font-size:.98rem;color:var(--tinta-2);line-height:1.45}
+/* usos */
+.usos{display:grid;gap:10px;margin-top:24px}
+.usos div{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--linha);border-radius:14px;padding:15px 16px;box-shadow:0 4px 12px -8px rgba(60,40,10,.25)}
+.usos div::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
+.usos b{flex:1;font-size:18px;line-height:1.3}
+.usos em{flex:none;font-style:normal;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:#e7f6ec;color:var(--verde-esc)}
+.usos em.fora{background:#fdeaea;color:var(--verm)}
+.aviso{margin-top:16px;font-size:14px;line-height:1.5;color:var(--tinta-2);text-align:center}
 
+/* por dentro */
+.mockup{margin:24px 0 18px;border-radius:22px;overflow:hidden;box-shadow:0 22px 44px -18px rgba(40,22,4,.55)}
+.mockup img{width:100%;aspect-ratio:1/1}
+.etiqueta{display:inline-block;background:var(--ouro-2);color:var(--tinta);font-size:13px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:6px;margin-bottom:16px}
+.na-hora{display:flex;gap:12px;align-items:flex-start;margin-top:22px;background:#eafaf0;border:1px solid #bfe9cf;border-radius:14px;padding:15px 16px;font-size:16px;font-weight:700;line-height:1.4}
+.na-hora svg{flex:none;width:26px;height:26px;color:var(--verde-2)}
 
-/* LEMBRANÇAS */
-.lembra{list-style:none;max-width:30em;margin:0 auto 36px}
-.lembra li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px dashed var(--perg-2);font-size:1.04rem}
-.lembra li:last-child{border-bottom:0}
-.lembra .ic{width:22px;height:22px;color:var(--folha);margin-top:3px}
-.citacao{position:relative;background:var(--mata);color:#efe4c6;border-radius:20px;padding:34px 26px 28px;font-size:1.06rem}
-.citacao::before{content:"\201C";position:absolute;top:-30px;left:18px;font-family:var(--serif);font-size:7rem;line-height:1;color:var(--mel)}
-.citacao p+p{margin-top:12px}
-.citacao strong{color:var(--ouro-cl)}
+/* presentes */
+.capas-corre{overflow:hidden;margin:24px -18px 8px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.capas-trilho{display:flex;gap:14px;width:max-content;animation:corre 30s linear infinite;padding:8px 0 18px}
+.capas-trilho img{width:150px;height:200px;object-fit:cover;border-radius:10px;box-shadow:0 12px 22px -10px rgba(40,22,4,.6)}
+.capas-corre:hover .capas-trilho,.capas-corre:active .capas-trilho{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.capas-trilho{animation:none}}
+.presentes{display:grid;gap:14px;margin-top:18px}
+.presente{display:flex;gap:14px;background:#fff;border:1px solid var(--linha);border-left:5px solid var(--verm-2);border-radius:16px;padding:16px;box-shadow:var(--sombra)}
+.presente .num{flex:none;width:66px;height:62px;border-radius:12px;background:var(--escuro);color:var(--ouro-2);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--titulo);font-weight:900;line-height:1}
+.presente .num small{font-size:8.5px;letter-spacing:.02em}
+.presente .num b{font-size:26px;color:#fff;margin-top:3px}
+.presente h3{font-size:19px;margin-bottom:5px}
+.presente p{font-size:15.5px;line-height:1.45;color:var(--tinta-2)}
+.presente s{display:block;margin-top:8px;font-size:14px;font-weight:700;color:var(--tinta-3)}
+.gratis{display:inline-block;margin-top:6px;background:var(--verde);color:#fff;font-size:13px;font-weight:900;letter-spacing:.04em;padding:4px 10px;border-radius:6px}
 
-/* POR DENTRO (prints reais) */
-.dentro{overflow:hidden}
-.trilho{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 20px 22px;margin:0 -20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.trilho::-webkit-scrollbar{display:none}
-.tela{flex:0 0 68%;max-width:250px;scroll-snap-align:center;text-align:center}
-.celular{position:relative;border-radius:30px;padding:9px;background:#1a1a17;box-shadow:0 22px 40px -18px rgba(23,58,34,.55),inset 0 0 0 2px #3a382f}
-.celular img{border-radius:22px;aspect-ratio:480/985;object-fit:cover;object-position:top;width:100%;background:#f7f1e3}
-.celular::before{content:"";position:absolute;top:15px;left:50%;width:56px;height:6px;margin-left:-28px;border-radius:9px;background:#1a1a17;z-index:2;opacity:.9}
-.tela p{margin-top:14px;font-size:1rem;color:var(--tinta-2);line-height:1.4}
-.tela p b{display:block;color:var(--mata);font-family:var(--serif);font-size:1.08rem}
-.pontos{display:flex;justify-content:center;gap:8px}
-.pontos button{width:9px;height:9px;border-radius:9px;border:0;background:var(--perg-2);cursor:pointer;transition:width .3s var(--ease),background .3s}
-.pontos button.on{width:26px;background:var(--folha)}
+/* etapas */
+.etapas{list-style:none;position:relative;display:grid;gap:34px;margin-top:28px;padding-left:34px}
+.etapas::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--creme-2)}
+.etapas li{position:relative}
+.etapas li::before{content:"";position:absolute;left:-31px;top:4px;width:18px;height:18px;border-radius:50%;background:var(--ouro-2);box-shadow:0 0 0 4px var(--branco),0 0 0 6px var(--ouro)}
+.etapas small{display:block;font-size:13px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--verm);margin-bottom:4px}
+.etapas h3{font-size:21px;margin-bottom:6px}
+.etapas p{font-size:17px;color:var(--tinta-2);line-height:1.45}
+.etapas figure{margin-top:14px;border-radius:18px;overflow:hidden;box-shadow:var(--sombra);background:var(--creme)}
+.etapas figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.etapas li:nth-child(1) img{object-position:50% 22%}
+.etapas li:nth-child(2) img{object-position:50% 28%}
+.etapas li:nth-child(3) img{object-position:50% 50%}
 
-/* SUMÁRIO DO LIVRO */
-.livro{display:grid;grid-template-columns:132px 1fr;gap:22px;align-items:center;margin-bottom:34px}
-.livro img{border-radius:6px;box-shadow:-6px 14px 26px -8px rgba(23,58,34,.5);transform:rotate(-3deg)}
-.livro ul{list-style:none;display:grid;gap:9px;font-size:.97rem}
-.livro li{display:flex;gap:10px;align-items:flex-start;line-height:1.35}
-.livro li .ic{color:var(--folha);margin-top:2px;width:19px;height:19px}
-.sumario{background:var(--papel);border:1px solid var(--perg-2);border-radius:6px;padding:26px 22px 18px;box-shadow:0 1px 0 #fff inset,0 18px 40px -26px rgba(43,36,24,.45);margin-bottom:30px}
-.sumario h3{font-size:1.35rem;text-align:center;margin-bottom:4px}
-.sumario > p{text-align:center;font-size:.88rem;color:var(--tinta-2);margin-bottom:16px}
-.sumario ol{list-style:none}
-.sumario li{display:flex;align-items:baseline;gap:10px;padding:8px 0;font-family:var(--serif);font-size:1.02rem;color:var(--tinta)}
-.sumario li .n{flex:0 0 2.2em;color:var(--ouro);font-weight:700;text-align:right}
-.sumario li .t{flex:0 1 auto}
-.sumario li .pt{flex:1 1 auto;border-bottom:2px dotted var(--perg-2);transform:translateY(-4px);min-width:16px}
-.sumario li .q{flex:0 0 auto;font-family:var(--sans);font-size:.88rem;color:var(--tinta-2)}
+/* oferta */
+.oferta{background:radial-gradient(ellipse 90% 60% at 50% 0%,#3a2814,var(--escuro) 70%);color:#f3e6cc}
+.oferta h2{color:#fff}
+.oferta .eyebrow{color:var(--ouro-2)}
+.pacote{margin-top:26px;border:2px solid var(--ouro-2);border-radius:22px;padding:22px 18px 24px;background:linear-gradient(180deg,#2c2013,#1b130b);box-shadow:0 0 0 6px rgba(227,162,26,.12),0 24px 48px -20px rgba(0,0,0,.7);text-align:center}
+.pacote .mais{display:inline-block;margin-top:-38px;margin-bottom:12px;background:var(--verde);color:#fff;font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
+.pacote h3{color:#fff;font-size:26px}
+.pacote .desc{font-size:15px;color:#cdbb98;margin-top:4px}
+.pacote .capa-of{width:72%;margin:18px auto;border-radius:12px;box-shadow:0 18px 36px -14px rgba(0,0,0,.8)}
+.pacote .check{text-align:left;margin:4px 0 14px}
+.pacote .check li{font-size:16.5px;color:#f3e6cc;font-weight:700}
+.brinde{display:flex;align-items:center;gap:10px;text-align:left;background:linear-gradient(180deg,#ffd76a,#f2b934);color:var(--tinta);border-radius:10px;padding:10px 12px;margin-top:8px}
+.brinde svg{flex:none;width:20px;height:20px}
+.brinde span{flex:1;font-size:15px;font-weight:800;line-height:1.2}
+.brinde span small{display:block;font-size:10.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#7a4a02}
+.brinde em{flex:none;font-style:normal;background:var(--verm-2);color:#fff;font-size:12px;font-weight:900;padding:4px 9px;border-radius:6px}
+.valor-de{margin-top:18px;font-size:17px;font-weight:700;color:#cdbb98}
+.valor-de s{color:#cdbb98}
+.economia{display:inline-block;margin-top:10px;background:var(--verm);color:#fff;font-weight:900;font-size:15px;letter-spacing:.03em;padding:7px 14px;border-radius:8px}
+.por{margin-top:16px;font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#cdbb98}
+.preco{font-family:var(--titulo);font-weight:900;color:var(--verde);font-size:66px;line-height:1;letter-spacing:-.03em;margin-top:4px}
+.preco sup{font-size:24px;vertical-align:top;margin-right:3px;position:relative;top:8px}
+.unico{font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#cdbb98;margin-top:6px}
+.pacote .btn{margin-top:20px}
+.seguro{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:14px;font-size:13.5px;font-weight:700;color:#cdbb98}
 
-/* VERSÃO 2.0 */
-.recursos{display:grid;grid-template-columns:1fr 1fr;gap:26px 22px;margin-bottom:38px}
-.recursos div{display:flex;flex-direction:column;gap:6px}
-.recursos .ic{width:30px;height:30px;color:var(--mel);stroke-width:1.7;margin-bottom:4px}
-.recursos b{color:#fbf2da;font-size:1.02rem;line-height:1.3}
-.recursos p{color:#d9cca4;font-size:.98rem;line-height:1.45}
+/* garantia */
+.garantia{background:#fff;border:1px solid var(--linha);border-radius:22px;padding:28px 20px;text-align:center;box-shadow:var(--sombra)}
+.garantia .selo{width:132px;height:132px;margin:0 auto 14px}
+.garantia h2{font-size:26px}
+.garantia p{margin-top:12px;font-size:17px;color:var(--tinta-2)}
 
-/* BÔNUS */
-.bonus{display:grid;grid-template-columns:118px 1fr;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(226,199,132,.18)}
-.bonus:last-of-type{border-bottom:0}
-.bonus img{border-radius:5px;box-shadow:-5px 12px 22px -6px rgba(0,0,0,.6);transition:transform .35s var(--ease)}
-.bonus:hover img{transform:rotate(-3deg) translateY(-3px)}
-.selo{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;color:var(--mel);margin-bottom:4px}
-.bonus h3{font-size:1.25rem;margin-bottom:6px}
-.bonus p{font-size:.98rem;color:#d9cca4;line-height:1.45}
-.bonus .valor{margin-top:8px;font-size:.88rem;color:#cdbf95}
-.bonus .valor s{color:#e48d7b;margin-right:6px}
-.bonus .valor b{color:#a7d79b}
-
-/* OFERTA: rótulo de botica */
-.rotulo{position:relative;background:var(--papel);border-radius:22px;padding:34px 22px 26px;text-align:center;box-shadow:0 30px 60px -30px rgba(23,58,34,.6)}
-.rotulo::before{content:"";position:absolute;inset:8px;border:1.5px solid var(--ouro);border-radius:16px;pointer-events:none}
-.rotulo::after{content:"";position:absolute;inset:13px;border:1px solid rgba(184,145,63,.4);border-radius:12px;pointer-events:none}
-.leque{display:flex;justify-content:center;align-items:flex-end;height:150px;margin:6px 0 20px}
-.leque img{width:82px;border-radius:4px;box-shadow:-4px 10px 18px -6px rgba(0,0,0,.45);margin:0 -14px;transition:transform .5s var(--ease)}
-.leque img:nth-child(1){transform:rotate(-12deg) translateY(10px)}
-.leque img:nth-child(2){width:104px;z-index:2;transform:translateY(-4px)}
-.leque img:nth-child(3){transform:rotate(6deg) translateY(4px)}
-.leque img:nth-child(4){transform:rotate(14deg) translateY(14px)}
-.rotulo:hover .leque img:nth-child(1){transform:rotate(-16deg) translate(-8px,10px)}
-.rotulo:hover .leque img:nth-child(4){transform:rotate(18deg) translate(8px,14px)}
-.rotulo h2{margin-bottom:4px}
-.rotulo .linha{color:var(--tinta-2);font-size:.95rem;margin-bottom:20px}
-.leva{list-style:none;text-align:left;max-width:360px;margin:0 auto 22px;display:grid;gap:10px}
-.leva li{display:flex;gap:10px;align-items:flex-start;font-size:.98rem;line-height:1.35}
-.leva .ic{color:#fff;background:var(--folha);border-radius:50%;padding:4px;width:22px;height:22px;stroke-width:3;margin-top:1px}
-.de{color:var(--tinta-2);font-size:.95rem}
-.de s{text-decoration-thickness:2px;text-decoration-color:#b5452f}
-.de s{color:var(--risco)}
-.preco{font-family:var(--serif);color:var(--mata);font-weight:700;font-size:4rem;line-height:1;margin:6px 0 4px;letter-spacing:-.02em}
-.preco sup{font-size:1.3rem;vertical-align:top;position:relative;top:12px;margin-right:4px}
-.unico{font-size:.88rem;color:var(--tinta-2);margin-bottom:20px}
-.garantia-mini{display:flex;gap:10px;align-items:flex-start;text-align:left;max-width:380px;margin:0 auto 18px;background:#eef3e6;border:1px solid #cfdcc0;border-radius:12px;padding:12px 14px;font-size:.95rem;line-height:1.4}
-.garantia-mini .ic{width:22px;height:22px;color:var(--folha);margin-top:1px}
-.unico b{color:var(--folha)}
-.depois{margin-top:30px;background:var(--papel);border:1px solid var(--perg-2);border-radius:18px;padding:24px 20px}
-.depois h3{font-size:1.25rem;text-align:center;margin-bottom:16px}
-.depois ol{list-style:none;display:grid;gap:14px}
-.depois li{display:flex;gap:14px;align-items:flex-start;font-size:1rem;line-height:1.45}
-.depois .num{flex:0 0 32px;height:32px;border-radius:50%;background:var(--mata);color:var(--mel);display:grid;place-items:center;font-family:var(--serif);font-weight:700}
-
-
-/* PARA QUEM É */
-.para-quem{list-style:none;max-width:32em;margin:0 auto 26px;display:grid;gap:14px}
-.para-quem li{display:flex;gap:12px;align-items:flex-start;font-size:1.05rem;line-height:1.45}
-.para-quem .ic{flex:0 0 26px;width:26px;height:26px;padding:5px;border-radius:50%;background:var(--folha);color:#fff;stroke-width:3;margin-top:1px}
-
-/* GARANTIA */
-.garantia{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:center}
-.garantia h2{text-align:left;font-size:1.6rem;margin-bottom:8px}
-.garantia p{color:var(--tinta-2);font-size:1rem}
+/* Seu Antônio */
+.antonio{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--linha);border-radius:20px;padding:18px;box-shadow:var(--sombra)}
+.antonio img{flex:none;width:112px;height:140px;object-fit:cover;object-position:50% 22%;border-radius:14px}
+.antonio p{font-size:16px;line-height:1.5;color:var(--tinta-2)}
+.antonio .ass{margin-top:10px;font-family:var(--titulo);font-weight:900;font-size:17px;color:var(--tinta)}
+.antonio .ass small{display:block;font-family:var(--texto);font-weight:700;font-size:13px;color:var(--ouro)}
 
 /* FAQ */
-.faq details{border-bottom:1px solid var(--perg-2)}
-.faq details:first-of-type{border-top:1px solid var(--perg-2)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 2px;font-family:var(--serif);font-weight:700;font-size:1.1rem;color:var(--mata);line-height:1.3}
+.faq{display:grid;gap:10px;margin-top:24px}
+.faq details{background:#fff;border:1px solid var(--linha);border-radius:14px;box-shadow:0 4px 12px -8px rgba(60,40,10,.25)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 18px;font-weight:800;font-size:17px;cursor:pointer}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary .ic{width:22px;height:22px;color:var(--ouro);transition:transform .3s var(--ease)}
-.faq details[open] summary .ic{transform:rotate(180deg)}
-.faq .resp{overflow:hidden}
-.faq .resp p{padding:0 2px 20px;color:var(--tinta-2);font-size:1rem}
+.faq summary::after{content:"+";flex:none;font-size:26px;font-weight:700;line-height:1;color:var(--ouro-2);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .resp{padding:0 18px 17px;font-size:16px;color:var(--tinta-2);overflow:hidden}
 
-/* CTA FINAL */
-.final{text-align:center}
-.final h2{font-size:clamp(1.8rem,6.5vw,2.5rem)}
-.final .acao{max-width:440px;margin:0 auto}
+/* final + rodapé */
+.final{background:var(--creme);text-align:center}
+.final .preco{color:var(--verde-2);margin-top:14px}
+.final .unico{color:var(--tinta-3)}
+footer{padding:30px 0 calc(30px + 80px);background:var(--branco);border-top:1px solid var(--linha);text-align:center;font-size:13px;line-height:1.55;color:var(--tinta-3)}
+footer p+p{margin-top:8px}
 
-footer{background:var(--mata-2);color:#a99d7c;text-align:center;font-size:.8rem;padding:30px 0 34px}
-footer p+p{margin-top:10px}
-footer a{color:#d4c79f}
-
-
-/* Entrada suave das seções */
-/* Liberação: o resto da página (e o botão do topo) só aparece quando o vídeo chega na parte do manual */
-.trancado{display:none!important}
-.liberando{animation:surge 1s var(--ease)}
-@keyframes surge{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
-.aviso-vsl{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;background:var(--mata-2);color:#d4c79f;padding:16px 20px 24px;font-size:.88rem;border-top:1px solid rgba(226,199,132,.2)}
-.aviso-vsl .ic{width:16px;height:16px;flex:none;color:var(--mel)}
-
-.js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.js .rv.vis{opacity:1;transform:none}
-
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .js .rv{opacity:1;transform:none}
-}
-@media (min-width:700px){
-  section{padding:84px 0}
-  .tela{flex-basis:230px}
-  .trilho{justify-content:center}
-}
-@media (max-width:370px){
-  body{font-size:17px}
-  .livro{grid-template-columns:100px 1fr}
-  .recursos{grid-template-columns:1fr}
-  .bonus{grid-template-columns:96px 1fr}
-  .garantia{grid-template-columns:1fr;text-align:center}
-  .garantia svg{margin:0 auto}
-  .garantia h2{text-align:center}
-  .barra{font-size:.76rem}
-}
-
-/* ===== A BOTICA: troca o verde-mata por âmbar de vidro de botica, mantendo a família do Manual ===== */
-:root{--mata:#3b220e;--mata-2:#2e1a0b;--folha:#5a6b2e;--folha-2:#7a8a45}
-.hero{min-height:0;padding:34px 0 44px;background:radial-gradient(120% 70% at 50% 25%,#6b3f17 0%,var(--mata) 55%,var(--mata-2) 100%)}
-.hero .etiqueta{background:rgba(233,169,59,.15);border:1px solid rgba(233,169,59,.4)}
-.aspas{font-family:var(--serif);font-weight:700;font-size:clamp(1.75rem,7vw,2.6rem);line-height:1.15;color:#fbf2da;margin:4px auto 14px;max-width:16em;text-wrap:balance}
-.aspas em{font-style:normal;color:var(--mel)}
-.quem{font-size:.92rem;color:var(--ouro-cl);margin-bottom:16px}
-.hero .sub{font-size:1.06rem;color:#e3d6ae;max-width:30em;margin:0 auto 22px;text-wrap:pretty}
-.hero .acao{max-width:440px}
-.capa-box{max-width:270px;margin:28px auto 6px}
-.capa-box:has(.mockup){max-width:400px}
-.capa-box img.mockup{transform:none;border-radius:16px;box-shadow:0 24px 50px -20px rgba(0,0,0,.75)}
-.capa-oferta{width:150px;margin:0 auto 16px;border-radius:6px;box-shadow:-6px 14px 26px -8px rgba(59,34,14,.55);transform:rotate(-2deg)}
-.capa-box img{border-radius:8px;box-shadow:-8px 18px 34px -10px rgba(0,0,0,.7);transform:rotate(-2deg)}
-/* capa desenhada (aparece enquanto não houver a imagem assets/w/capa-botica-64.webp) */
-.capa-css{aspect-ratio:3/4;border-radius:6px 12px 12px 6px;background:radial-gradient(90% 60% at 50% 30%,#7a4a1c,#3b220e 70%);border:2px solid var(--ouro);box-shadow:-8px 18px 34px -10px rgba(0,0,0,.7),inset 8px 0 0 rgba(0,0,0,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:18px;text-align:center;color:#fbf2da;transform:rotate(-2deg)}
-.capa-css .v{font-size:3.4rem;line-height:1}
-.capa-css small{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mel);font-weight:800}
-.capa-css b{font-family:var(--serif);font-size:1.9rem;line-height:1.05}
-.capa-css span{font-size:.78rem;color:var(--ouro-cl);margin-top:6px}
-.hero .fatos{margin-top:30px;border-color:rgba(226,199,132,.25)}
-.hero .fatos div+div{border-color:rgba(226,199,132,.25)}
-.hero .fatos b{color:var(--mel)}
-.hero .fatos span{color:#d9cca4}
-.faixa-topo{background:#7a2e1c;color:#fbe9d2;text-align:center;font-size:.8rem;font-weight:700;padding:7px 12px;letter-spacing:.02em}
-.regra{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 auto 34px;max-width:460px}
-.regra div{background:var(--papel);border:1px solid var(--perg-2);border-radius:16px;padding:16px 8px;text-align:center;font-size:.86rem;line-height:1.35;color:var(--tinta-2)}
-.regra b{display:block;font-family:var(--serif);font-size:1.9rem;color:var(--mata);line-height:1.1}
-.cuid{display:grid;gap:14px;max-width:30em;margin:0 auto}
-.cuid div{display:flex;gap:14px;align-items:flex-start;background:var(--papel);border:1px solid var(--perg-2);border-radius:16px;padding:16px}
-.cuid i{font-style:normal;font-size:1.7rem;flex:none;line-height:1}
-.cuid b{display:block;font-family:var(--serif);color:var(--mata);font-size:1.1rem;margin-bottom:2px}
-.cuid p{font-size:.97rem;color:var(--tinta-2);line-height:1.45}
-.bonus .capinha{width:118px;aspect-ratio:3/4;border-radius:5px;background:linear-gradient(160deg,#6b4c1a,#3b220e);border:1.5px solid var(--ouro);display:grid;place-items:center;font-size:2.6rem;box-shadow:-5px 12px 22px -6px rgba(0,0,0,.6)}
-/* planos */
-.planos{display:grid;gap:18px;max-width:460px;margin:0 auto}
-.plano{position:relative;background:var(--papel);border:1.5px solid var(--perg-2);border-radius:20px;padding:24px 20px 20px;text-align:center}
-.plano.top{border:2.5px solid var(--mel);box-shadow:0 30px 60px -30px rgba(59,34,14,.6);padding-top:30px}
-.plano .tag-top{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--mel);color:var(--mel-t);font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:5px 14px;white-space:nowrap}
-.plano h3{font-size:1.3rem;margin-bottom:4px}
-.plano .linha{color:var(--tinta-2);font-size:.92rem;margin-bottom:14px}
-.plano .preco{font-size:3.2rem}
-.plano.basico .preco{font-size:2.4rem;color:var(--tinta-2)}
-.plano .leva{margin-bottom:18px}
-.plano .leva li.nao{color:#9a8e78}
-.plano .leva li.nao .ic{background:#cbbf9f}
-.btn.leve{background:#efe4c6;color:var(--tinta);box-shadow:0 4px 0 #cdbf95}
-.btn.leve::after{display:none}
-.selos-conf{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;margin-top:22px;font-size:.86rem;color:var(--tinta-2)}
-.selos-conf span{display:inline-flex;gap:6px;align-items:center}
-.selos-conf .ic{color:var(--folha)}
-.nao-e{list-style:none;max-width:32em;margin:0 auto;display:grid;gap:12px}
-.nao-e li{display:flex;gap:12px;align-items:flex-start;font-size:1rem;line-height:1.45;color:var(--tinta-2)}
-.nao-e li::before{content:"✕";flex:0 0 26px;height:26px;border-radius:50%;background:#e6d6cc;color:var(--risco);display:grid;place-items:center;font-weight:800;font-size:.8rem;margin-top:1px}
-.selo-garantia{width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,#f4c766,#d69222);display:grid;place-items:center;text-align:center;color:#3b220e;font-family:var(--serif);font-weight:700;line-height:1.05;box-shadow:0 0 0 5px var(--papel),0 0 0 7px var(--ouro);font-size:.9rem}
-.selo-garantia b{display:block;font-size:2.4rem}
-
-/* ===== REMODELAGEM v2: estrutura de página escalada (faixa com preço, CTA cedo, razões, linha do tempo, comparativo, empilhamento) ===== */
-.faixa-topo{display:flex;flex-direction:column;gap:2px;font-size:.74rem;letter-spacing:.03em;padding:7px 10px}
-.faixa-topo .l2{font-weight:600;opacity:.92}
-.btn{text-transform:uppercase;letter-spacing:.03em;font-size:1.02rem}
-.btn small{text-transform:none;letter-spacing:0}
-.garantia-linha{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:12px;font-size:.9rem;color:var(--tinta-2)}
-.garantia-linha .ic{width:18px;height:18px;color:var(--folha);stroke-width:3}
-.escuro .garantia-linha,.hero .garantia-linha{color:#e3d6ae}
-.escuro .garantia-linha .ic,.hero .garantia-linha .ic{color:var(--mel)}
-.leve-it{font-style:italic;color:#d9cca4;max-width:30em;margin:0 auto 22px;font-size:1rem;text-align:center}
-.hero .sub b{color:#fbf2da}
-.cards-prova{display:grid;gap:10px;max-width:440px;margin:28px auto 26px;text-align:left}
-.cards-prova div{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(226,199,132,.25);border-radius:14px;padding:14px 16px;font-size:.95rem;line-height:1.4;color:#e3d6ae}
-.cards-prova i{font-style:normal;font-size:1.5rem;flex:none}
-.cards-prova b{color:#fbf2da}
-.hero .acao+.capa-box{margin-top:30px}
-
-.ganhos-sec{padding:48px 0}
-.ganhos{display:grid;gap:30px;text-align:center}
-.ganhos i{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 10px;border-radius:50%;background:#efe2c2;font-style:normal;font-size:1.6rem}
-.ganhos small{display:block;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--folha)}
-.ganhos b{display:block;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--mata);margin-top:4px}
-
-.marquee{overflow:hidden;background:var(--mel);color:var(--mel-t);padding:11px 0;font-size:.82rem;font-weight:800;letter-spacing:.04em;white-space:nowrap}
-.marquee-trilho{display:flex;width:max-content;animation:corre 38s linear infinite}
-.marquee-trilho span{padding-right:22px}
-@keyframes corre{to{transform:translateX(-50%)}}
-
-.mel{font-style:normal;color:var(--mel)}
-.nw{white-space:nowrap}
-.kicker{text-align:center;font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro-cl);max-width:28em;margin:14px auto 14px;line-height:1.6}
-.porque{background:var(--papel);color:var(--tinta);border-radius:18px;overflow:hidden;margin-bottom:22px;box-shadow:0 24px 50px -28px rgba(0,0,0,.7)}
-.porque>img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.porque>div:last-child{padding:22px 22px 24px}
-.porque h3{font-size:1.3rem;line-height:1.25;color:var(--mata)!important;margin-bottom:10px}
-.porque h3 span{color:var(--mel-h)}
-.porque p{font-size:1rem;line-height:1.6;color:var(--tinta-2)}
-.porque-topo{display:flex;flex-direction:column;align-items:center;gap:2px;padding:28px 16px 22px;background:linear-gradient(160deg,#6b3f17,var(--mata));color:#efe4c6;text-align:center}
-.porque-topo .ic{width:40px;height:40px;color:var(--mel);stroke-width:1.6;margin-bottom:6px}
-.porque-topo b{font-family:var(--serif);font-size:2.2rem;color:#fbf2da;line-height:1}
-.porque-topo span{font-size:.92rem;color:#d9cca4}
-.regra-card{margin:0;max-width:none;padding:20px 16px 4px;background:#f1e5c6}
-.regra-card div{background:#fff}
-.escuro .acao{max-width:440px;margin:30px auto 0}
-
-.linha-tempo{list-style:none;position:relative;display:grid;gap:46px;margin:34px 0 40px;padding-left:38px}
-.linha-tempo::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;border-radius:3px;background:var(--folha)}
-.linha-tempo li{position:relative}
-.linha-tempo li::before{content:"";position:absolute;left:-34px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--mel);box-shadow:0 0 0 5px var(--papel),0 0 0 7px var(--folha)}
-.linha-tempo small{display:block;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#a4541f;margin-bottom:6px}
-.linha-tempo h3{font-size:1.32rem;line-height:1.2;margin-bottom:8px}
-.linha-tempo p{font-size:.98rem;color:var(--tinta-2);line-height:1.55}
-.etapa-foto{margin:16px 0 0;min-height:120px;border-radius:18px;overflow:hidden;background:var(--perg);box-shadow:0 10px 26px rgba(23,58,34,.16)}
-.etapa-foto img{display:block;width:100%;height:auto}
-.etapa-foto.vazia.local{aspect-ratio:4/3}
-.etapa-foto.vazia{display:none}
-.etapa-foto.vazia.local{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;border:2px dashed var(--folha-2);box-shadow:none;color:var(--folha);font-size:.9rem;font-weight:700;line-height:1.4}
-@media (min-width:700px){.linha-tempo h3{font-size:1.45rem}}
-.acao{max-width:440px;margin:0 auto}
-
-.compara{background:var(--papel);border:1px solid var(--perg-2);border-radius:16px;overflow:hidden;margin-top:24px;font-size:.84rem;line-height:1.3}
-.cmp-cab,.cmp-linha{display:grid;grid-template-columns:1.05fr 1fr 1fr 1fr}
-.cmp-cab b{padding:12px 6px;text-align:center;font-size:.8rem;background:var(--mata);color:#fbf2da}
-.cmp-cab b:nth-child(2){background:var(--mel);color:var(--mel-t)}
-.cmp-cab span{background:var(--mata)}
-.cmp-linha{border-top:1px solid var(--perg-2)}
-.cmp-linha span{padding:12px 8px;font-weight:700;color:var(--mata);background:#f1e5c6}
-.cmp-linha em{font-style:normal;padding:12px 6px;text-align:center;color:var(--tinta-2)}
-.cmp-linha em:nth-of-type(1){background:#fff7e3;color:var(--tinta);font-weight:700}
-.cmp-linha em::before{display:block;font-size:.95rem;margin-bottom:2px}
-.cmp-linha .sim::before{content:"✅"}
-.cmp-linha .nao::before{content:"❌"}
-.cmp-linha .ta::before{content:"⚠️"}
-
-.historia>p{font-size:1.04rem;margin:0 auto 16px;max-width:32em}
-.historia .destaque{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:var(--mata);text-align:center;margin:22px auto 14px}
-.historia .lembra{margin-bottom:10px}
-.xlist{list-style:none;display:grid;gap:12px;max-width:32em;margin:0 auto 22px}
-.xlist li{position:relative;padding-left:34px;font-size:1rem;line-height:1.45}
-.xlist li::before{position:absolute;left:0;top:0;font-size:1.05rem;line-height:1.35}
-.xlist .x::before{content:"❌"}
-.xlist .v::before{content:"✅"}
-.xlist .v{font-weight:700;color:var(--mata)}
-.historia .acao{margin-top:30px}
-
-.amostra{list-style:none;display:grid;gap:12px;margin:34px 0 34px}
-.amostra li{position:relative;padding:14px 16px 14px 46px;background:var(--papel);border:1px solid var(--perg-2);border-radius:14px;font-size:.98rem;line-height:1.45;color:var(--tinta-2)}
-.amostra li::before{content:"🌿";position:absolute;left:14px;top:13px}
-.amostra b{color:var(--mata)}
-.sub-tit{text-align:center;font-size:1.4rem;margin:8px 0 18px}
-
-.selo-b{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;font-size:.8rem;font-weight:800;margin-bottom:4px!important;color:var(--mel)!important}
-.selo-b s{color:#e48d7b;font-weight:600}
-.selo-b b{background:#a7d79b;color:#1d2b12;border-radius:999px;padding:1px 9px;font-size:.74rem}
-
-.stack{background:var(--papel);border:2.5px solid var(--mel);border-radius:22px;padding:28px 20px 22px;text-align:center;box-shadow:0 30px 60px -30px rgba(59,34,14,.6);max-width:480px;margin:0 auto}
-.stack h2{font-size:1.5rem;margin-bottom:18px}
-.stack-lista{list-style:none;text-align:left;display:grid;gap:0;margin-bottom:14px}
-.stack-lista li{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--perg-2);font-size:.96rem;line-height:1.35}
-.stack-lista li span{flex:1}
-.stack-lista li s{flex:none;color:var(--risco);font-weight:700;font-size:.92rem}
-.stack-lista .ic{color:#fff;background:var(--folha);border-radius:50%;padding:4px;width:22px;height:22px;stroke-width:3;margin-top:1px}
-.stack-total{display:flex;justify-content:space-between;align-items:baseline;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.9rem;color:var(--tinta-2);margin-bottom:18px}
-.stack-total s{color:var(--risco);font-size:1.15rem;text-decoration-thickness:2px}
-.stack-hoje{font-size:.82rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--folha)}
-.stack .preco{font-size:3.6rem}
-
-.garantia-caixa{position:relative;max-width:520px;margin:0 auto;text-align:center;background:#fff;border:1.5px solid var(--perg-2);border-radius:22px;padding:28px 20px 26px;box-shadow:0 14px 34px -18px rgba(23,58,34,.35)}
-.garantia-caixa::before{content:"";position:absolute;inset:7px;border:1px dashed var(--ouro);border-radius:16px;pointer-events:none;opacity:.6}
-.selo-svg{display:block;width:150px;height:150px;margin:-4px auto 14px;filter:drop-shadow(0 10px 14px rgba(59,34,14,.3))}
-.garantia-caixa h2{font-size:1.6rem;margin-bottom:10px}
-.garantia-caixa>p{color:var(--tinta-2);font-size:1rem;max-width:30em;margin:0 auto}
-.garantia-pontos{list-style:none;display:grid;gap:10px;max-width:22em;margin:18px auto 4px;text-align:left}
-.garantia-pontos li{display:flex;gap:10px;align-items:flex-start;font-size:.96rem;line-height:1.4;color:var(--tinta-2)}
-.garantia-pontos .ic{flex:none;width:20px;height:20px;color:var(--folha);margin-top:1px}
-.garantia-pontos b{color:var(--tinta)}
-.garantia-caixa .forte{margin-top:8px;font-weight:700;color:var(--mata)}
-
-.carta{text-align:left}
-.carta img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto 16px;box-shadow:0 0 0 3px var(--papel),0 0 0 5px var(--ouro)}
-.carta h2{margin-bottom:20px}
-.carta p{font-size:1.04rem;margin-bottom:14px}
-.carta .assina{font-family:var(--serif);font-weight:700;font-size:1.3rem;color:var(--mata);margin-top:20px}
-.carta .assina small{display:block;font-family:var(--sans);font-weight:400;font-size:.88rem;color:var(--tinta-2)}
-
-.final .intro{margin-bottom:16px}
-.preco-final{margin:26px 0 18px}
-.final .preco{color:#fbf2da}
-.final .unico{color:#d9cca4}
-
-@media (max-width:370px){
-  .compara{font-size:.76rem}
-  .cmp-cab b{font-size:.72rem}
-}
-
-/* usos tradicionais */
-.kicker-claro{color:var(--folha);margin-top:0}
-.usos{display:grid;gap:12px}
-.usos>div{display:flex;gap:14px;align-items:flex-start;background:var(--papel);border:1px solid var(--perg-2);border-radius:16px;padding:16px}
-.usos i{font-style:normal;font-size:1.6rem;flex:none;line-height:1.2}
-.usos b{display:block;font-family:var(--serif);font-size:1.12rem;color:var(--mata);line-height:1.25;margin-bottom:4px}
-.usos p{font-size:.96rem;color:var(--tinta-2);line-height:1.45}
-.usos .tag{display:inline-block;margin-top:8px;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--folha);background:#e6ecd6;border-radius:999px;padding:2px 10px}
-.usos .tag.fora{color:#8a3a12;background:#f6dfcf}
-.aviso-usos{display:flex;gap:12px;align-items:flex-start;margin-top:20px;background:#fff7e3;border:1px solid #ead29a;border-radius:14px;padding:14px 16px;font-size:.93rem;line-height:1.45;color:var(--tinta-2)}
-.aviso-usos .ic{width:22px;height:22px;color:var(--ouro);margin-top:1px}
-.aviso-usos b{color:var(--tinta)}
-@media (min-width:700px){.usos{grid-template-columns:1fr 1fr}}
-/* carta do Seu Antônio: retrato tipo foto de álbum + carta em papel */
-.carta-sec{background:linear-gradient(180deg,var(--papel) 0%,#f1e3c0 100%)}
-.carta-sec h2{margin-bottom:26px}
-.foto-antonio{position:relative;max-width:330px;margin:0 auto;background:#fffdf6;padding:12px 12px 14px;border-radius:6px;transform:rotate(-2.2deg);box-shadow:0 2px 0 #e9dcb8,0 26px 46px -22px rgba(59,34,14,.6);z-index:2}
-.foto-antonio img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
-.foto-antonio figcaption{font-family:var(--serif);font-style:italic;font-size:1.02rem;color:var(--tinta-2);text-align:center;margin-top:10px}
-.foto-antonio .fita{position:absolute;top:-14px;left:50%;width:110px;height:30px;margin-left:-55px;background:rgba(233,169,59,.55);transform:rotate(3deg);box-shadow:0 1px 2px rgba(0,0,0,.08);z-index:3}
-.carta-papel{position:relative;margin:-34px auto 0;max-width:560px;background:#fffdf6;border:1px solid #eadcb6;border-radius:14px;padding:56px 24px 26px;box-shadow:0 30px 60px -36px rgba(59,34,14,.55);background-image:repeating-linear-gradient(180deg,transparent 0,transparent 31px,rgba(184,145,63,.12) 31px,rgba(184,145,63,.12) 32px)}
-.carta-papel::before{content:"";position:absolute;left:18px;top:0;bottom:0;width:1px;background:rgba(162,59,42,.18)}
-.carta-papel p{font-size:1.04rem;line-height:1.75;margin-bottom:14px;color:var(--tinta)}
-.carta-papel .capitular::first-letter{float:left;font-family:var(--serif);font-weight:700;font-size:3.4rem;line-height:.9;color:var(--mel-h);margin:6px 8px 0 0}
-.carta-papel blockquote{margin:20px 0;padding:16px 18px;border-left:4px solid var(--mel);background:#fbf0d4;border-radius:0 12px 12px 0;font-family:var(--serif);font-style:italic;font-size:1.15rem;line-height:1.45;color:var(--mata)}
-.carta-papel .assina{margin:22px 0 0;text-align:right}
-.carta-papel .assina span{display:block;font-family:"Segoe Script","Brush Script MT","Lucida Handwriting",var(--serif);font-size:1.7rem;color:var(--mata);line-height:1.1;transform:rotate(-3deg)}
-.carta-papel .assina small{display:block;font-size:.86rem;color:var(--tinta-2);margin-top:6px}
-@media (min-width:700px){.foto-antonio{max-width:360px}.carta-papel{padding:60px 40px 32px}}
-.hero .capa-box{margin:20px auto 22px}
-.hero .acao+.sub{margin-top:28px}
-/* topo v3: etiqueta menor e no alto, frase maior, subtítulo antes da foto */
-.hero{padding-top:16px}
-.hero .etiqueta{font-size:.66rem;letter-spacing:.12em;padding:4px 11px;margin-bottom:12px}
-.hero .aspas{font-size:clamp(2.05rem,8.6vw,3rem);line-height:1.1;margin:0 auto 10px}
-.hero .quem{margin-bottom:14px}
-.hero .sub-topo{font-size:1.04rem;line-height:1.5;margin:0 auto 10px}
-.sub-destaque{display:inline-block;font-weight:700;color:var(--mel);font-size:1rem;margin:0 auto 4px}
-.hero .sub-destaque+.capa-box{margin-top:16px}
-.hero .acao+.cards-prova{margin-top:26px}
-/* Topo reforçado: a oferta inteira aparece para quem só vê o topo */
-.hero .aspas{font-size:clamp(1.85rem,7.6vw,2.7rem)}
-.hero .quem{margin-bottom:10px}
-.hero .sub-topo{margin-bottom:6px}
-.hero .sub-topo+.capa-box{margin-top:14px}
-.hero .capa-box:has(.mockup){max-width:320px}
-/* A imagem do topo leva ao checkout: era o ponto mais tocado no mapa do Clarity (04/12) e não fazia nada */
-.capa-link{display:block;-webkit-tap-highlight-color:transparent}
-/* 05/12: sem a barra do Seu Antônio e sem a etiqueta, o topo respira e a imagem cresce um pouco */
-.hero{padding-top:26px}
-.hero .capa-box:has(.mockup){max-width:340px}
-/* 05/12: as 3 razões do vidrinho mais enxutas (mesmo texto, cards menores) */
-.porque{border-radius:14px;margin-bottom:14px}
-.porque>img{aspect-ratio:16/9}
-.porque>div:last-child{padding:14px 16px 16px}
-.porque h3{font-size:1.1rem;margin-bottom:6px}
-.porque p{font-size:.9rem;line-height:1.5}
-.porque-topo{flex-direction:row;justify-content:center;gap:10px;padding:12px 14px}
-.porque-topo .ic{width:26px;height:26px;margin-bottom:0}
-.porque-topo b{font-size:1.5rem;white-space:nowrap}
-.porque-topo span{font-size:.84rem;line-height:1.25;text-align:left;max-width:9.5em}
-.porque .regra-card{gap:8px;padding:12px 12px 0}
-.porque .regra-card div{padding:8px 4px;border-radius:12px;font-size:.76rem}
-.porque .regra-card b{font-size:1.35rem}
-.recebe{max-width:440px;margin:26px auto 22px;text-align:left;background:rgba(255,255,255,.06);border:1px solid rgba(226,199,132,.3);border-radius:16px;padding:18px 16px 16px}
-.recebe-tit{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:#fbf2da;text-align:center;margin:0 0 12px}
-.recebe-item{display:flex;gap:12px;align-items:flex-start;font-size:.97rem;line-height:1.4;color:#e3d6ae;margin:0 0 10px}
-.recebe-item i{font-style:normal;font-size:1.35rem;flex:none;line-height:1.1}
-.recebe-item b{color:#fbf2da}
-.recebe-capas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 14px}
-.recebe-capas figure{margin:0;text-align:center}
-.recebe-capas img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:5px;box-shadow:0 8px 16px -8px rgba(0,0,0,.7)}
-.recebe-capas figcaption{font-size:.68rem;line-height:1.2;color:#d9cca4;margin-top:5px}
-.recebe-preco{text-align:center;margin:12px 0 0;padding-top:12px;border-top:1px dashed rgba(226,199,132,.35);color:#e3d6ae;font-size:1rem}
-.recebe-preco b{color:var(--mel);font-size:1.3rem}
-.hero .selos-conf{color:#d9cca4;margin-top:14px}
-.hero .selos-conf .ic{color:var(--mel)}
-/* 06/12 (CRO): headline diz o que é o produto; linha da oferta; microcopy padrão dos botões */
-.hero h1.aspas{font-size:clamp(1.7rem,7.4vw,2.55rem);line-height:1.12;max-width:15em;margin:0 auto 10px}
-.hero h1.aspas em{display:block}
-.hero .sub-topo{max-width:26em;font-size:1rem;line-height:1.45}
-.hero .sub-topo b{font-weight:600}
-.oferta-linha{font-size:.86rem;font-weight:800;letter-spacing:.04em;color:var(--mel);margin:8px auto 0}
-.oferta-linha i,.micro-cta i{font-style:normal;opacity:.6;margin:0 3px}
-.oferta-linha span{white-space:nowrap}
-@media (max-width:340px){.oferta-linha{font-size:.78rem;letter-spacing:.02em}.oferta-linha i{margin:0 1px}}
-/* 06/12: imagem nova do topo é quadrada (livro + celular + 4 presentes): ocupa a largura toda para os textos dela ficarem legíveis */
-.hero .capa-box:has(.mockup){max-width:540px}
-.hero .capa-box img.mockup{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
-/* 06/12: no celular a imagem vai de ponta a ponta da tela (sem encolher em tela baixa) para os textos dela ficarem legíveis */
-@media (max-width:767px){.hero .capa-box:has(.mockup){max-width:none;margin-left:-10px;margin-right:-10px}.hero .capa-box img.mockup{border-radius:0;box-shadow:0 18px 34px -18px rgba(0,0,0,.8)}}
-.hero .sub-topo+.oferta-linha+.capa-box{margin-top:12px}
-.hero .btn small b{font-weight:800}
-.micro-cta{margin-top:11px;font-size:.84rem;color:var(--tinta-2);text-align:center;line-height:1.4}
-.hero .micro-cta,.escuro .micro-cta{color:#e3d6ae}
-/* demonstração logo depois do topo: compacta */
-.demo{padding:44px 0 40px}
-.demo h2{margin-bottom:8px}
-.demo .intro{margin-bottom:18px;font-size:1rem}
-.demo .trilho{padding-bottom:16px}
-/* barra fixa de compra: só no celular, discreta, respeita a área segura do iPhone */
-.barra-fixa{display:none}
-@media (max-width:767px){
-  .barra-fixa{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:80;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--mata-2);border-top:1px solid rgba(226,199,132,.35);box-shadow:0 -10px 24px -12px rgba(0,0,0,.55);transform:translateY(110%);visibility:hidden;transition:transform .28s var(--ease),visibility 0s .28s}
-  .barra-fixa.on{transform:none;visibility:visible;transition:transform .28s var(--ease),visibility 0s}
-  .barra-preco{flex:none;line-height:1.1;color:#d4c79f}
-  .barra-preco b{display:block;font-family:var(--serif);font-size:1.3rem;color:#fbf2da;white-space:nowrap}
-  .barra-preco small{display:block;font-size:.68rem;line-height:1.25;margin-top:2px}
-  .barra-fixa .btn{flex:1;width:auto;min-height:50px;padding:8px 12px;font-size:.84rem;line-height:1.2;border-radius:12px;box-shadow:0 3px 0 #b67812}
-  .barra-fixa .btn::after{display:none}
-  footer{padding-bottom:calc(34px + 74px + env(safe-area-inset-bottom))}
-}
+/* barra fixa de compra (celular) */
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;z-index:80;display:flex;align-items:center;gap:12px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--linha);box-shadow:0 -10px 24px -12px rgba(40,22,4,.35);transform:translateY(110%);visibility:hidden;transition:transform .28s ease,visibility 0s .28s}
+.barra-fixa.on{transform:none;visibility:visible;transition:transform .28s ease,visibility 0s}
+.barra-fixa .pr{flex:none;line-height:1.1}
+.barra-fixa .pr b{display:block;font-family:var(--titulo);font-weight:900;font-size:22px;color:var(--verde-2)}
+.barra-fixa .pr small{font-size:11px;font-weight:700;color:var(--tinta-3)}
+.barra-fixa .btn{flex:1;min-height:52px;font-size:15px;padding:8px 10px;box-shadow:0 4px 0 var(--verde-esc)}
+@media (min-width:768px){.barra-fixa{display:none}footer{padding-bottom:30px}}
 </style>
-<script>
-/* Foto da etapa ainda não colocada em assets/etapas/: some no site no ar; aparece como espaço tracejado só quando a página é aberta no seu computador. */
-function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(location.protocol==='file:'||location.hostname==='localhost'){f.classList.add('local');f.textContent='Foto da etapa '+n+' → assets/etapas/etapa-'+n+'.jpg';}}
-</script>
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -647,635 +266,258 @@ function fotoEtapaFalta(img,n){var f=img.parentNode;f.classList.add('vazia');if(
 </head>
 <body>
 
-<!-- Ícones (traço no estilo Lucide) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-folha" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
-  <symbol id="i-broto" viewBox="0 0 24 24"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3"/><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4"/><path d="M5 21h14"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
-  <symbol id="i-cadeado" viewBox="0 0 24 24"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></symbol>
-  <symbol id="i-raio" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
-  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
-  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6h4"/></symbol>
-  <symbol id="i-som" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
-  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
-  <symbol id="i-letra" viewBox="0 0 24 24"><path d="M21 14h-5"/><path d="M16 16v-3.5a2.5 2.5 0 0 1 5 0V16"/><path d="M4.5 13h6"/><path d="m3 16 4.5-9 4.5 9"/></symbol>
-  <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
-  <symbol id="i-lua" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
-  <symbol id="i-impressora" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
-  <symbol id="i-presente" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"/><rect x="3" y="7" width="18" height="4" rx="1"/></symbol>
-  <symbol id="i-seta" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-  <symbol id="i-xicara" viewBox="0 0 24 24"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></symbol>
-  <symbol id="i-gota" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
-  <symbol id="i-chama" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
-  <symbol id="i-livro" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
-  <symbol id="i-celular" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
-</svg>
+<!-- 1. FAIXA VERMELHA FIXA COM O RELÓGIO (pedido do usuário em 10/12; vira à meia-noite) -->
+<div class="faixa" id="faixa" role="note">⏰ Oferta disponível só hoje nesta página · <span class="am" id="faixaData"></span> · termina em <span class="am rel" id="faixaRel">--:--:--</span></div>
 
-<template id="capaCss"><div class="capa-css"><div class="v">🏺</div><small>A Botica</small><b>dos Antigos</b><span>64 tinturas e garrafadas</span></div></template>
+<!-- 2. TEXTO PASSANDO -->
+<div class="corre" aria-hidden="true"><div class="corre-trilho">
+  <span>64 tinturas e garrafadas<i>✦</i>A medida certa de cada vidrinho<i>✦</i>Quem pode e quem não pode<i>✦</i>Acesso na hora no celular<i>✦</i>Garantia de 7 dias<i>✦</i></span>
+  <span>64 tinturas e garrafadas<i>✦</i>A medida certa de cada vidrinho<i>✦</i>Quem pode e quem não pode<i>✦</i>Acesso na hora no celular<i>✦</i>Garantia de 7 dias<i>✦</i></span>
+</div></div>
 
-<!-- 2. HERO -->
-<header class="hero grao" id="topo">
+<!-- 3. TOPO -->
+<header class="hero" id="topo">
   <div class="wrap">
-    <h1 class="aspas">Transforme as plantas do seu quintal em <em>64 tinturas e garrafadas dos antigos</em></h1>
-    <p class="sub sub-topo">Com o guia do Seu Antônio, você aprende a preparar seus próprios vidrinhos: <b>ingredientes fáceis de achar, a medida certa, o passo a passo</b> e os cuidados de cada receita.</p>
-    <div class="capa-box">
-      <a class="capa-link" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="imagem-topo" aria-label="Quero a Botica dos Antigos por R$ 37,00"><img class="mockup" src="assets/w/imagem-topo-head-v4-1200.webp" srcset="assets/w/imagem-topo-head-v4-600.webp 600w, assets/w/imagem-topo-head-v4-900.webp 900w, assets/w/imagem-topo-head-v4-1200.webp 1200w" sizes="(min-width: 700px) 540px, 100vw" alt="O livro A Botica dos Antigos com o Seu Antônio na capa, o livro aberto no celular e os 4 presentes: Farmacinha Sem Álcool, Do Quintal pro Vidrinho, Vidrinhos de Presente e Não Jogue Fora" width="1200" height="1200" fetchpriority="high" onerror="this.outerHTML=document.getElementById('capaCss').innerHTML"></a>
+    <span class="eyebrow">A Botica dos Antigos</span>
+    <h1>Transforme as plantas do seu quintal em <mark>64 tinturas e garrafadas</mark> dos antigos</h1>
+    <p class="sub">O guia do Seu Antônio com <b>a medida certa</b>, <b>o passo a passo</b> e <b>quem pode e quem não pode</b> tomar cada vidrinho.</p>
+    <div class="capa">
+      <a href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="imagem-topo" aria-label="Quero a Botica dos Antigos por R$ 37,00"><img src="assets/w/imagem-topo-head-v4-1200.webp" srcset="assets/w/imagem-topo-head-v4-600.webp 600w, assets/w/imagem-topo-head-v4-900.webp 900w, assets/w/imagem-topo-head-v4-1200.webp 1200w" sizes="(min-width: 600px) 524px, calc(100vw - 36px)" width="1200" height="1200" alt="O livro A Botica dos Antigos com os 4 presentes" fetchpriority="high"></a>
+      <div class="selo-preco" aria-hidden="true"><small>só</small><b>R$37</b></div>
     </div>
     <div class="acao">
-      <a class="btn" id="cta-topo" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="topo">Quero minha Botica completa<small>por <b class="nw">R$ <span data-preco="completo">37,00</span></b> com os 4 presentes</small></a>
-      <p class="micro-cta">Pagamento único <i>•</i> Acesso imediato <i>•</i> Garantia de 7 dias</p>
-    </div>
-    <div class="recebe">
-      <p class="recebe-tit">O que chega no seu e-mail</p>
-      <div class="recebe-item"><i>📖</i><span><b>O livro: 64 tinturas e garrafadas</b>, cada uma com a medida certa e quem não pode tomar</span></div>
-      <div class="recebe-item"><i>🎁</i><span><b>+ 4 presentes</b>, incluindo a versão sem álcool de cada vidrinho</span></div>
-      <div class="recebe-capas">
-        <figure><img decoding="async" src="assets/w/presente-1.webp" alt="" width="450" height="600" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Farmacinha Sem Álcool</figcaption></figure>
-        <figure><img decoding="async" src="assets/w/presente-2.webp" alt="" width="450" height="600" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Do Quintal pro Vidrinho</figcaption></figure>
-        <figure><img decoding="async" src="assets/w/presente-3.webp" alt="" width="450" height="600" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Vidrinhos de Presente</figcaption></figure>
-        <figure><img decoding="async" src="assets/w/presente-4.webp" alt="" width="450" height="600" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Não Jogue Fora</figcaption></figure>
-      </div>
-      <div class="recebe-item"><i>📱</i><span><b>Na hora, no seu e-mail.</b> Abre no celular e dá para imprimir</span></div>
-      <p class="recebe-preco">Tudo por <b>R$ <span data-preco="completo">37,00</span></b> · pagamento único</p>
-    </div>
-    <div class="acao">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="topo-2">Quero acessar as 64 receitas<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
-      <div class="selos-conf"><span><svg class="ic"><use href="#i-cadeado"/></svg>Compra segura</span><span><svg class="ic"><use href="#i-escudo"/></svg>Garantia de 7 dias</span><span><svg class="ic"><use href="#i-celular"/></svg>Acesso vitalício</span></div>
+      <a class="btn" id="cta-topo" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="topo">Quero minha Botica agora<small>pagamento único · acesso na hora</small></a>
+      <p class="oks"><span>Pagamento único</span><span>Chega no seu e-mail</span><span>7 dias de garantia</span></p>
     </div>
   </div>
 </header>
 
-<!-- 2b. POR DENTRO (prints reais do livro): veio de baixo para logo depois da oferta do topo -->
-<section class="dentro demo grao" id="por-dentro">
+<!-- 4. O ARMÁRIO + DEPOIMENTOS -->
+<section class="creme">
   <div class="wrap">
-    <h2>Veja por dentro da Botica dos Antigos</h2>
-    <p class="intro">Mais do que um livro de receitas: um guia organizado para você consultar seus preparos direto pelo celular.</p>
-    <div class="trilho" id="trilho">
-      <div class="tela"><div class="celular"><img decoding="async" src="assets/w/dentro-1.webp" alt="Capa do livro no celular" width="480" height="985" loading="lazy"></div><p><b>Abre no celular</b>Sem baixar nada, direto do e-mail.</p></div>
-      <div class="tela"><div class="celular"><img decoding="async" src="assets/w/dentro-2.webp" alt="Atalhos Quando bate" width="480" height="985" loading="lazy"></div><p><b>Ache pelo que sente</b>Toque em “não consigo dormir” e vá direto.</p></div>
-      <div class="tela"><div class="celular"><img decoding="async" src="assets/w/dentro-3.webp" alt="Receita aberta com aviso de cuidado" width="480" height="985" loading="lazy"></div><p><b>Avisa o que é perigoso para você</b>Marque seus remédios e o livro destaca em amarelo.</p></div>
-      <div class="tela"><div class="celular"><img decoding="async" src="assets/w/dentro-4.webp" alt="Meus vidrinhos com datas" width="480" height="985" loading="lazy"></div><p><b>Lembra o dia de coar</b>E o dia em que o vidrinho vence.</p></div>
-      <div class="tela"><div class="celular"><img decoding="async" src="assets/w/dentro-5.webp" alt="Rótulos para imprimir" width="480" height="985" loading="lazy"></div><p><b>Rótulos prontos</b>Imprima, recorte e cole nos vidros.</p></div>
+    <span class="eyebrow">Como a vó fazia</span>
+    <h2>O vidrinho que a vó <mark>guardava no armário</mark></h2>
+    <figure class="foto-armario"><img src="assets/w/armario-vo.webp" width="900" height="675" alt="O armário de vidrinhos da vó" loading="lazy"></figure>
+    <ul class="check">
+      <li><span><b>Dura 1 ano</b> no armário, pronto para usar</span></li>
+      <li><span><b>10 segundos por dia:</b> umas gotas num copo d'água</span></li>
+      <li><span><b>Uma regra só:</b> 1 parte de erva para 5 de álcool</span></li>
+    </ul>
+
+    <span class="eyebrow depo-tit" id="depoimentos">Quem já está fazendo</span>
+    <h2>O que estão dizendo</h2>
+    <div class="carrossel" id="carrossel">
+      <figure><img src="assets/w/depoimento-01.webp" width="720" height="1279" loading="lazy" alt="Depoimento de cliente da Botica 1"></figure>
+      <figure><img src="assets/w/depoimento-02.webp" width="720" height="1279" loading="lazy" alt="Depoimento de cliente da Botica 2"></figure>
+      <figure><img src="assets/w/depoimento-03.webp" width="720" height="1279" loading="lazy" alt="Depoimento de cliente da Botica 3"></figure>
+      <figure><img src="assets/w/depoimento-04.webp" width="720" height="1279" loading="lazy" alt="Depoimento de cliente da Botica 4"></figure>
+      <figure><img src="assets/w/depoimento-05.webp" width="509" height="489" loading="lazy" alt="Depoimento de cliente da Botica 5"></figure>
+      <figure><img src="assets/w/depoimento-06.webp" width="301" height="334" loading="lazy" alt="Depoimento de cliente da Botica 6"></figure>
+      <figure><img src="assets/w/depoimento-07.webp" width="307" height="247" loading="lazy" alt="Depoimento de cliente da Botica 7"></figure>
+      <figure><img src="assets/w/depoimento-08.webp" width="520" height="509" loading="lazy" alt="Depoimento de cliente da Botica 8"></figure>
+      <figure><img src="assets/w/depoimento-10.webp" width="520" height="239" loading="lazy" alt="Depoimento de cliente da Botica 10"></figure>
     </div>
-    <div class="pontos" id="pontos" aria-hidden="true"></div>
-    <div class="acao" style="margin-top:26px">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="demo">Quero acessar as 64 receitas<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
-      <p class="micro-cta">Pagamento único <i>•</i> Acesso imediato <i>•</i> Garantia de 7 dias</p>
-    </div>
+    <div class="setas"><button type="button" aria-label="Depoimento anterior" data-mover="-1">‹</button><button type="button" aria-label="Próximo depoimento" data-mover="1">›</button></div>
   </div>
 </section>
 
-<!-- 3. TRÊS GANHOS -->
-<section class="ganhos-sec" style="background:var(--papel)">
+<!-- 5. USOS -->
+<section>
   <div class="wrap">
-    <div class="ganhos">
-      <div class="rv"><i>🍽️</i><small>O inchaço da barriga</small><b>Resolvido com gotinhas</b></div>
-      <div class="rv"><i>🌿</i><small>Não dependa só de farmácia</small><b>Tenha a sua própria</b></div>
-      <div class="rv"><i>💊</i><small>As plantas do quintal</small><b>Viram seu remédio natural</b></div>
-    </div>
-  </div>
-</section>
-
-<!-- 4. FAIXA DE GARANTIA QUE CORRE -->
-<div class="marquee" aria-label="Garantia incondicional de 7 dias: não gostou, seu dinheiro de volta">
-  <div class="marquee-trilho" aria-hidden="true">
-    <span>GARANTIA INCONDICIONAL DE 7 DIAS: NÃO GOSTOU, SEU DINHEIRO DE VOLTA ●</span><span>GARANTIA INCONDICIONAL DE 7 DIAS: NÃO GOSTOU, SEU DINHEIRO DE VOLTA ●</span><span>GARANTIA INCONDICIONAL DE 7 DIAS: NÃO GOSTOU, SEU DINHEIRO DE VOLTA ●</span><span>GARANTIA INCONDICIONAL DE 7 DIAS: NÃO GOSTOU, SEU DINHEIRO DE VOLTA ●</span>
-  </div>
-</div>
-
-<!-- 5. POR QUE O VIDRINHO (3 razões) -->
-<section class="escuro grao">
-  <div class="wrap">
-    <h2 class="rv">O jeito que os ANTIGOS faziam pra usar as ervas medicinais da maneira certa.<em class="mel">Transformando uma planta comum em remédio</em>.</h2>
-    <p class="kicker rv">A Botica te devolve o costume dos antigos de 3 jeitos simples</p>
-    <p class="leve-it rv">A erva da feira murcha na geladeira. O chá esfria na mesma tarde. O vidrinho fica no armário, pronto, o ano inteiro.</p>
-
-    <article class="porque rv">
-      <img decoding="async" src="assets/w/armario-vo.webp" alt="O armário de vidrinhos da vó" loading="lazy" onerror="this.remove()">
-      <div>
-        <h3><span>1.</span> O vidrinho guarda o que o bule não guarda.</h3>
-        <p>No chá, a água quente puxa uma parte da erva, e o resto vai embora no coador. O álcool de beber puxa da planta até o que não se dissolve na água, e ainda conserva. Era por isso que a vó deixava a raiz de molho na cachaça: era o jeito de ter a erva o ano todo, sem estragar.</p>
-      </div>
-    </article>
-
-    <article class="porque rv">
-      <div class="porque-topo"><svg class="ic"><use href="#i-gota"/></svg><b>10 segundos</b><span>umas gotas num copo d'água</span></div>
-      <div>
-        <h3><span>2.</span> Sem fogo, sem bule, sem coador: 10 segundos por dia.</h3>
-        <p>Chá pede fogo, bule, coador e paciência. No dia corrido, fica para amanhã, e amanhã vira nunca. O vidrinho pede um copo d'água: pinga as gotas que o livro manda e pronto. No trabalho, na viagem, na casa da filha. É por isso que o costume pega e não fica esquecido na gaveta.</p>
-      </div>
-    </article>
-
-    <article class="porque rv">
-      <div class="regra regra-card">
-        <div><b>1 : 5</b>erva seca para álcool</div>
-        <div><b>15</b>dias no escuro</div>
-        <div><b>1 ano</b>de validade</div>
-      </div>
-      <div>
-        <h3><span>3.</span> Uma botica inteira com uma regra só.</h3>
-        <p>Aprendeu o primeiro vidrinho, sabe fazer todos: 1 parte de erva seca para 5 de álcool, 15 dias no escuro sacudindo todo dia, coa e guarda. Você prepara uma vez e tem o vidrinho da digestão, o da calma, o de passar na perna. Quando alguém da casa precisa, você não fica caçando receita solta na internet às 11 da noite. Você abre o armário.</p>
-      </div>
-    </article>
-
-    <div class="acao rv">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="razoes">Quero minha Botica completa<small>R$ <span data-preco="completo">37,00</span>, acesso na hora</small></a>
-      <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
-    </div>
-  </div>
-</section>
-
-<!-- 06/12: depoimentos de clientes subiram para logo depois das 3 razões -->
-<style>
-#depoimentos .feedback-carousel {
-    align-items: flex-start;
-}
-
-#depoimentos .feedback-card img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    object-position: top center;
-}
-
-/* Recorte individual das imagens */
-#depoimentos .feedback-card:nth-child(1) img,
-#depoimentos .feedback-card:nth-child(2) img,
-#depoimentos .feedback-card:nth-child(3) img,
-#depoimentos .feedback-card:nth-child(4) img {
-    aspect-ratio: 4 / 5;
-    height: auto;
-}
-
-/* Comentários do Facebook */
-#depoimentos .feedback-card:nth-child(n+5) img {
-    max-height: 320px;
-    object-fit: cover;
-    object-position: top center;
-}
-</style>
-
-<!-- GALERIA DE COMENTÁRIOS -->
-<style>
-.botica-feedback {
-    background: var(--papel);
-    padding: 48px 0;
-    overflow: hidden;
-}
-
-.botica-feedback .feedback-wrap {
-    max-width: 980px;
-    margin: 0 auto;
-    padding: 0 18px;
-}
-
-.feedback-sub {
-    text-align: center;
-    color: var(--tinta-2);
-    font-size: 15px;
-    margin: 10px auto 24px;
-}
-
-.feedback-carousel {
-    display: flex;
-    gap: 14px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    scrollbar-width: none;
-    padding: 8px 0 20px;
-}
-
-.feedback-carousel::-webkit-scrollbar {
-    display: none;
-}
-
-.feedback-card {
-    flex: 0 0 86%;
-    max-width: 340px;
-    min-width: 0;
-    scroll-snap-align: center;
-    background: #fff;
-    border: 1px solid var(--perg-2);
-    border-radius: 16px;
-    padding: 10px;
-    box-shadow: 0 5px 14px rgba(59,34,14,.12);
-}
-
-.feedback-card img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 10px;
-    cursor: zoom-in;
-}
-
-.feedback-card figcaption {
-    font-size: 13px;
-    text-align: center;
-    color: #5c4f3a;
-    padding: 8px 4px;
-    font-weight: 600;
-}
-
-.feedback-controls {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 18px;
-    margin-top: 8px;
-}
-
-.feedback-controls button {
-    width: 42px;
-    height: 42px;
-    border: 1px solid var(--ouro);
-    border-radius: 50%;
-    background: var(--mata);
-    color: white;
-    font-size: 24px;
-    cursor: pointer;
-}
-
-.feedback-controls span {
-    color: var(--tinta-2);
-    font-size: 13px;
-}
-
-@media (min-width: 700px) {
-    .feedback-card {
-        flex-basis: 32%;
-    }
-}
-</style>
-
-<section class="botica-feedback" id="depoimentos">
-    <div class="feedback-wrap">
-
-        <h2>Veja o que falam da Botica.</h2>
-
-        <p class="feedback-sub">
-            Quem adquiriu e já está fazendo as tinturas.
-        </p>
-
-        
-<div class="feedback-carousel" id="feedbackCarousel">
-
-    <figure class="feedback-card">
-        <img decoding="async" width="720" height="1279" src="assets/w/depoimento-01.webp" loading="lazy" alt="Depoimento de cliente da Botica 1">
-        <figcaption></figcaption>
-    </figure>
-
-    <figure class="feedback-card">
-        <img decoding="async" width="720" height="1279" src="assets/w/depoimento-02.webp" loading="lazy" alt="Depoimento de cliente da Botica 2">
-        <figcaption></figcaption>
-    </figure>
-
-    <figure class="feedback-card">
-        <img decoding="async" width="720" height="1279" src="assets/w/depoimento-03.webp" loading="lazy" alt="Depoimento de cliente da Botica 3">
-        <figcaption></figcaption>
-    </figure>
-
-    <figure class="feedback-card">
-        <img decoding="async" width="720" height="1279" src="assets/w/depoimento-04.webp" loading="lazy" alt="Depoimento de cliente da Botica 4">
-        <figcaption></figcaption>
-    </figure>
-
-    <figure class="feedback-card">
-        <img decoding="async" width="509" height="489" src="assets/w/depoimento-05.webp" loading="lazy" alt="Depoimento de cliente da Botica 5">
-        <figcaption></figcaption>
-    </figure>
-
-    <figure class="feedback-card">
-        <img decoding="async" width="301" height="334" src="assets/w/depoimento-06.webp" loading="lazy" alt="Depoimento de cliente da Botica 6">
-        <figcaption></figcaption>
-    </figure>
-
-    <figure class="feedback-card">
-        <img decoding="async" width="307" height="247" src="assets/w/depoimento-07.webp" loading="lazy" alt="Depoimento de cliente da Botica 7">
-        <figcaption></figcaption>
-    </figure>
-
-    <figure class="feedback-card">
-        <img decoding="async" width="520" height="509" src="assets/w/depoimento-08.webp" loading="lazy" alt="Depoimento de cliente da Botica 8">
-        <figcaption></figcaption>
-    </figure>
-
-    <figure class="feedback-card">
-        <img decoding="async" width="520" height="239" src="assets/w/depoimento-10.webp" loading="lazy" alt="Depoimento de cliente da Botica 10">
-        <figcaption></figcaption>
-    </figure>
-
-</div>
-
-        <div class="feedback-controls">
-            <button type="button"
-                aria-label="Imagem anterior"
-                onclick="moverFeedback(-1)">
-                &#8249;
-            </button>
-
-            <span>Deslize para ver mais</span>
-
-            <button type="button"
-                aria-label="Próxima imagem"
-                onclick="moverFeedback(1)">
-                &#8250;
-            </button>
-        </div>
-
-    </div>
-</section>
-
-<script>
-function moverFeedback(direcao) {
-    const carousel = document.getElementById('feedbackCarousel');
-    const card = carousel.querySelector('.feedback-card');
-
-    if (card) {
-        carousel.scrollBy({
-            left: direcao * (card.offsetWidth + 14),
-            behavior: 'smooth'
-        });
-    }
-}
-</script>
-<!-- FIM DA GALERIA DE COMENTÁRIOS -->
-
-<!-- 5b. USOS TRADICIONAIS: para que serve cada vidrinho -->
-<section class="grao">
-  <div class="wrap">
-    <p class="kicker kicker-claro rv">O que a tradição usava para cada coisa</p>
-    <h2 class="rv">Para cada incômodo do dia a dia, um vidrinho dos antigos</h2>
-    <p class="intro rv">No livro, você toca no que está sentindo e ele te leva direto ao vidrinho certo. Estes são os usos que passaram de geração em geração:</p>
+    <span class="eyebrow">Para cada incômodo</span>
+    <h2>Tem um vidrinho <mark>para o seu dia a dia</mark></h2>
+    <p class="sub">No livro, você toca no que está sentindo e vai direto ao vidrinho certo.</p>
     <div class="usos">
-      <div class="rv"><i>🍽️</i><div><b>Comi demais, a barriga pesou</b><p>Boldo, carqueja e o amargo de casca de laranja: os amargos que a tradição usa depois da comida gordurosa.</p><span class="tag">gotas na água</span></div></div>
-      <div class="rv"><i>🔥</i><div><b>Queimação no estômago</b><p>Espinheira-santa, a folha que o povo usa há gerações para azia e queimação.</p><span class="tag">gotas na água</span></div></div>
-      <div class="rv"><i>💨</i><div><b>Gases e barriga estufada</b><p>Erva-doce, hortelã e capim-santo, das mais antigas para a barriga estufada.</p><span class="tag">gotas na água</span></div></div>
-      <div class="rv"><i>😰</i><div><b>Nervoso, cabeça a mil</b><p>Melissa, camomila e capim-santo: os calmantes suaves de toda casa brasileira.</p><span class="tag">gotas na água</span></div></div>
-      <div class="rv"><i>🌙</i><div><b>O sono que não chega</b><p>Folha de maracujá, camomila e mulungu: os vidrinhos que a tradição usa nas noites teimosas.</p><span class="tag">gotas na água</span></div></div>
-      <div class="rv"><i>🤧</i><div><b>Garganta arranhando e tosse</b><p>Guaco, própolis e tomilho, e o gargarejo de casca de romã da vó.</p><span class="tag">gotas e gargarejo</span></div></div>
-      <div class="rv"><i>🦵</i><div><b>Perna cansada e pancada</b><p>A fricção de álcool de alecrim no fim do dia, e a compressa de arnica e erva-baleeira na pancada.</p><span class="tag fora">só por fora</span></div></div>
-      <div class="rv"><i>🩹</i><div><b>Pele irritada e vermelha</b><p>Compressa de calêndula, a florzinha alaranjada que é a planta da pele.</p><span class="tag fora">só por fora</span></div></div>
-      <div class="rv"><i>🧡</i><div><b>Junta dura de manhã</b><p>Cúrcuma e gengibre, as raízes da despensa que a tradição usa nas juntas.</p><span class="tag">gotas na água</span></div></div>
-      <div class="rv"><i>🦟</i><div><b>Mosquito na varanda</b><p>O álcool de cravo, costume antigo para espantar o mosquito pelo cheiro.</p><span class="tag fora">só por fora</span></div></div>
+      <div><b>Comi demais e a barriga pesou</b><em>gotas na água</em></div>
+      <div><b>Queimação no estômago</b><em>gotas na água</em></div>
+      <div><b>Gases e barriga estufada</b><em>gotas na água</em></div>
+      <div><b>Nervoso, cabeça a mil</b><em>gotas na água</em></div>
+      <div><b>O sono que não chega</b><em>gotas na água</em></div>
+      <div><b>Garganta arranhando e tosse</b><em>gotas e gargarejo</em></div>
+      <div><b>Junta dura de manhã</b><em>gotas na água</em></div>
+      <div><b>Perna cansada e pancada</b><em class="fora">só por fora</em></div>
+      <div><b>Pele irritada e vermelha</b><em class="fora">só por fora</em></div>
+      <div><b>Mosquito na varanda</b><em class="fora">só por fora</em></div>
     </div>
-    <div class="aviso-usos rv"><svg class="ic"><use href="#i-escudo"/></svg><p>São usos da tradição popular, para o conforto do dia a dia. <b>Não tratam doença e não substituem o remédio do médico.</b> Dor forte, febre, ou incômodo que não passa ou que sempre volta: procure o médico. E cada vidrinho do livro diz quem não pode usar.</p></div>
-    <div class="acao rv" style="margin-top:30px">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="usos">Quero acessar as 64 receitas<small>R$ <span data-preco="completo">37,00</span>, acesso na hora</small></a>
-      <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
+    <p class="aviso">Usos da tradição popular, para o conforto do dia a dia. <b>Não tratam doença e não substituem o remédio do médico.</b></p>
+    <div class="acao">
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="usos">Quero acessar as 64 receitas<small>R$ <span data-preco="completo">37,00</span> · acesso na hora</small></a>
     </div>
   </div>
 </section>
 
-<!-- 7. O QUE ACONTECE DEPOIS -->
-<section id="etapas" style="background:var(--papel)">
+<!-- 6. POR DENTRO (uma imagem só, sem carrossel) -->
+<section class="creme" id="por-dentro">
   <div class="wrap">
-    <h2 class="rv">O que acontece depois que você garante a sua Botica:</h2>
-    <ol class="linha-tempo">
-      <li class="rv"><small>⏱️ Hoje, em 5 minutos</small><h3>O acesso chega no seu e-mail.</h3><p>Você abre o livro no celular, marca no perfil de cuidado os remédios que toma e escolhe o primeiro vidrinho. Põe de molho em uns 10 minutos, com um vidro, a erva e o álcool de cereais.</p><figure class="etapa-foto"><img decoding="async" src="assets/w/etapa-1.webp" width="800" height="1000" alt="O acesso chega no seu e-mail." loading="lazy" onerror="fotoEtapaFalta(this,1)"></figure></li>
-      <li class="rv"><small>📅 Em 15 dias</small><h3>O primeiro vidrinho fica pronto.</h3><p>O livro avisa o dia de coar. Enquanto isso, você já põe os próximos de molho: o da digestão, o da calma, o de passar. O armário começa a ganhar cara de botica: vidro âmbar, rótulo impresso, data escrita.</p><figure class="etapa-foto"><img decoding="async" src="assets/w/etapa-2.webp" width="800" height="1066" alt="O primeiro vidrinho fica pronto." loading="lazy" onerror="fotoEtapaFalta(this,2)"></figure></li>
-      <li class="rv"><small>🏡 Em 1 a 2 meses</small><h3>A botica montada, e a família percebe.</h3><p>Almoço pesado? Tem o vidrinho amargo. Perna cansada no fim do dia? Tem a fricção de alecrim. Você vira a pessoa da família que sabe o que fazer, como a vó era. E cada vidrinho dura 1 ano.</p><figure class="etapa-foto"><img decoding="async" src="assets/w/etapa-3.webp" width="800" height="600" alt="A botica montada, e a família percebe." loading="lazy" onerror="fotoEtapaFalta(this,3)"></figure></li>
-    </ol>
-    <div class="acao rv">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="etapas">Quero minha Botica completa<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
-      <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
-    </div>
-  </div>
-</section>
-
-<!-- 9. A HISTÓRIA: O SABER QUE ESTÁ SUMINDO (06/12: enxuta; o comparativo que repetia as 3 razões saiu) -->
-<section style="background:var(--papel)">
-  <div class="wrap historia">
-    <h2 class="rv">O armário de vidrinhos da vó está sumindo em uma geração.</h2>
-    <p class="rv">Sua avó olhava o quintal e sabia qual folha ia para o vidro, qual raiz ia de molho na cachaça, qual álcool era de passar e qual era de pingar no copo. Ninguém anotava: passava de mãe para filha, na cozinha.</p>
-    <ul class="lembra rv">
-      <li><svg class="ic"><use href="#i-gota"/></svg><span>O vidrinho amargo que aparecia depois do almoço de domingo, umas gotas num copo d'água e pronto.</span></li>
-      <li><svg class="ic"><use href="#i-gota"/></svg><span>A fricção de álcool de alecrim nas pernas cansadas, no fim do dia.</span></li>
-      <li><svg class="ic"><use href="#i-gota"/></svg><span>O papelzinho escrito a lápis colado em cada vidro, para ninguém confundir.</span></li>
+    <span class="eyebrow">Tudo o que você vai receber</span>
+    <h2>Veja como é <mark>por dentro</mark></h2>
+    <figure class="mockup"><img src="assets/w/por-dentro.webp" width="1080" height="1080" alt="O livro aberto no celular: início, receita e ficha da planta" loading="lazy"></figure>
+    <span class="etiqueta">Acesso imediato</span>
+    <ul class="check">
+      <li>64 tinturas e garrafadas com a medida certa</li>
+      <li>Quem pode e quem não pode, em cada receita</li>
+      <li>Ache pelo que sente e vá direto ao vidrinho</li>
+      <li>Marque seus remédios e o livro avisa o que não combina</li>
+      <li>Lembra o dia de coar e a validade de cada vidrinho</li>
+      <li>75 rótulos prontos para imprimir</li>
     </ul>
-    <p class="destaque rv">O que sobrou foi:</p>
-    <ul class="xlist rv">
-      <li class="x">Garrafada de feira sem rótulo, sem dizer o que tem dentro, prometendo curar de tudo;</li>
-      <li class="x">Receita solta na internet mandando usar álcool de farmácia, que <b>não é de beber</b>;</li>
-      <li class="x">E você, com um pé de alecrim na janela, sem saber a medida.</li>
-    </ul>
-    <p class="rv">Não é culpa sua: ninguém anotou a medida. A Botica recupera o costume do jeito certo, com a medida escrita e os cuidados de cada vidrinho.</p>
-    <div class="acao rv">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="historia">Quero minha Botica completa<small>R$ <span data-preco="completo">37,00</span>, acesso na hora</small></a>
-      <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
-    </div>
+    <p class="na-hora"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span>Você recebe tudo na hora, no seu e-mail, logo depois do pagamento. Abre no celular e dá para imprimir.</span></p>
   </div>
 </section>
 
-<!-- 10. AMOSTRA: SUMÁRIO + CUIDADOS (o carrossel de prints subiu para logo depois do topo) -->
-<section class="grao">
+<!-- 7. PRESENTES -->
+<section>
   <div class="wrap">
-    <h2 class="rv">Veja uma pequena amostra do que tem na Botica</h2>
-
-    <ul class="amostra rv">
-      <li><b>Como tomar:</b> quantas gotas, em quanta água e quantas vezes, escrito em cada vidrinho.</li>
-      <li><b>O amargo de domingo:</b> boldo, carqueja, espinheira-santa, alcachofra, folha de goiabeira e os outros vidrinhos da digestão.</li>
-      <li><b>Os vidrinhos da calma:</b> camomila, melissa, maracujá, valeriana, flor de laranjeira e mais sete, para o fim do dia.</li>
-      <li><b>Os de passar:</b> arnica, alecrim, castanha-da-índia e erva-baleeira, com o “não beber” bem marcado no rótulo.</li>
-    </ul>
-
-    <div class="sumario rv">
-      <h3>Sumário</h3>
-      <p>A Botica dos Antigos · Edição 2.0</p>
-      <ol>
-        <li><span class="n">1</span><span class="t">O jeito certo de fazer</span><span class="pt"></span><span class="q">5 lições</span></li>
-        <li><span class="n">2</span><span class="t">Os vidrinhos da digestão</span><span class="pt"></span><span class="q">13</span></li>
-        <li><span class="n">3</span><span class="t">Os vidrinhos da calma e do sono</span><span class="pt"></span><span class="q">12</span></li>
-        <li><span class="n">4</span><span class="t">Garganta, tosse e peito</span><span class="pt"></span><span class="q">10</span></li>
-        <li><span class="n">5</span><span class="t">Os de passar: fricção e pancada</span><span class="pt"></span><span class="q">12</span></li>
-        <li><span class="n">6</span><span class="t">As raízes e cascas da despensa</span><span class="pt"></span><span class="q">10</span></li>
-        <li><span class="n">7</span><span class="t">As garrafadas, do jeito seguro</span><span class="pt"></span><span class="q">8</span></li>
-      </ol>
-    </div>
-
-    <h3 class="sub-tit rv">E os cuidados que ninguém te conta</h3>
-    <div class="cuid">
-      <div class="rv"><i>🥃</i><span><b>O álcool certo</b><p>Só álcool de beber: de cereais, cachaça ou vodka. Álcool de farmácia, de limpeza ou em gel nunca serve.</p></span></div>
-      <div class="rv"><i>🚫</i><span><b>Quem não pode</b><p>Grávida, criança, quem toma anticoagulante, remédio de pressão ou de dormir: cada vidrinho diz para quem pede atenção.</p></span></div>
-      <div class="rv"><i>🏷️</i><span><b>“Não beber” bem escrito</b><p>Os vidrinhos de passar (arnica, alecrim, calêndula) vêm marcados para ninguém confundir.</p></span></div>
-    </div>
-    <p class="intro rv" style="margin:22px auto 30px;font-size:.95rem">Tudo aqui é tradição popular: anda junto com o que o médico receitou, nunca no lugar.</p>
-
-    <div class="acao rv">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="amostra">Quero acessar as 64 receitas<small>R$ <span data-preco="completo">37,00</span> com os 4 presentes</small></a>
-      <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
-    </div>
-  </div>
-</section>
-
-<!-- 11. PRESENTES -->
-<section class="escuro grao">
-  <div class="wrap">
-    <h2 class="rv">Garantindo hoje, você ainda ganha:</h2>
-    <p class="intro rv">4 presentes dentro do mesmo livro, sem precisar baixar mais nada.</p>
-    <div class="bonus rv"><img decoding="async" src="assets/w/presente-1.webp" alt="" loading="lazy" onerror="this.outerHTML='<div class=capinha>👨‍👩‍👧</div>'"><div><p class="selo-b"><span>🎁 PRESENTE 1</span><s>R$ 37</s><b>GRÁTIS</b></p><h3>A Farmacinha Sem Álcool</h3><p>Glicerito, oximel, mel de ervas e cubinhos de chá congelado, mais a tabela de quem pode usar o quê na casa.</p></div></div>
-    <div class="bonus rv"><img decoding="async" src="assets/w/presente-2.webp" alt="" loading="lazy" onerror="this.outerHTML='<div class=capinha>🪴</div>'"><div><p class="selo-b"><span>🎁 PRESENTE 2</span><s>R$ 37</s><b>GRÁTIS</b></p><h3>Do Quintal pro Vidrinho</h3><p>As 10 ervas mais fáceis de plantar em vaso ou canteiro: como plantar, quando colher e como secar para o ano todo.</p></div></div>
-    <div class="bonus rv"><img decoding="async" src="assets/w/presente-3.webp" alt="" loading="lazy" onerror="this.outerHTML='<div class=capinha>🎁</div>'"><div><p class="selo-b"><span>🎁 PRESENTE 3</span><s>R$ 29</s><b>GRÁTIS</b></p><h3>Vidrinhos de Presente</h3><p>Sal de ervas, açúcar de canela, vinagre temperado, escalda-pés e sachê: presentes feitos à mão para o Natal.</p></div></div>
-    <div class="bonus rv"><img decoding="async" src="assets/w/presente-4.webp" alt="" loading="lazy" onerror="this.outerHTML='<div class=capinha>♻️</div>'"><div><p class="selo-b"><span>🎁 PRESENTE 4</span><s>R$ 27</s><b>GRÁTIS</b></p><h3>Não Jogue Fora</h3><p>Casca de laranja, gengibre murcho, talo de erva, maço que sobrou: o que ia para o lixo vira vidrinho e tempero.</p></div></div>
-  </div>
-</section>
-
-
-<!-- 12. OFERTA: tudo o que você recebe -->
-<section class="grao" id="oferta">
-  <div class="wrap">
-    <div class="stack">
-      <img decoding="async" class="capa-oferta" src="assets/w/capa-botica-64.webp" alt="Capa de A Botica dos Antigos" width="900" height="1200" loading="lazy" onerror="this.remove()">
-      <h2>Veja tudo o que você vai receber:</h2>
-      <ul class="stack-lista">
-        <li><svg class="ic"><use href="#i-check"/></svg><span>A Botica dos Antigos: 64 tinturas e garrafadas, perfil de cuidado e 75 rótulos</span><s>R$ 67</s></li>
-        <li><svg class="ic"><use href="#i-check"/></svg><span>Presente 1: A Farmacinha Sem Álcool</span><s>R$ 37</s></li>
-        <li><svg class="ic"><use href="#i-check"/></svg><span>Presente 2: Do Quintal pro Vidrinho</span><s>R$ 37</s></li>
-        <li><svg class="ic"><use href="#i-check"/></svg><span>Presente 3: Vidrinhos de Presente</span><s>R$ 29</s></li>
-        <li><svg class="ic"><use href="#i-check"/></svg><span>Presente 4: Não Jogue Fora</span><s>R$ 27</s></li>
-      </ul>
-      <p class="stack-total"><span>Total</span><s>R$ <span data-preco="antigo">197,00</span></s></p>
-      <p class="stack-hoje">Hoje você leva tudo por apenas</p>
-      <p class="preco"><sup>R$</sup><span data-preco="completo">37,00</span></p>
-      <p class="unico">pagamento único · <b>acesso imediato no e-mail</b></p>
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="oferta">Quero minha Botica completa<small>com os 4 presentes</small></a>
-      <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
-      <div class="selos-conf"><span><svg class="ic"><use href="#i-cadeado"/></svg>Compra 100% segura</span><span><svg class="ic"><use href="#i-escudo"/></svg>Garantia de 7 dias</span><span><svg class="ic"><use href="#i-celular"/></svg>Acesso vitalício</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- 13. GARANTIA -->
-<section style="background:var(--papel);padding:56px 0">
-  <div class="wrap">
-    <div class="garantia-caixa rv">
-      <svg class="selo-svg" viewBox="0 0 200 200" role="img" aria-label="Selo: 7 dias de garantia incondicional">
-        <defs>
-          <linearGradient id="sg-ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8d97e"/><stop offset=".5" stop-color="#e9a93b"/><stop offset="1" stop-color="#b8792a"/></linearGradient>
-          <path id="sg-cima" d="M38 100a62 62 0 0 1 124 0"/>
-          <path id="sg-baixo" d="M31 100a69 69 0 0 0 138 0"/>
-        </defs>
-        <path fill="url(#sg-ouro)" d="M196.0 100.0L187.7 107.7L194.5 116.7L185.0 122.8L190.2 132.8L179.8 137.2L183.1 148.0L172.1 150.5L173.5 161.7L162.2 162.2L161.7 173.5L150.5 172.1L148.0 183.1L137.2 179.8L132.8 190.2L122.8 185.0L116.7 194.5L107.7 187.7L100.0 196.0L92.3 187.7L83.3 194.5L77.2 185.0L67.2 190.2L62.8 179.8L52.0 183.1L49.5 172.1L38.3 173.5L37.8 162.2L26.5 161.7L27.9 150.5L16.9 148.0L20.2 137.2L9.8 132.8L15.0 122.8L5.5 116.7L12.3 107.7L4.0 100.0L12.3 92.3L5.5 83.3L15.0 77.2L9.8 67.2L20.2 62.8L16.9 52.0L27.9 49.5L26.5 38.3L37.8 37.8L38.3 26.5L49.5 27.9L52.0 16.9L62.8 20.2L67.2 9.8L77.2 15.0L83.3 5.5L92.3 12.3L100.0 4.0L107.7 12.3L116.7 5.5L122.8 15.0L132.8 9.8L137.2 20.2L148.0 16.9L150.5 27.9L161.7 26.5L162.2 37.8L173.5 38.3L172.1 49.5L183.1 52.0L179.8 62.8L190.2 67.2L185.0 77.2L194.5 83.3L187.7 92.3Z"/>
-        <circle cx="100" cy="100" r="80" fill="#2f5a34"/>
-        <circle cx="100" cy="100" r="74" fill="none" stroke="#e9a93b" stroke-width="1.6"/>
-        <circle cx="100" cy="100" r="47" fill="none" stroke="#e9a93b" stroke-width="1" stroke-dasharray="2 3" opacity=".8"/>
-        <text font-family="Segoe UI,Arial,sans-serif" font-size="10.2" font-weight="800" letter-spacing="1.3" fill="#f8e6b4"><textPath href="#sg-cima" startOffset="50%" text-anchor="middle">GARANTIA INCONDICIONAL</textPath></text>
-        <text font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="2" fill="#f8e6b4"><textPath href="#sg-baixo" startOffset="50%" text-anchor="middle">★ DINHEIRO DE VOLTA ★</textPath></text>
-        <text x="100" y="114" text-anchor="middle" font-family="Palatino Linotype,Georgia,serif" font-size="58" font-weight="700" fill="#fbf2da">7</text>
-        <text x="100" y="135" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="3" fill="#e9a93b">DIAS</text>
-      </svg>
-      <h2>Experimente por 7 dias sem preocupação</h2>
-      <p>Abra o livro, escolha o seu primeiro vidrinho, ponha de molho. Se em até 7 dias você achar que não é para você, por qualquer motivo, é só pedir o reembolso e devolvemos todo o seu dinheiro.</p>
-      <ul class="garantia-pontos">
-        <li><svg class="ic"><use href="#i-check"/></svg><span><b>100% do valor de volta</b>, sem descontar nada</span></li>
-        <li><svg class="ic"><use href="#i-check"/></svg><span><b>Sem perguntas</b> e sem burocracia</span></li>
-        <li><svg class="ic"><use href="#i-escudo"/></svg><span>Direito garantido pelo <b>Código de Defesa do Consumidor</b> (art. 49)</span></li>
-      </ul>
-      <p class="forte">O risco é todo nosso.</p>
-    </div>
-  </div>
-</section>
-
-<!-- 14. PARA QUEM É / NÃO É -->
-<section class="grao">
-  <div class="wrap">
-    <h2 class="rv">Para quem é</h2>
-    <ul class="para-quem rv" style="margin-top:22px">
-      <li><svg class="ic"><use href="#i-check"/></svg><span>Para quem lembra do armário de vidrinhos da vó e quer o seu.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span>Para quem gosta de cuidar da casa com o que vem do quintal e da feira.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span>Para quem quer fazer do jeito certo, sabendo quem pode e quem não pode tomar.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span>Para quem quer dar um presente feito à mão neste Natal.</span></li>
-    </ul>
-    <h2 class="rv" style="margin-top:40px">Para quem não é</h2>
-    <ul class="nao-e rv" style="margin-top:22px">
-      <li>Para quem quer trocar o remédio do médico por gotinha. Aqui é costume, não tratamento.</li>
-      <li>Para quem procura promessa de cura. Isso a Botica não faz, e desconfie de quem faz.</li>
-    </ul>
-  </div>
-</section>
-
-<!-- 15. CARTA DO SEU ANTÔNIO -->
-<section class="carta-sec">
-  <div class="wrap">
-    <p class="kicker kicker-claro rv">Quem vai te ensinar</p>
-    <h2 class="rv">Uma palavra do Seu Antônio</h2>
-    <figure class="foto-antonio rv">
-      <span class="fita" aria-hidden="true"></span>
-      <img decoding="async" src="assets/w/antonio-alpendre.webp" alt="Seu Antônio sorrindo no alpendre de casa" width="800" height="1000" loading="lazy">
-      <figcaption>Seu Antônio, no alpendre de casa</figcaption>
-    </figure>
-    <div class="carta-papel rv">
-      <p class="capitular">Eu cresci vendo minha avó encher o armário de vidrinhos. Cada um com seu papelzinho escrito a lápis, cada um com a sua hora de usar.</p>
-      <p>Hoje o que eu vejo por aí me preocupa: tintura com álcool sendo dada para criança, gente misturando erva com remédio sem saber.</p>
-      <blockquote>“Eu juntei neste livro o jeito certo de fazer: a erva, a medida, os dias de molho, como tomar e, principalmente, quem não pode.”</blockquote>
-      <p>Para cada vidrinho com álcool, tem a versão sem álcool. E em todo vidrinho eu escrevo com todas as letras: não é remédio de médico. É o costume dos antigos, devolvido para dentro da sua casa.</p>
-      <p class="assina"><span>Seu Antônio</span><small>do Manual dos Antigos</small></p>
-    </div>
-  </div>
-</section>
-
-<!-- 16. FAQ -->
-<section class="grao">
-  <div class="wrap faq">
-    <h2 class="rv" style="margin-bottom:26px">Dúvidas frequentes</h2>
-    <details><summary>Como eu recebo?<svg class="ic"><use href="#i-seta"/></svg></summary><div class="resp"><p>Assim que o pagamento é aprovado, o acesso chega no seu e-mail. Abre direto no celular, sem baixar aplicativo. Dá para salvar em PDF e imprimir também.</p></div></details>
-    <details><summary>Eu nunca fiz nada disso. Vou conseguir?<svg class="ic"><use href="#i-seta"/></svg></summary><div class="resp"><p>Vai. A primeira parte do livro ensina o jeito certo do zero, e todo vidrinho segue a mesma regra: erva, álcool, 15 dias de molho, coa e guarda. O livro ainda avisa o dia de coar.</p></div></details>
-    <details><summary>Onde eu acho as ervas?<svg class="ic"><use href="#i-seta"/></svg></summary><div class="resp"><p>Quase todas estão secas em casa de produtos naturais, feira e mercado (camomila, boldo, erva-doce, canela, cravo, gengibre). Várias dá para plantar em vaso, e o segundo presente ensina como.</p></div></details>
-    <details><summary>Tomo remédio. Posso usar?<svg class="ic"><use href="#i-seta"/></svg></summary><div class="resp"><p>Cada vidrinho diz para quem pede atenção, e o livro tem o “perfil de cuidado”: você marca os seus remédios e ele destaca o que não combina. Mesmo assim, mostre ao seu médico antes, principalmente se usa anticoagulante, remédio de pressão, de diabetes ou de dormir.</p></div></details>
-    <details><summary>E se eu não gostar?<svg class="ic"><use href="#i-seta"/></svg></summary><div class="resp"><p>Você tem 7 dias de garantia. Pediu o reembolso dentro desse prazo, devolvemos tudo, sem perguntas.</p></div></details>
-    <details><summary>O acesso é para sempre?<svg class="ic"><use href="#i-seta"/></svg></summary><div class="resp"><p>Sim. Pagamento único, sem mensalidade. O livro fica com você.</p></div></details>
-  </div>
-</section>
-
-<!-- 17. CTA FINAL -->
-<section class="escuro grao final">
-  <div class="wrap">
-    <h2>Daqui a 15 dias, o seu primeiro vidrinho pode estar pronto.</h2>
-    <p class="intro">Um almoço pesado. Uma perna cansada no fim do dia. Você abre o armário, pega o vidrinho âmbar que você mesmo preparou e cuida de quem você ama, como a vó fazia.</p>
-    <p class="intro"><b style="color:#fbf2da">E hoje custa menos que uma pizza.</b></p>
-    <div class="preco-final">
-      <p class="preco"><sup>R$</sup><span data-preco="completo">37,00</span></p>
-      <p class="unico">pagamento único · acesso na hora</p>
+    <span class="eyebrow">Garantindo hoje</span>
+    <h2>Você ainda ganha <mark>4 presentes</mark></h2>
+    <p class="sub">Dentro do mesmo acesso, sem baixar mais nada.</p>
+    <div class="capas-corre" aria-hidden="true"><div class="capas-trilho">
+      <img src="assets/w/capa-botica-64.webp" alt="" loading="lazy"><img src="assets/w/presente-1.webp" alt="" loading="lazy"><img src="assets/w/presente-2.webp" alt="" loading="lazy"><img src="assets/w/presente-3.webp" alt="" loading="lazy"><img src="assets/w/presente-4.webp" alt="" loading="lazy">
+      <img src="assets/w/capa-botica-64.webp" alt="" loading="lazy"><img src="assets/w/presente-1.webp" alt="" loading="lazy"><img src="assets/w/presente-2.webp" alt="" loading="lazy"><img src="assets/w/presente-3.webp" alt="" loading="lazy"><img src="assets/w/presente-4.webp" alt="" loading="lazy">
+    </div></div>
+    <div class="presentes">
+      <div class="presente"><div class="num"><small>PRESENTE</small><b>1</b></div><div><h3>A Farmacinha Sem Álcool</h3><p>A versão sem álcool dos vidrinhos: glicerito, oximel e mel de ervas, com quem pode usar o quê.</p><s>Valor normal: R$ 37,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
+      <div class="presente"><div class="num"><small>PRESENTE</small><b>2</b></div><div><h3>Do Quintal pro Vidrinho</h3><p>As 10 ervas mais fáceis de plantar em vaso: como plantar, colher e secar.</p><s>Valor normal: R$ 37,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
+      <div class="presente"><div class="num"><small>PRESENTE</small><b>3</b></div><div><h3>Vidrinhos de Presente</h3><p>Sal de ervas, açúcar de canela, escalda-pés e sachê: presentes feitos à mão para o Natal.</p><s>Valor normal: R$ 29,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
+      <div class="presente"><div class="num"><small>PRESENTE</small><b>4</b></div><div><h3>Não Jogue Fora</h3><p>Casca de laranja, gengibre murcho, talo de erva: o que ia para o lixo vira vidrinho e tempero.</p><s>Valor normal: R$ 27,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
     </div>
     <div class="acao">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="final">Quero minha Botica completa<small>com os 4 presentes</small></a>
-      <p class="garantia-linha"><svg class="ic"><use href="#i-check"/></svg>Garantia incondicional de 7 dias</p>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="presentes">Quero os 4 presentes<small>junto com as 64 receitas, por R$ <span data-preco="completo">37,00</span></small></a>
     </div>
   </div>
 </section>
 
-<!-- 18. RODAPÉ -->
+<!-- 8. O QUE ACONTECE DEPOIS -->
+<section class="creme" id="etapas">
+  <div class="wrap">
+    <span class="eyebrow">Depois da compra</span>
+    <h2>O que acontece <mark>depois que você garante</mark></h2>
+    <ol class="etapas">
+      <li><small>Hoje, em 5 minutos</small><h3>O acesso chega no seu <span style="white-space:nowrap">e-mail.</span></h3><p>Abra no celular, marque os remédios que você toma e ponha o primeiro vidrinho de molho.</p><figure><img src="assets/w/etapa-1.webp" width="800" height="1000" alt="Mulher sorrindo com o livro aberto no celular" loading="lazy"></figure></li>
+      <li><small>Em 15 dias</small><h3>O primeiro vidrinho fica pronto.</h3><p>O livro avisa o dia de coar. Enquanto isso, os próximos já estão de molho.</p><figure><img src="assets/w/etapa-2.webp" width="800" height="1066" alt="Mulher com uma cesta de vidrinhos rotulados" loading="lazy"></figure></li>
+      <li><small>Em 1 a 2 meses</small><h3>A botica montada, e a família percebe.</h3><p>Almoço pesado, perna cansada: você abre o armário e sabe o que fazer, como a vó sabia.</p><figure><img src="assets/w/etapa-3.webp" width="800" height="600" alt="Avó pingando gotas na xícara da neta" loading="lazy"></figure></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 9. OFERTA -->
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <span class="eyebrow">A oferta de hoje</span>
+    <h2>Leve a Botica completa</h2>
+    <div class="pacote">
+      <span class="mais">★ Tudo incluso</span>
+      <h3>A Botica dos Antigos</h3>
+      <p class="desc">64 tinturas e garrafadas + 4 presentes</p>
+      <img class="capa-of" src="assets/w/capa-botica-64.webp" width="450" height="600" alt="Capa de A Botica dos Antigos" loading="lazy">
+      <ul class="check">
+        <li>64 tinturas e garrafadas com a medida certa</li>
+        <li>Perfil de cuidado e 75 rótulos para imprimir</li>
+      </ul>
+      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 1</small>A Farmacinha Sem Álcool</span><em>GRÁTIS</em></p>
+      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 2</small>Do Quintal pro Vidrinho</span><em>GRÁTIS</em></p>
+      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 3</small>Vidrinhos de Presente</span><em>GRÁTIS</em></p>
+      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 4</small>Não Jogue Fora</span><em>GRÁTIS</em></p>
+      <ul class="check" style="margin-top:16px">
+        <li>Acesso para sempre · pagamento único</li>
+        <li>Garantia de 7 dias</li>
+      </ul>
+      <p class="valor-de">Valor de tudo isso: <s>R$ <span data-preco="antigo">197,00</span></s></p>
+      <span class="economia">ECONOMIZE R$ 160,00</span>
+      <p class="por">Por apenas</p>
+      <p class="preco"><sup>R$</sup><span data-preco="completo">37,00</span></p>
+      <p class="unico">Pagamento único</p>
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="oferta">Quero minha Botica completa<small>com os 4 presentes</small></a>
+      <p class="seguro"><span>🔒 Compra segura</span><span>Pix ou cartão</span><span>Acesso na hora</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 10. GARANTIA -->
+<section class="creme">
+  <div class="wrap">
+    <div class="garantia">
+      <svg class="selo" viewBox="0 0 200 200" role="img" aria-label="7 dias de garantia">
+        <defs><radialGradient id="go" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ffe7a3"/><stop offset=".55" stop-color="#e3a21a"/><stop offset="1" stop-color="#a8650a"/></radialGradient></defs>
+        <circle cx="100" cy="100" r="96" fill="url(#go)"/><circle cx="100" cy="100" r="84" fill="none" stroke="#fff3cf" stroke-width="2" opacity=".8"/>
+        <circle cx="100" cy="100" r="76" fill="#fff6dc"/>
+        <text x="100" y="112" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="70" font-weight="900" fill="#1a1206">7</text>
+        <text x="100" y="138" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="14" font-weight="900" letter-spacing="1.5" fill="#1a1206">DIAS DE</text>
+        <text x="100" y="155" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="14" font-weight="900" letter-spacing="1.5" fill="#1a1206">GARANTIA</text>
+      </svg>
+      <h2>Garantia incondicional de 7 dias</h2>
+      <p>Abra o livro e faça o seu primeiro vidrinho. Se em 7 dias achar que não é para você, é só pedir e <b>devolvemos 100% do seu dinheiro</b>, sem perguntas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 11. SEU ANTÔNIO (curto) -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Quem vai te ensinar</span>
+    <h2 style="margin-bottom:22px">Uma palavra do <mark>Seu Antônio</mark></h2>
+    <div class="antonio">
+      <img src="assets/w/antonio-alpendre.webp" width="700" height="875" alt="Seu Antônio sorrindo no alpendre de casa" loading="lazy">
+      <div>
+        <p>“Juntei neste livro o jeito certo de fazer: a erva, a medida, os dias de molho e, principalmente, quem não pode tomar. Não é remédio de médico. É o costume dos antigos, de volta à sua casa.”</p>
+        <p class="ass">Seu Antônio<small>autor de A Botica dos Antigos</small></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. FAQ -->
+<section class="creme">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Como eu recebo?</summary><div class="resp"><p>Assim que o pagamento é aprovado, o acesso chega no seu e-mail. Abre direto no celular, sem baixar aplicativo, e dá para imprimir.</p></div></details>
+      <details><summary>Nunca fiz nada disso. Vou conseguir?</summary><div class="resp"><p>Vai. A primeira parte ensina o jeito certo do zero, e todo vidrinho segue a mesma regra: erva, álcool, 15 dias de molho, coa e guarda.</p></div></details>
+      <details><summary>Onde eu acho as ervas?</summary><div class="resp"><p>Quase todas estão secas em casa de produtos naturais, feira e mercado. Várias dá para plantar em vaso, e o segundo presente ensina como.</p></div></details>
+      <details><summary>Tomo remédio. Posso usar?</summary><div class="resp"><p>Cada vidrinho diz para quem pede atenção, e você marca os seus remédios no livro para ele avisar o que não combina. Mesmo assim, mostre ao seu médico antes, principalmente se usa anticoagulante, remédio de pressão, de diabetes ou de dormir.</p></div></details>
+      <details><summary>E se eu não gostar?</summary><div class="resp"><p>Você tem 7 dias de garantia. Pediu o reembolso nesse prazo, devolvemos tudo, sem perguntas.</p></div></details>
+      <details><summary>Vou pagar todo mês?</summary><div class="resp"><p>Não. É pagamento único, sem mensalidade, e o acesso é para sempre.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 13. FINAL -->
+<section class="final">
+  <div class="wrap">
+    <h2>Daqui a 15 dias, o seu primeiro vidrinho <mark>pode estar pronto</mark></h2>
+    <p class="preco"><sup>R$</sup><span data-preco="completo">37,00</span></p>
+    <p class="unico">pagamento único · acesso na hora</p>
+    <div class="acao">
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="final">Quero aproveitar a oferta<small>com os 4 presentes</small></a>
+      <p class="oks"><span>Compra segura</span><span>Pix ou cartão</span><span>7 dias de garantia</span></p>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
-    <p>Aviso: A Botica dos Antigos é conteúdo de tradição popular, com fins informativos. Não é remédio de médico e não substitui a orientação do seu doutor. As tinturas e garrafadas contêm álcool.</p>
+    <p><b>A Botica dos Antigos</b> · livro digital de uso individual.</p>
+    <p>Conteúdo de tradição popular, com fins informativos. Não é remédio de médico e não substitui consulta, diagnóstico nem tratamento. As tinturas e garrafadas contêm álcool. Se você usa remédio controlado, está grávida ou amamentando, fale com o seu médico antes.</p>
     <p>Pagamento processado com segurança pela plataforma de checkout. © A Botica dos Antigos. Todos os direitos reservados.</p>
     <p id="suporte" hidden>Dúvidas antes de comprar? Escreva para <a href="#"></a></p>
   </div>
 </footer>
 
-<!-- BARRA FIXA DE COMPRA (só no celular): aparece depois que o primeiro botão sai da tela e some quando outro botão de compra está à vista -->
 <div class="barra-fixa" id="barraFixa" aria-hidden="true">
-  <div class="barra-preco"><b>R$ <span data-preco="completo">37,00</span></b><small>pagamento único<br>acesso imediato</small></div>
-  <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="fixo" tabindex="-1">Quero minha Botica completa</a>
+  <div class="pr"><b>R$ <span data-preco="completo">37,00</span></b><small>pagamento único</small></div>
+  <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="fixo" tabindex="-1">Quero minha Botica</a>
 </div>
 
 <script>
-/* ===== CONFIGURAÇÃO: troque aqui preços, links do checkout e e-mail de suporte ===== */
 const CONFIG = {
   precos: { completo: "37,00", antigo: "197,00" },
-  checkout: {
-    completo: "https://go.perfectpay.com.br/PPU38CQHULB",  // Botica Completa: confira se o preço na PerfectPay é R$ 37,00
-  },
-  suporte: "",  // ex.: "contato@seudominio.com.br" — vazio esconde a linha de suporte no rodapé
+  checkout: { completo: "https://go.perfectpay.com.br/PPU38CQHULB" },
+  suporte: "",
 };
-
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const num = v => parseFloat(String(v).replace('.', '').replace(',', '.'));
 
-// Preços e diferença do popup
 $$('[data-preco]').forEach(el => { const v = CONFIG.precos[el.dataset.preco]; if (v) el.textContent = v; });
 
 // Links do checkout com UTMs repassadas da URL
@@ -1283,25 +525,42 @@ const utm = location.search.replace(/^\?/, '');
 const comUtm = u => u + (utm && !u.startsWith('#') ? (u.includes('?') ? '&' : '?') + utm : '');
 $$('[data-checkout]').forEach(a => { a.href = comUtm(CONFIG.checkout[a.dataset.checkout]); });
 
-// Pixel
+// Pixel (Meta + TikTok)
 const track = (ev, data) => {
   if (window.fbq) fbq('track', ev, data);
-  // TikTok: mesmos eventos (ViewContent / InitiateCheckout), no formato que o TikTok pede
   try {
     if (window.ttq) ttq.track(ev, Object.assign({ content_type: 'product',
       contents: [{ content_id: 'botica-' + (data.content_name || 'completo'), content_type: 'product', content_name: 'A Botica dos Antigos' }] },
       data.value ? { value: data.value, currency: data.currency } : {}));
   } catch (e) {}
 };
-$$('[data-checkout]').forEach(a => a.addEventListener('click', e => {
+$$('[data-checkout]').forEach(a => a.addEventListener('click', () => {
   track('InitiateCheckout', { value: num(CONFIG.precos[a.dataset.checkout]), currency: 'BRL', content_name: a.dataset.checkout });
 }));
-
-// Clique em cada botão vira um evento no Clarity (cta_topo, cta_fixo, cta_final...). Não vai para o Meta: o InitiateCheckout continua só o de cima.
 $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (window.clarity) clarity('event', 'cta_' + a.dataset.cta); } catch (e) {} }));
 
-// Barra fixa de compra (celular): aparece depois que o primeiro botão sai por cima da tela,
-// some quando algum botão de compra está bem à vista ou quando chega no rodapé
+// Faixa vermelha: data de hoje e contagem até a meia-noite (horário do aparelho)
+(function () {
+  const d = $('#faixaData'), r = $('#faixaRel'), dois = n => String(n).padStart(2, '0');
+  const tick = () => {
+    const agora = new Date(), fim = new Date(agora); fim.setHours(24, 0, 0, 0);
+    const s = Math.max(0, Math.floor((fim - agora) / 1000));
+    d.textContent = dois(agora.getDate()) + '/' + dois(agora.getMonth() + 1) + '/' + agora.getFullYear();
+    r.textContent = dois(Math.floor(s / 3600)) + ':' + dois(Math.floor(s % 3600 / 60)) + ':' + dois(s % 60);
+  };
+  tick(); setInterval(tick, 1000);
+  const ajusta = () => document.body.style.setProperty('--alt-faixa', $('#faixa').offsetHeight + 'px');
+  ajusta(); addEventListener('resize', ajusta);
+})();
+
+// Depoimentos: setas
+$$('[data-mover]').forEach(b => b.addEventListener('click', () => {
+  const c = $('#carrossel'), f = c.querySelector('figure');
+  if (f) c.scrollBy({ left: +b.dataset.mover * (f.offsetWidth + 14), behavior: calmo ? 'auto' : 'smooth' });
+}));
+
+// Barra fixa de compra (celular): aparece depois que o primeiro botão sai da tela,
+// some quando outro botão de compra está à vista ou no rodapé
 (function () {
   const barra = $('#barraFixa'), topo = $('#cta-topo'), rodape = $('footer');
   if (!barra || !topo || !('IntersectionObserver' in window)) return;
@@ -1309,7 +568,7 @@ $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (wind
   const vistos = new Set(); let noRodape = false, pedido = false;
   const atualizar = () => {
     pedido = false;
-    const passou = topo.getBoundingClientRect().bottom < 0;  // medido na hora: vale também para saltos rápidos de rolagem
+    const passou = topo.getBoundingClientRect().bottom < 0;
     const mostrar = mq.matches && passou && vistos.size === 0 && !noRodape;
     barra.classList.toggle('on', mostrar);
     barra.setAttribute('aria-hidden', mostrar ? 'false' : 'true');
@@ -1323,53 +582,17 @@ $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (wind
     atualizar();
   }, { threshold: [0, .6] });
   addEventListener('scroll', () => { if (!pedido) { pedido = true; requestAnimationFrame(atualizar); } }, { passive: true });
-  $$('.acao .btn[data-checkout]').forEach(b => io.observe(b)); io.observe(rodape);
-  if (mq.addEventListener) mq.addEventListener('change', atualizar); else if (mq.addListener) mq.addListener(atualizar);
+  $$('.acao .btn[data-checkout], .pacote .btn').forEach(b => io.observe(b)); io.observe(rodape);
 })();
 
-// Suporte no rodapé
 if (CONFIG.suporte) { const sup = $('#suporte'), a = sup.querySelector('a'); a.href = 'mailto:' + CONFIG.suporte; a.textContent = CONFIG.suporte; sup.hidden = false; }
 
-// Carrossel "por dentro"
+// ViewContent quando a oferta aparece
 (function () {
-  const trilho = $('#trilho'), pontos = $('#pontos'), telas = [...trilho.children];
-  telas.forEach(t => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Ver tela'); b.addEventListener('click', () => t.scrollIntoView({ behavior: calmo ? 'auto' : 'smooth', inline: 'center', block: 'nearest' })); pontos.appendChild(b); });
-  const marcar = () => {
-    const meio = trilho.scrollLeft + trilho.clientWidth / 2; let perto = 0, menor = Infinity;
-    telas.forEach((t, i) => { const d = Math.abs(t.offsetLeft + t.offsetWidth / 2 - meio); if (d < menor) { menor = d; perto = i; } });
-    [...pontos.children].forEach((b, i) => b.classList.toggle('on', i === perto));
-  };
-  trilho.addEventListener('scroll', () => requestAnimationFrame(marcar), { passive: true }); marcar();
+  const of = $('#oferta'); if (!of || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(ents => { if (ents[0].isIntersecting) { track('ViewContent', { content_name: 'Oferta Botica' }); io.disconnect(); } }, { threshold: .12 });
+  io.observe(of);
 })();
-
-// FAQ com altura animada
-$$('.faq details').forEach(d => {
-  const s = d.querySelector('summary'), r = d.querySelector('.resp');
-  s.addEventListener('click', e => {
-    if (calmo || !r.animate) return; e.preventDefault();
-    if (d.open) r.animate([{ height: r.offsetHeight + 'px' }, { height: '0px' }], { duration: 260, easing: 'ease-out' }).onfinish = () => d.open = false;
-    else { d.open = true; r.animate([{ height: '0px' }, { height: r.offsetHeight + 'px' }], { duration: 300, easing: 'ease-out' }); }
-  });
-});
-
-// Números que contam ao aparecer
-function contar(el) {
-  const fim = +el.dataset.conta; if (calmo) return;
-  const t0 = performance.now(), dur = 900;
-  const passo = t => { const p = Math.min(1, (t - t0) / dur); el.textContent = Math.round(fim * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(passo); };
-  el.textContent = '0'; requestAnimationFrame(passo);
-}
-
-// Entrada das seções + ViewContent na oferta
-const oferta = $('#oferta'); let vcFeito = false;
-if ('IntersectionObserver' in window) {
-  const io = new IntersectionObserver(ents => ents.forEach(en => {
-    if (en.target === oferta) { if (en.isIntersecting && !vcFeito) { vcFeito = true; track('ViewContent', { content_name: 'Oferta Botica' }); } return; }
-    if (en.isIntersecting) { en.target.classList.add('vis'); en.target.querySelectorAll('[data-conta]').forEach(contar); io.unobserve(en.target); }
-  }), { threshold: .12 });
-  $$('.rv').forEach(el => io.observe(el)); io.observe(oferta);
-  $$('.hero [data-conta]').forEach(contar);
-} else $$('.rv').forEach(el => el.classList.add('vis'));
 </script>
 </body>
 </html>
