@@ -163,9 +163,8 @@ mark{color:var(--verm);background:linear-gradient(transparent 60%,var(--marca) 6
 
 /* presentes */
 .capas-corre{overflow:hidden;margin:24px -18px 8px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.capas-trilho{display:flex;gap:14px;width:max-content;animation:corre 30s linear infinite;padding:8px 0 18px}
+.capas-trilho{display:flex;gap:14px;width:max-content;animation:corre 15s linear infinite;will-change:transform;pointer-events:none;padding:8px 0 18px}
 .capas-trilho img{width:150px;height:200px;object-fit:cover;border-radius:10px;box-shadow:0 12px 22px -10px rgba(40,22,4,.6)}
-.capas-corre:hover .capas-trilho,.capas-corre:active .capas-trilho{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){.capas-trilho{animation:none}}
 .presentes{display:grid;gap:14px;margin-top:18px}
 .presente{display:flex;gap:14px;background:#fff;border:1px solid var(--linha);border-left:5px solid var(--verm-2);border-radius:16px;padding:16px;box-shadow:var(--sombra)}
