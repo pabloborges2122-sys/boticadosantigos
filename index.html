@@ -143,13 +143,11 @@ mark{color:var(--verm);background:linear-gradient(transparent 60%,var(--marca) 6
 .setas{display:flex;justify-content:center;gap:16px;margin-top:10px}
 .setas button{width:50px;height:50px;border-radius:50%;border:1px solid var(--linha);background:#fff;color:var(--tinta);font-size:28px;line-height:1;cursor:pointer;box-shadow:var(--sombra)}
 
-/* topo curto (15/12): título, imagem, preço e botão cabem na primeira tela do celular */
+/* topo (15/12): letras e espaços menores; imagem no formato quadrado original */
 .hero{padding:16px 0 30px}
 .hero h1{font-size:clamp(25px,7.1vw,40px)}
 .hero .sub{font-size:clamp(16px,4.3vw,19px);line-height:1.4;margin-top:8px}
 .hero .capa{margin-top:14px}
-.hero .capa a{border-radius:18px}
-.hero .capa img{aspect-ratio:16/9;object-fit:cover;object-position:50% 12%}
 .hero .acao{margin-top:14px}
 
 /* depoimentos em destaque (15/12) */
@@ -159,9 +157,12 @@ mark{color:var(--verm);background:linear-gradient(transparent 60%,var(--marca) 6
 .depo .sub{color:#d5e3d8;font-size:17px;margin-top:10px}
 .estrelas{display:flex;justify-content:center;gap:6px;margin-bottom:14px}
 .estrelas svg{width:38px;height:38px;fill:#ffc72e;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
-.depo .carrossel{align-items:flex-start}
-.depo .slide{flex:0 0 88%;max-width:400px;scroll-snap-align:center;display:grid;gap:14px}
-.depo .carrossel figure{max-width:none;border:0;padding:20px 14px 16px;box-shadow:0 18px 34px -16px rgba(0,0,0,.6)}
+.depo .grupo+.grupo{margin-top:34px}
+.depo h3{color:#fff;text-align:center;font-size:19px;margin-top:26px}
+.depo .prints figure{flex:0 0 76%;max-width:310px;border:0;border-radius:26px;padding:0;overflow:hidden;background:#fff;box-shadow:0 18px 34px -14px rgba(0,0,0,.65)}
+.depo .prints img{border-radius:0}
+.depo .coments figure{flex:0 0 86%;max-width:390px;border:0;display:flex;flex-direction:column;padding:20px 14px 16px;box-shadow:0 18px 34px -16px rgba(0,0,0,.6)}
+.depo .coments .quem{margin-top:auto;padding-top:14px}
 .depo figcaption{font-family:var(--titulo);font-weight:900;font-size:21px;line-height:1.2;color:var(--verde-esc);padding:0 4px 14px}
 .depo .carrossel .facebook .msg{background:#ededf1;padding:8px 4px}
 .depo .carrossel .msg{width:100%;height:auto;max-height:none;aspect-ratio:auto;border-radius:14px;border:1px solid #e6e6e6}
@@ -314,16 +315,20 @@ footer p+p{margin-top:8px}
   <div class="wrap">
     <div class="estrelas" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg></div>
     <h2>Quem já fez o primeiro vidrinho <mark>conta como foi</mark></h2>
-    <p class="sub">Mensagens que chegaram no WhatsApp e nos comentários. Arraste para o lado e leia.</p>
-    <div class="carrossel" id="carrossel">
-      <div class="slide">
-      <figure class="whatsapp">
-        <figcaption>“Tá bem explicadinho e dá pra fazer sem medo”</figcaption>
-        <img class="msg" src="assets/w/depo-vanessa.webp" width="663" height="526" loading="lazy" alt="Mensagem de Vanessa Rocha">
-        <p class="quem"><img src="assets/w/depo-vanessa-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Vanessa Rocha</b>Mensagem no WhatsApp</span></p>
-      </figure>
+    <p class="sub">Arraste para o lado e leia as mensagens.</p>
+    <div class="grupo">
+      <h3>Mensagens no WhatsApp</h3>
+      <div class="carrossel prints">
+        <figure><img src="assets/w/print-vanessa.webp" width="800" height="1488" loading="lazy" alt="Print da conversa no WhatsApp com Vanessa Rocha"></figure>
+        <figure><img src="assets/w/print-luciana.webp" width="800" height="1488" loading="lazy" alt="Print da conversa no WhatsApp com Luciana Pires"></figure>
+        <figure><img src="assets/w/print-nair.webp" width="800" height="1488" loading="lazy" alt="Print da conversa no WhatsApp com Dona Nair"></figure>
+        <figure><img src="assets/w/print-sueli.webp" width="800" height="1488" loading="lazy" alt="Print da conversa no WhatsApp com Sueli Martins"></figure>
       </div>
-      <div class="slide">
+      <div class="setas"><button type="button" aria-label="Anterior" data-mover="-1">‹</button><button type="button" aria-label="Próximo" data-mover="1">›</button></div>
+    </div>
+    <div class="grupo">
+      <h3>Comentários no Facebook</h3>
+      <div class="carrossel coments">
       <figure class="facebook">
         <figcaption>“Já fiz a tintura de alecrim e a de gengibre”</figcaption>
         <img class="msg" src="assets/w/depo-maria.webp" width="660" height="216" loading="lazy" alt="Mensagem de Maria de Lourdes Silva">
@@ -334,15 +339,6 @@ footer p+p{margin-top:8px}
         <img class="msg" src="assets/w/depo-joao.webp" width="660" height="134" loading="lazy" alt="Mensagem de João Batista Ferreira">
         <p class="quem"><img src="assets/w/depo-joao-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>João Batista Ferreira</b>Comentário no Facebook</span></p>
       </figure>
-      </div>
-      <div class="slide">
-      <figure class="whatsapp">
-        <figcaption>“Achei que ia ser difícil fazer, mas é tudo bem explicado”</figcaption>
-        <img class="msg" src="assets/w/depo-luciana.webp" width="660" height="712" loading="lazy" alt="Mensagem de Luciana Pires">
-        <p class="quem"><img src="assets/w/depo-luciana-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Luciana Pires</b>Mensagem no WhatsApp</span></p>
-      </figure>
-      </div>
-      <div class="slide">
       <figure class="facebook">
         <figcaption>“As receitas são fáceis de fazer, tudo bem explicado”</figcaption>
         <img class="msg" src="assets/w/depo-celia.webp" width="660" height="178" loading="lazy" alt="Mensagem de Célia Nori">
@@ -353,35 +349,19 @@ footer p+p{margin-top:8px}
         <img class="msg" src="assets/w/depo-carlos.webp" width="660" height="131" loading="lazy" alt="Mensagem de Carlos Eduardo">
         <p class="quem"><img src="assets/w/depo-carlos-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Carlos Eduardo</b>Comentário no Facebook</span></p>
       </figure>
-      </div>
-      <div class="slide">
-      <figure class="whatsapp">
-        <figcaption>“Explica de um jeito simples e a gente entende direitinho”</figcaption>
-        <img class="msg" src="assets/w/depo-nair.webp" width="663" height="596" loading="lazy" alt="Mensagem de Dona Nair">
-        <p class="quem"><img src="assets/w/depo-nair-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Dona Nair</b>Mensagem no WhatsApp</span></p>
-      </figure>
-      </div>
-      <div class="slide">
-      <figure class="facebook">
-        <figcaption>“As receitas são simples, com coisas que a gente já tem em casa”</figcaption>
-        <img class="msg" src="assets/w/depo-lurdes.webp" width="660" height="186" loading="lazy" alt="Mensagem de Dona Lurdes Ferreira">
-        <p class="quem"><img src="assets/w/depo-lurdes-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Dona Lurdes Ferreira</b>Comentário no Facebook</span></p>
-      </figure>
       <figure class="facebook">
         <figcaption>“Gente, esse livro é top!”</figcaption>
         <img class="msg" src="assets/w/depo-eliane.webp" width="660" height="223" loading="lazy" alt="Mensagem de Eliane Moreira">
         <p class="quem"><img src="assets/w/depo-eliane-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Eliane Moreira</b>Comentário no Facebook</span></p>
       </figure>
-      </div>
-      <div class="slide">
-      <figure class="whatsapp">
-        <figcaption>“Comecei a fazer as tinturas aqui em casa e gostei mto”</figcaption>
-        <img class="msg" src="assets/w/depo-sueli.webp" width="660" height="780" loading="lazy" alt="Mensagem de Sueli Martins">
-        <p class="quem"><img src="assets/w/depo-sueli-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Sueli Martins</b>Mensagem no WhatsApp</span></p>
+      <figure class="facebook">
+        <figcaption>“As receitas são simples”</figcaption>
+        <img class="msg" src="assets/w/depo-lurdes.webp" width="660" height="186" loading="lazy" alt="Mensagem de Dona Lurdes Ferreira">
+        <p class="quem"><img src="assets/w/depo-lurdes-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Dona Lurdes Ferreira</b>Comentário no Facebook</span></p>
       </figure>
       </div>
+      <div class="setas"><button type="button" aria-label="Anterior" data-mover="-1">‹</button><button type="button" aria-label="Próximo" data-mover="1">›</button></div>
     </div>
-    <div class="setas"><button type="button" aria-label="Depoimento anterior" data-mover="-1">‹</button><button type="button" aria-label="Próximo depoimento" data-mover="1">›</button></div>
   </div>
 </section>
 
@@ -633,8 +613,8 @@ $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (wind
 
 // Depoimentos: setas
 $$('[data-mover]').forEach(b => b.addEventListener('click', () => {
-  const c = $('#carrossel'), f = c.querySelector('.slide');
-  if (f) c.scrollBy({ left: +b.dataset.mover * (f.offsetWidth + 14), behavior: calmo ? 'auto' : 'smooth' });
+  const c = b.closest('.grupo').querySelector('.carrossel'), f = c.querySelector('figure');
+  c.scrollBy({ left: Number(b.dataset.mover) * (f.offsetWidth + 14), behavior: calmo ? 'auto' : 'smooth' });
 }));
 
 // Barra fixa de compra (celular): aparece depois que o primeiro botão sai da tela,
