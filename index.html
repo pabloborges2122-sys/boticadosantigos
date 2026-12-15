@@ -140,10 +140,36 @@ mark{color:var(--verm);background:linear-gradient(transparent 60%,var(--marca) 6
 .carrossel::-webkit-scrollbar{display:none}
 .carrossel figure{flex:0 0 84%;max-width:340px;scroll-snap-align:center;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:8px;box-shadow:var(--sombra)}
 .carrossel img{width:100%;border-radius:12px}
-.carrossel figure:nth-child(-n+4) img{aspect-ratio:4/5;object-fit:cover;object-position:top}
-.carrossel figure:nth-child(n+5) img{max-height:340px;object-fit:cover;object-position:top}
 .setas{display:flex;justify-content:center;gap:16px;margin-top:10px}
 .setas button{width:50px;height:50px;border-radius:50%;border:1px solid var(--linha);background:#fff;color:var(--tinta);font-size:28px;line-height:1;cursor:pointer;box-shadow:var(--sombra)}
+
+/* topo curto (15/12): título, imagem, preço e botão cabem na primeira tela do celular */
+.hero{padding:16px 0 30px}
+.hero h1{font-size:clamp(25px,7.1vw,40px)}
+.hero .sub{font-size:clamp(16px,4.3vw,19px);line-height:1.4;margin-top:8px}
+.hero .capa{margin-top:14px}
+.hero .capa a{border-radius:18px}
+.hero .capa img{aspect-ratio:16/9;object-fit:cover;object-position:50% 12%}
+.hero .acao{margin-top:14px}
+
+/* depoimentos em destaque (15/12) */
+.depo{background:radial-gradient(ellipse 100% 55% at 50% 0%,#1f4a33,#12301f 75%);padding:40px 0 44px;overflow:hidden}
+.depo h2{color:#fff;text-wrap:balance}
+.depo mark{color:var(--marca);background:none}
+.depo .sub{color:#d5e3d8;font-size:17px;margin-top:10px}
+.estrelas{display:flex;justify-content:center;gap:6px;margin-bottom:14px}
+.estrelas svg{width:38px;height:38px;fill:#ffc72e;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
+.depo .carrossel{align-items:flex-start}
+.depo .slide{flex:0 0 88%;max-width:400px;scroll-snap-align:center;display:grid;gap:14px}
+.depo .carrossel figure{max-width:none;border:0;padding:20px 14px 16px;box-shadow:0 18px 34px -16px rgba(0,0,0,.6)}
+.depo figcaption{font-family:var(--titulo);font-weight:900;font-size:21px;line-height:1.2;color:var(--verde-esc);padding:0 4px 14px}
+.depo .carrossel .facebook .msg{background:#ededf1;padding:8px 4px}
+.depo .carrossel .msg{width:100%;height:auto;max-height:none;aspect-ratio:auto;border-radius:14px;border:1px solid #e6e6e6}
+.quem{display:flex;align-items:center;gap:12px;margin-top:14px;padding:0 4px}
+.quem img{flex:none;width:52px;height:52px;border-radius:50%}
+.carrossel .quem img{width:52px;border-radius:50%}
+.quem span{font-size:14px;line-height:1.35;color:var(--tinta-2)}
+.quem b{display:block;font-size:17px;color:var(--tinta)}
 
 /* usos */
 .usos{display:grid;gap:10px;margin-top:24px}
@@ -268,16 +294,9 @@ footer p+p{margin-top:8px}
 <!-- 1. FAIXA VERMELHA FIXA COM O RELÓGIO (pedido do usuário em 10/12; vira à meia-noite) -->
 <div class="faixa" id="faixa" role="note">⏰ Oferta disponível só hoje nesta página · <span class="am" id="faixaData"></span> · termina em <span class="am rel" id="faixaRel">--:--:--</span></div>
 
-<!-- 2. TEXTO PASSANDO -->
-<div class="corre" aria-hidden="true"><div class="corre-trilho">
-  <span>64 tinturas e garrafadas<i>✦</i>A medida certa de cada vidrinho<i>✦</i>Quem pode e quem não pode<i>✦</i>Acesso na hora no celular<i>✦</i>Garantia de 7 dias<i>✦</i></span>
-  <span>64 tinturas e garrafadas<i>✦</i>A medida certa de cada vidrinho<i>✦</i>Quem pode e quem não pode<i>✦</i>Acesso na hora no celular<i>✦</i>Garantia de 7 dias<i>✦</i></span>
-</div></div>
-
 <!-- 3. TOPO -->
 <header class="hero" id="topo">
   <div class="wrap">
-    <span class="eyebrow">A Botica dos Antigos</span>
     <h1>Transforme as plantas do seu quintal em <mark>64 tinturas e garrafadas</mark> dos antigos</h1>
     <p class="sub">O guia do Seu Antônio com <b>a medida certa</b>, <b>o passo a passo</b> e <b>quem pode e quem não pode</b> tomar cada vidrinho.</p>
     <div class="capa">
@@ -285,27 +304,88 @@ footer p+p{margin-top:8px}
     </div>
     <div class="acao">
       <a class="btn" id="cta-topo" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="topo">Quero minha Botica agora<small>por R$ <span data-preco="completo">37,00</span> · pagamento único</small></a>
-      <p class="oks"><span>Pagamento único</span><span>Chega no seu e-mail</span><span>7 dias de garantia</span></p>
+      <p class="oks"><span>Chega no seu e-mail</span><span>7 dias de garantia</span></p>
     </div>
-
-    <span class="eyebrow depo-tit" id="depoimentos">Quem já está fazendo</span>
-    <h2>O que estão dizendo</h2>
-    <div class="carrossel" id="carrossel">
-      <figure><img src="assets/w/depoimento-01.webp" width="720" height="1279" loading="lazy" alt="Depoimento de cliente da Botica 1"></figure>
-      <figure><img src="assets/w/depoimento-02.webp" width="720" height="1279" loading="lazy" alt="Depoimento de cliente da Botica 2"></figure>
-      <figure><img src="assets/w/depoimento-03.webp" width="720" height="1279" loading="lazy" alt="Depoimento de cliente da Botica 3"></figure>
-      <figure><img src="assets/w/depoimento-04.webp" width="720" height="1279" loading="lazy" alt="Depoimento de cliente da Botica 4"></figure>
-      <figure><img src="assets/w/depoimento-05.webp" width="509" height="489" loading="lazy" alt="Depoimento de cliente da Botica 5"></figure>
-      <figure><img src="assets/w/depoimento-06.webp" width="301" height="334" loading="lazy" alt="Depoimento de cliente da Botica 6"></figure>
-      <figure><img src="assets/w/depoimento-07.webp" width="307" height="247" loading="lazy" alt="Depoimento de cliente da Botica 7"></figure>
-      <figure><img src="assets/w/depoimento-08.webp" width="520" height="509" loading="lazy" alt="Depoimento de cliente da Botica 8"></figure>
-      <figure><img src="assets/w/depoimento-10.webp" width="520" height="239" loading="lazy" alt="Depoimento de cliente da Botica 10"></figure>
-    </div>
-    <div class="setas"><button type="button" aria-label="Depoimento anterior" data-mover="-1">‹</button><button type="button" aria-label="Próximo depoimento" data-mover="1">›</button></div>
   </div>
 </header>
 
-<!-- 4. O ARMÁRIO (depoimentos foram para o topo em 13/12) -->
+<!-- 4. DEPOIMENTOS (15/12: recortes maiores, seção própria em destaque) -->
+<section class="depo" id="depoimentos">
+  <div class="wrap">
+    <div class="estrelas" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg></div>
+    <h2>Quem já fez o primeiro vidrinho <mark>conta como foi</mark></h2>
+    <p class="sub">Mensagens que chegaram no WhatsApp e nos comentários. Arraste para o lado e leia.</p>
+    <div class="carrossel" id="carrossel">
+      <div class="slide">
+      <figure class="whatsapp">
+        <figcaption>“Tá bem explicadinho e dá pra fazer sem medo”</figcaption>
+        <img class="msg" src="assets/w/depo-vanessa.webp" width="663" height="526" loading="lazy" alt="Mensagem de Vanessa Rocha">
+        <p class="quem"><img src="assets/w/depo-vanessa-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Vanessa Rocha</b>Mensagem no WhatsApp</span></p>
+      </figure>
+      </div>
+      <div class="slide">
+      <figure class="facebook">
+        <figcaption>“Já fiz a tintura de alecrim e a de gengibre”</figcaption>
+        <img class="msg" src="assets/w/depo-maria.webp" width="660" height="216" loading="lazy" alt="Mensagem de Maria de Lourdes Silva">
+        <p class="quem"><img src="assets/w/depo-maria-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Maria de Lourdes Silva</b>Comentário no Facebook</span></p>
+      </figure>
+      <figure class="facebook">
+        <figcaption>“Já fiz umas 3 receitas aqui em casa e todas deram certo”</figcaption>
+        <img class="msg" src="assets/w/depo-joao.webp" width="660" height="134" loading="lazy" alt="Mensagem de João Batista Ferreira">
+        <p class="quem"><img src="assets/w/depo-joao-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>João Batista Ferreira</b>Comentário no Facebook</span></p>
+      </figure>
+      </div>
+      <div class="slide">
+      <figure class="whatsapp">
+        <figcaption>“Achei que ia ser difícil fazer, mas é tudo bem explicado”</figcaption>
+        <img class="msg" src="assets/w/depo-luciana.webp" width="660" height="712" loading="lazy" alt="Mensagem de Luciana Pires">
+        <p class="quem"><img src="assets/w/depo-luciana-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Luciana Pires</b>Mensagem no WhatsApp</span></p>
+      </figure>
+      </div>
+      <div class="slide">
+      <figure class="facebook">
+        <figcaption>“As receitas são fáceis de fazer, tudo bem explicado”</figcaption>
+        <img class="msg" src="assets/w/depo-celia.webp" width="660" height="178" loading="lazy" alt="Mensagem de Célia Nori">
+        <p class="quem"><img src="assets/w/depo-celia-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Célia Nori</b>Comentário no Facebook</span></p>
+      </figure>
+      <figure class="facebook">
+        <figcaption>“Chegou certinho no meu e-mail”</figcaption>
+        <img class="msg" src="assets/w/depo-carlos.webp" width="660" height="131" loading="lazy" alt="Mensagem de Carlos Eduardo">
+        <p class="quem"><img src="assets/w/depo-carlos-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Carlos Eduardo</b>Comentário no Facebook</span></p>
+      </figure>
+      </div>
+      <div class="slide">
+      <figure class="whatsapp">
+        <figcaption>“Explica de um jeito simples e a gente entende direitinho”</figcaption>
+        <img class="msg" src="assets/w/depo-nair.webp" width="663" height="596" loading="lazy" alt="Mensagem de Dona Nair">
+        <p class="quem"><img src="assets/w/depo-nair-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Dona Nair</b>Mensagem no WhatsApp</span></p>
+      </figure>
+      </div>
+      <div class="slide">
+      <figure class="facebook">
+        <figcaption>“As receitas são simples, com coisas que a gente já tem em casa”</figcaption>
+        <img class="msg" src="assets/w/depo-lurdes.webp" width="660" height="186" loading="lazy" alt="Mensagem de Dona Lurdes Ferreira">
+        <p class="quem"><img src="assets/w/depo-lurdes-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Dona Lurdes Ferreira</b>Comentário no Facebook</span></p>
+      </figure>
+      <figure class="facebook">
+        <figcaption>“Gente, esse livro é top!”</figcaption>
+        <img class="msg" src="assets/w/depo-eliane.webp" width="660" height="223" loading="lazy" alt="Mensagem de Eliane Moreira">
+        <p class="quem"><img src="assets/w/depo-eliane-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Eliane Moreira</b>Comentário no Facebook</span></p>
+      </figure>
+      </div>
+      <div class="slide">
+      <figure class="whatsapp">
+        <figcaption>“Comecei a fazer as tinturas aqui em casa e gostei mto”</figcaption>
+        <img class="msg" src="assets/w/depo-sueli.webp" width="660" height="780" loading="lazy" alt="Mensagem de Sueli Martins">
+        <p class="quem"><img src="assets/w/depo-sueli-foto.webp" width="52" height="52" loading="lazy" alt=""><span><b>Sueli Martins</b>Mensagem no WhatsApp</span></p>
+      </figure>
+      </div>
+    </div>
+    <div class="setas"><button type="button" aria-label="Depoimento anterior" data-mover="-1">‹</button><button type="button" aria-label="Próximo depoimento" data-mover="1">›</button></div>
+  </div>
+</section>
+
+<!-- 4b. O ARMÁRIO -->
 <section class="creme">
   <div class="wrap">
     <span class="eyebrow">Como a vó fazia</span>
@@ -363,41 +443,6 @@ footer p+p{margin-top:8px}
   </div>
 </section>
 
-<!-- 7. PRESENTES -->
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Garantindo hoje</span>
-    <h2>Você ainda ganha <mark>4 presentes</mark></h2>
-    <p class="sub">Dentro do mesmo acesso, sem baixar mais nada.</p>
-    <div class="capas-corre" aria-hidden="true"><div class="capas-trilho">
-      <img src="assets/w/capa-botica-64.webp" alt="" loading="lazy"><img src="assets/w/presente-1.webp" alt="" loading="lazy"><img src="assets/w/presente-2.webp" alt="" loading="lazy"><img src="assets/w/presente-3.webp" alt="" loading="lazy"><img src="assets/w/presente-4.webp" alt="" loading="lazy">
-      <img src="assets/w/capa-botica-64.webp" alt="" loading="lazy"><img src="assets/w/presente-1.webp" alt="" loading="lazy"><img src="assets/w/presente-2.webp" alt="" loading="lazy"><img src="assets/w/presente-3.webp" alt="" loading="lazy"><img src="assets/w/presente-4.webp" alt="" loading="lazy">
-    </div></div>
-    <div class="presentes">
-      <div class="presente"><div class="num"><small>PRESENTE</small><b>1</b></div><div><h3>A Farmacinha Sem Álcool</h3><p>A versão sem álcool dos vidrinhos: glicerito, oximel e mel de ervas, com quem pode usar o quê.</p><s>Valor normal: R$ 37,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
-      <div class="presente"><div class="num"><small>PRESENTE</small><b>2</b></div><div><h3>Do Quintal pro Vidrinho</h3><p>As 10 ervas mais fáceis de plantar em vaso: como plantar, colher e secar.</p><s>Valor normal: R$ 37,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
-      <div class="presente"><div class="num"><small>PRESENTE</small><b>3</b></div><div><h3>Vidrinhos de Presente</h3><p>Sal de ervas, açúcar de canela, escalda-pés e sachê: presentes feitos à mão para o Natal.</p><s>Valor normal: R$ 29,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
-      <div class="presente"><div class="num"><small>PRESENTE</small><b>4</b></div><div><h3>Não Jogue Fora</h3><p>Casca de laranja, gengibre murcho, talo de erva: o que ia para o lixo vira vidrinho e tempero.</p><s>Valor normal: R$ 27,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
-    </div>
-    <div class="acao">
-      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="presentes">Quero os 4 presentes<small>junto com as 64 receitas, por R$ <span data-preco="completo">37,00</span></small></a>
-    </div>
-  </div>
-</section>
-
-<!-- 8. O QUE ACONTECE DEPOIS -->
-<section class="creme" id="etapas">
-  <div class="wrap">
-    <span class="eyebrow">Depois da compra</span>
-    <h2>O que acontece <mark>depois que você garante</mark></h2>
-    <ol class="etapas">
-      <li><small>Hoje, em 5 minutos</small><h3>O acesso chega no seu <span style="white-space:nowrap">e-mail.</span></h3><p>Abra no celular, marque os remédios que você toma e ponha o primeiro vidrinho de molho.</p><figure><img src="assets/w/etapa-1.webp" width="800" height="1000" alt="Mulher sorrindo com o livro aberto no celular" loading="lazy"></figure></li>
-      <li><small>Em 15 dias</small><h3>O primeiro vidrinho fica pronto.</h3><p>O livro avisa o dia de coar. Enquanto isso, os próximos já estão de molho.</p><figure><img src="assets/w/etapa-2.webp" width="800" height="1066" alt="Mulher com uma cesta de vidrinhos rotulados" loading="lazy"></figure></li>
-      <li><small>Em 1 a 2 meses</small><h3>A botica montada, e a família percebe.</h3><p>Almoço pesado, perna cansada: você abre o armário e sabe o que fazer, como a vó sabia.</p><figure><img src="assets/w/etapa-3.webp" width="800" height="600" alt="Avó pingando gotas na xícara da neta" loading="lazy"></figure></li>
-    </ol>
-  </div>
-</section>
-
 <!-- 9. OFERTA -->
 <section class="oferta" id="oferta">
   <div class="wrap">
@@ -446,6 +491,41 @@ footer p+p{margin-top:8px}
       <h2>Garantia incondicional de 7 dias</h2>
       <p>Abra o livro e faça o seu primeiro vidrinho. Se em 7 dias achar que não é para você, é só pedir e <b>devolvemos 100% do seu dinheiro</b>, sem perguntas.</p>
     </div>
+  </div>
+</section>
+
+<!-- 7. PRESENTES -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Garantindo hoje</span>
+    <h2>Você ainda ganha <mark>4 presentes</mark></h2>
+    <p class="sub">Dentro do mesmo acesso, sem baixar mais nada.</p>
+    <div class="capas-corre" aria-hidden="true"><div class="capas-trilho">
+      <img src="assets/w/capa-botica-64.webp" alt="" loading="lazy"><img src="assets/w/presente-1.webp" alt="" loading="lazy"><img src="assets/w/presente-2.webp" alt="" loading="lazy"><img src="assets/w/presente-3.webp" alt="" loading="lazy"><img src="assets/w/presente-4.webp" alt="" loading="lazy">
+      <img src="assets/w/capa-botica-64.webp" alt="" loading="lazy"><img src="assets/w/presente-1.webp" alt="" loading="lazy"><img src="assets/w/presente-2.webp" alt="" loading="lazy"><img src="assets/w/presente-3.webp" alt="" loading="lazy"><img src="assets/w/presente-4.webp" alt="" loading="lazy">
+    </div></div>
+    <div class="presentes">
+      <div class="presente"><div class="num"><small>PRESENTE</small><b>1</b></div><div><h3>A Farmacinha Sem Álcool</h3><p>A versão sem álcool dos vidrinhos: glicerito, oximel e mel de ervas, com quem pode usar o quê.</p><s>Valor normal: R$ 37,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
+      <div class="presente"><div class="num"><small>PRESENTE</small><b>2</b></div><div><h3>Do Quintal pro Vidrinho</h3><p>As 10 ervas mais fáceis de plantar em vaso: como plantar, colher e secar.</p><s>Valor normal: R$ 37,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
+      <div class="presente"><div class="num"><small>PRESENTE</small><b>3</b></div><div><h3>Vidrinhos de Presente</h3><p>Sal de ervas, açúcar de canela, escalda-pés e sachê: presentes feitos à mão para o Natal.</p><s>Valor normal: R$ 29,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
+      <div class="presente"><div class="num"><small>PRESENTE</small><b>4</b></div><div><h3>Não Jogue Fora</h3><p>Casca de laranja, gengibre murcho, talo de erva: o que ia para o lixo vira vidrinho e tempero.</p><s>Valor normal: R$ 27,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
+    </div>
+    <div class="acao">
+      <a class="btn" href="https://go.perfectpay.com.br/PPU38CQHULB" data-checkout="completo" data-cta="presentes">Quero os 4 presentes<small>junto com as 64 receitas, por R$ <span data-preco="completo">37,00</span></small></a>
+    </div>
+  </div>
+</section>
+
+<!-- 8. O QUE ACONTECE DEPOIS -->
+<section class="creme" id="etapas">
+  <div class="wrap">
+    <span class="eyebrow">Depois da compra</span>
+    <h2>O que acontece <mark>depois que você garante</mark></h2>
+    <ol class="etapas">
+      <li><small>Hoje, em 5 minutos</small><h3>O acesso chega no seu <span style="white-space:nowrap">e-mail.</span></h3><p>Abra no celular, marque os remédios que você toma e ponha o primeiro vidrinho de molho.</p><figure><img src="assets/w/etapa-1.webp" width="800" height="1000" alt="Mulher sorrindo com o livro aberto no celular" loading="lazy"></figure></li>
+      <li><small>Em 15 dias</small><h3>O primeiro vidrinho fica pronto.</h3><p>O livro avisa o dia de coar. Enquanto isso, os próximos já estão de molho.</p><figure><img src="assets/w/etapa-2.webp" width="800" height="1066" alt="Mulher com uma cesta de vidrinhos rotulados" loading="lazy"></figure></li>
+      <li><small>Em 1 a 2 meses</small><h3>A botica montada, e a família percebe.</h3><p>Almoço pesado, perna cansada: você abre o armário e sabe o que fazer, como a vó sabia.</p><figure><img src="assets/w/etapa-3.webp" width="800" height="600" alt="Avó pingando gotas na xícara da neta" loading="lazy"></figure></li>
+    </ol>
   </div>
 </section>
 
@@ -553,7 +633,7 @@ $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (wind
 
 // Depoimentos: setas
 $$('[data-mover]').forEach(b => b.addEventListener('click', () => {
-  const c = $('#carrossel'), f = c.querySelector('figure');
+  const c = $('#carrossel'), f = c.querySelector('.slide');
   if (f) c.scrollBy({ left: +b.dataset.mover * (f.offsetWidth + 14), behavior: calmo ? 'auto' : 'smooth' });
 }));
 
