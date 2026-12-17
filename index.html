@@ -570,10 +570,24 @@ footer p+p{margin-top:8px}
 const CONFIG = {
   precos: { completo: "37,00", antigo: "197,00" },
   checkout: { completo: "https://go.perfectpay.com.br/PPU38CQHULB" },
+  // Teste de checkout (17/12): metade das visitas vai para a Ticto, metade fica na PerfectPay.
+  // Cada visitante fica sempre no mesmo checkout. Para forcar: ?gw=ticto ou ?gw=perfectpay
+  checkoutTicto: "https://checkout.ticto.app/O7765DA1D",
+  partTicto: 0.5,
   suporte: "",
 };
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Sorteio do checkout (fica salvo no aparelho)
+const GW = (() => {
+  let g = (new URLSearchParams(location.search).get('gw') || '').toLowerCase();
+  if (g !== 'ticto' && g !== 'perfectpay') { try { g = localStorage.getItem('botica_gw') || ''; } catch (e) {} }
+  if (g !== 'ticto' && g !== 'perfectpay') g = Math.random() < CONFIG.partTicto ? 'ticto' : 'perfectpay';
+  try { localStorage.setItem('botica_gw', g); } catch (e) {}
+  if (g === 'ticto') CONFIG.checkout.completo = CONFIG.checkoutTicto;
+  return g;
+})();
+try { window.clarity && clarity('set', 'checkout', GW); } catch (e) {}
 const num = v => parseFloat(String(v).replace('.', '').replace(',', '.'));
 
 $$('[data-preco]').forEach(el => { const v = CONFIG.precos[el.dataset.preco]; if (v) el.textContent = v; });
@@ -593,7 +607,7 @@ const track = (ev, data) => {
   } catch (e) {}
 };
 $$('[data-checkout]').forEach(a => a.addEventListener('click', () => {
-  track('InitiateCheckout', { value: num(CONFIG.precos[a.dataset.checkout]), currency: 'BRL', content_name: a.dataset.checkout });
+  track('InitiateCheckout', { value: num(CONFIG.precos[a.dataset.checkout]), currency: 'BRL', content_name: a.dataset.checkout, content_category: GW });
 }));
 $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (window.clarity) clarity('event', 'cta_' + a.dataset.cta); } catch (e) {} }));
 
@@ -652,5 +666,7 @@ if (CONFIG.suporte) { const sup = $('#suporte'), a = sup.querySelector('a'); a.h
   io.observe(of);
 })();
 </script>
+<!-- Ticto Echo: repassa as UTMs do anuncio para os links de checkout -->
+<script src="https://echo.ticto.app/ticto-echo.min.js" defer></script>
 </body>
 </html>
