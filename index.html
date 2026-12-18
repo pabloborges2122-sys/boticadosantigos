@@ -6,7 +6,7 @@
 <title>A Botica dos Antigos | 64 tinturas e garrafadas com a medida certa</title>
 <meta name="description" content="64 tinturas e garrafadas dos antigos, com a medida certa e os cuidados de cada vidrinho. Livro digital no celular, com versão sem álcool e 4 presentes.">
 <meta name="theme-color" content="#b81f1a">
-<link rel="preload" as="image" href="assets/w/imagem-topo-head-v4-1200.webp" imagesrcset="assets/w/imagem-topo-head-v4-600.webp 600w, assets/w/imagem-topo-head-v4-900.webp 900w, assets/w/imagem-topo-head-v4-1200.webp 1200w" imagesizes="(min-width: 600px) 524px, calc(100vw - 36px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/w/topo-transparente-900.webp" imagesrcset="assets/w/topo-transparente-600.webp 600w, assets/w/topo-transparente-900.webp 900w, assets/w/topo-transparente-1200.webp 1200w" imagesizes="(min-width: 600px) 560px, 100vw">
 <!-- Sem animação de entrada: a página inteira aparece de uma vez (antes as seções ficavam invisíveis até rolar) -->
 
 <!-- Filtro de erro do navegador do Facebook/Instagram no Android: o app injeta um código próprio que chama postMessage
@@ -123,11 +123,14 @@ mark{color:var(--verm);background:linear-gradient(transparent 60%,var(--marca) 6
 .check li::before{content:"";flex:none;width:24px;height:24px;margin-top:1px;border-radius:50%;background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
 
 /* topo */
-.hero{padding:30px 0 44px;background:linear-gradient(180deg,#fff 0%,var(--branco) 100%)}
+.hero{padding:26px 0 6px;background:linear-gradient(180deg,#fff 0%,#fdf6e6 60%,var(--creme) 100%)}
 .hero h1{text-align:center}
-.capa{position:relative;margin:26px 0 0}
-.capa a{display:block;border-radius:22px;overflow:hidden;box-shadow:0 22px 44px -18px rgba(40,22,4,.55)}
-.capa img{width:100%;height:auto;aspect-ratio:1/1}
+.capa{position:relative;margin:14px -18px 0}
+.capa a{display:block}
+.capa img{width:100%;height:auto;aspect-ratio:1200/1230}
+@media(min-width:600px){.capa img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%);mask-image:linear-gradient(90deg,transparent,#000 6%)}}
+#usos{padding-top:34px}
+#usos,#oferta{scroll-margin-top:var(--alt-faixa,58px)}
 .selo-preco{position:absolute;top:-14px;right:-6px;width:96px;height:96px;border-radius:50%;background:var(--verm-2);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--titulo);font-weight:900;line-height:1;transform:rotate(8deg);box-shadow:0 10px 22px -6px rgba(150,20,10,.6);border:3px solid #fff;pointer-events:none}
 .selo-preco small{font-size:15px}
 .selo-preco b{font-size:27px;letter-spacing:-.02em}
@@ -301,17 +304,13 @@ footer p+p{margin-top:8px}
     <h1>Transforme as plantas do seu quintal em <mark>64 tinturas e garrafadas</mark> dos antigos</h1>
     <p class="sub">O guia do Seu Antônio com <b>a medida certa</b>, <b>o passo a passo</b> e <b>quem pode e quem não pode</b> tomar cada vidrinho.</p>
     <div class="capa">
-      <a href="https://checkout.ticto.app/O7765DA1D" data-checkout="completo" data-cta="imagem-topo" aria-label="Quero a Botica dos Antigos por R$ 37,00"><img src="assets/w/imagem-topo-head-v4-1200.webp" srcset="assets/w/imagem-topo-head-v4-600.webp 600w, assets/w/imagem-topo-head-v4-900.webp 900w, assets/w/imagem-topo-head-v4-1200.webp 1200w" sizes="(min-width: 600px) 524px, calc(100vw - 36px)" width="1200" height="1200" alt="O livro A Botica dos Antigos com os 4 presentes" fetchpriority="high"></a>
-    </div>
-    <div class="acao">
-      <a class="btn" id="cta-topo" href="https://checkout.ticto.app/O7765DA1D" data-checkout="completo" data-cta="topo">Quero minha Botica agora<small>por R$ <span data-preco="completo">37,00</span> · pagamento único</small></a>
-      <p class="oks"><span>Chega no seu e-mail</span><span>7 dias de garantia</span></p>
+      <a href="#usos" data-cta="imagem-topo" aria-label="Ver para que serve cada vidrinho"><img src="assets/w/topo-transparente-1200.webp" srcset="assets/w/topo-transparente-600.webp 600w, assets/w/topo-transparente-900.webp 900w, assets/w/topo-transparente-1200.webp 1200w" sizes="(min-width: 600px) 560px, 100vw" width="1200" height="1230" alt="Seu Antônio com um vidrinho de tintura na mão, o aplicativo A Botica dos Antigos no celular e os 4 presentes" fetchpriority="high"></a>
     </div>
   </div>
 </header>
 
 <!-- 5. USOS -->
-<section class="creme">
+<section class="creme" id="usos">
   <div class="wrap">
     <span class="eyebrow">Para cada incômodo</span>
     <h2>Tem um vidrinho <mark>para o seu dia a dia</mark></h2>
@@ -329,7 +328,7 @@ footer p+p{margin-top:8px}
       <div><b>Mosquito na varanda</b><em class="fora">só por fora</em></div>
     </div>
     <div class="acao">
-      <a class="btn" href="https://checkout.ticto.app/O7765DA1D" data-checkout="completo" data-cta="usos">Quero acessar as 64 receitas<small>R$ <span data-preco="completo">37,00</span> · acesso na hora</small></a>
+      <a class="btn" id="cta-topo" href="#oferta" data-cta="usos">Quero acessar as 64 receitas<small>veja tudo o que você leva</small></a>
     </div>
   </div>
 </section>
@@ -634,7 +633,7 @@ $$('[data-mover]').forEach(b => b.addEventListener('click', () => {
 // Barra fixa de compra (celular): aparece depois que o primeiro botão sai da tela,
 // some quando outro botão de compra está à vista ou no rodapé
 (function () {
-  const barra = $('#barraFixa'), topo = $('#cta-topo'), rodape = $('footer');
+  const barra = $('#barraFixa'), topo = $('#oferta'), rodape = $('footer');
   if (!barra || !topo || !('IntersectionObserver' in window)) return;
   const link = barra.querySelector('a'), mq = matchMedia('(max-width: 767px)');
   const vistos = new Set(); let noRodape = false, pedido = false;
@@ -658,6 +657,17 @@ $$('[data-mover]').forEach(b => b.addEventListener('click', () => {
 })();
 
 if (CONFIG.suporte) { const sup = $('#suporte'), a = sup.querySelector('a'); a.href = 'mailto:' + CONFIG.suporte; a.textContent = CONFIG.suporte; sup.hidden = false; }
+
+// Clique no botão que desce até a oferta (não conta como InitiateCheckout)
+$('#cta-topo').addEventListener('click', e => {
+  e.preventDefault();
+  const of = $('#oferta'), calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ir = b => scrollTo({ top: of.getBoundingClientRect().top + scrollY - $('#faixa').offsetHeight + 1, behavior: b });
+  ir(calmo ? 'auto' : 'smooth');
+  // as imagens do caminho carregam durante a descida: confere a posicao no fim
+  let y = -1, n = 0; const t = setInterval(() => { if (scrollY === y || ++n > 25) { clearInterval(t); if (Math.abs(of.getBoundingClientRect().top - $('#faixa').offsetHeight) > 6) ir('smooth'); } y = scrollY; }, 160);
+  try { window.clarity && clarity('event', 'desceu_para_oferta'); } catch (err) {}
+});
 
 // ViewContent quando a oferta aparece
 (function () {
