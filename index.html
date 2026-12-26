@@ -289,6 +289,16 @@ footer p+p{margin-top:8px}
 .barra-fixa .pr small{font-size:11px;font-weight:700;color:var(--tinta-3)}
 .barra-fixa .btn{flex:1;min-height:52px;font-size:15px;padding:8px 10px;box-shadow:0 4px 0 var(--verde-esc)}
 @media (min-width:768px){.barra-fixa{display:none}footer{padding-bottom:30px}}
+
+/* topo curto (25/12): botão e preço cabem na primeira tela do celular */
+@media (max-width:767px){
+  .faixa{font-size:clamp(11px,3.15vw,13px);letter-spacing:.01em;padding:7px 6px;white-space:nowrap}
+  .hero{padding-top:12px}
+  .hero .sub{font-size:clamp(15px,4.1vw,17px);margin-top:6px}
+  .hero .capa{margin-top:6px}
+  .hero .capa img{display:block;margin-inline:auto;width:clamp(250px,calc(100vh - 372px),calc(100vw - 8px));width:clamp(250px,calc(100svh - 372px),calc(100vw - 8px));height:auto}
+  .hero .acao{margin-top:8px}
+}
 </style>
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
@@ -302,13 +312,13 @@ footer p+p{margin-top:8px}
 <body>
 
 <!-- 1. FAIXA VERMELHA FIXA COM O RELÓGIO (pedido do usuário em 10/12; vira à meia-noite) -->
-<div class="faixa" id="faixa" role="note">⏰ Oferta disponível só hoje nesta página · <span class="am" id="faixaData"></span> · termina em <span class="am rel" id="faixaRel">--:--:--</span></div>
+<div class="faixa" id="faixa" role="note">⏰ Oferta só hoje · <span class="am" id="faixaData"></span> · termina em <span class="am rel" id="faixaRel">--:--:--</span></div>
 
 <!-- 3. TOPO -->
 <header class="hero" id="topo">
   <div class="wrap">
     <h1>Transforme as plantas do seu quintal em <mark>64 tinturas e garrafadas</mark> dos antigos</h1>
-    <p class="sub">O guia do Seu Antônio com <b>a medida certa</b>, <b>o passo a passo</b> e <b>quem pode e quem não pode</b> tomar cada vidrinho.</p>
+    <p class="sub"><b>A medida certa</b>, <b>o passo a passo</b> e <b>quem pode ou não</b> tomar cada vidrinho.</p>
     <div class="capa">
       <a href="#preco-oferta" data-desce data-cta="imagem-topo" aria-label="Ver a oferta da Botica dos Antigos"><img src="assets/w/topo-incomodos-1200.webp" srcset="assets/w/topo-incomodos-600.webp 600w, assets/w/topo-incomodos-900.webp 900w, assets/w/topo-incomodos-1200.webp 1200w" sizes="(min-width: 600px) 524px, calc(100vw - 8px)" width="1200" height="1200" alt="A Botica dos Antigos no celular, com vidrinhos para barriga estufada, sono que não chega, nervoso e junta dura, e os 4 presentes" fetchpriority="high"></a>
     </div>
@@ -635,7 +645,7 @@ $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (wind
   const tick = () => {
     const agora = new Date(), fim = new Date(agora); fim.setHours(24, 0, 0, 0);
     const s = Math.max(0, Math.floor((fim - agora) / 1000));
-    d.textContent = dois(agora.getDate()) + '/' + dois(agora.getMonth() + 1) + '/' + agora.getFullYear();
+    d.textContent = dois(agora.getDate()) + '/' + dois(agora.getMonth() + 1) + '/' + agora.getFullYear(); d.textContent = d.textContent.slice(0, 5);
     r.textContent = dois(Math.floor(s / 3600)) + ':' + dois(Math.floor(s % 3600 / 60)) + ':' + dois(s % 60);
   };
   tick(); setInterval(tick, 1000);
