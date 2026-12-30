@@ -299,6 +299,18 @@ footer p+p{margin-top:8px}
   .hero .capa img{display:block;margin-inline:auto;width:clamp(250px,calc(100vh - 372px),calc(100vw - 8px));width:clamp(250px,calc(100svh - 372px),calc(100vw - 8px));height:auto}
   .hero .acao{margin-top:8px}
 }
+
+/* título em citação (29/12) */
+.hero .assina{display:block;text-align:center;font-size:15px;font-weight:700;color:var(--tinta-2);margin-top:4px}
+@media (max-width:767px){
+  .hero h1{font-size:clamp(22px,6.5vw,28px)}
+  .hero .assina{font-size:13px;margin-top:3px}
+  .hero .sub{margin-top:4px;line-height:1.35}
+  .hero .capa img{width:clamp(185px,calc(100vh - 402px),calc(100vw - 8px));width:clamp(185px,calc(100svh - 402px),calc(100vw - 8px))}
+}
+
+/* estrutura nova (29/12) */
+.brinde i{display:block;font-style:normal;font-weight:500;font-size:14px;line-height:1.35;margin-top:3px;letter-spacing:0;text-transform:none}
 </style>
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
@@ -317,8 +329,9 @@ footer p+p{margin-top:8px}
 <!-- 3. TOPO -->
 <header class="hero" id="topo">
   <div class="wrap">
-    <h1>Transforme as plantas do seu quintal em <mark>64 tinturas e garrafadas</mark> dos antigos</h1>
-    <p class="sub"><b>A medida certa</b>, <b>o passo a passo</b> e <b>quem pode ou não</b> tomar cada vidrinho.</p>
+    <h1>“Hoje eu tenho em casa a minha própria <mark>farmacinha natural de plantas medicinais</mark>!”</h1>
+    <p class="assina">Seu Antônio</p>
+    <p class="sub">Aprenda a transformar <b>alecrim, hortelã e folha de goiabeira</b> em gotinhas medicinais concentradas, <b>as tinturas</b>, que duram 1 ano.</p>
     <div class="capa">
       <a href="#preco-oferta" data-desce data-cta="imagem-topo" aria-label="Ver a oferta da Botica dos Antigos"><img src="assets/w/topo-incomodos-1200.webp" srcset="assets/w/topo-incomodos-600.webp 600w, assets/w/topo-incomodos-900.webp 900w, assets/w/topo-incomodos-1200.webp 1200w" sizes="(min-width: 600px) 524px, calc(100vw - 8px)" width="1200" height="1200" alt="A Botica dos Antigos no celular, com vidrinhos para barriga estufada, sono que não chega, nervoso e junta dura, e os 4 presentes" fetchpriority="high"></a>
     </div>
@@ -334,7 +347,7 @@ footer p+p{margin-top:8px}
   <div class="wrap">
     <span class="eyebrow">Para cada incômodo</span>
     <h2>Tem um vidrinho <mark>para o seu dia a dia</mark></h2>
-    <p class="sub">No livro, você toca no que está sentindo e vai direto ao vidrinho certo.</p>
+    <p class="sub"><b>Para quem gosta de planta e nunca fez uma tintura.</b> No livro, você toca no que está sentindo e vai direto ao vidrinho certo.</p>
     <figure class="usos-img"><img src="assets/w/usos-prateleira-900.webp" srcset="assets/w/usos-prateleira-600.webp 600w, assets/w/usos-prateleira-900.webp 900w, assets/w/usos-prateleira-1200.webp 1200w" sizes="(min-width: 600px) 524px, calc(100vw - 20px)" width="1200" height="792" loading="lazy" alt="Vidrinhos de tintura com rótulos: barriga pesada, queimação, gases, nervoso, sono e junta dura, e gotas caindo num copo d'água"></figure>
     <div class="usos-grupo">
       <p class="usos-tit"><span>Gotas na água</span></p>
@@ -359,6 +372,25 @@ footer p+p{margin-top:8px}
     <div class="acao">
       <a class="btn" href="https://checkout.ticto.app/O7765DA1D" data-checkout="completo" data-cta="usos">Quero acessar as 64 receitas<small>R$ <span data-preco="completo">37,00</span> · acesso na hora</small></a>
     </div>
+  </div>
+</section>
+
+<!-- 6. POR DENTRO (uma imagem só, sem carrossel) -->
+<section id="por-dentro">
+  <div class="wrap">
+    <span class="eyebrow">Tudo o que você vai receber</span>
+    <h2>Veja como é <mark>por dentro</mark></h2>
+    <figure class="mockup"><img src="assets/w/por-dentro.webp" width="1080" height="1080" alt="O livro aberto no celular: início, receita e ficha da planta" loading="lazy"></figure>
+    <span class="etiqueta">Acesso imediato</span>
+    <ul class="check">
+      <li>64 tinturas e garrafadas com a medida certa</li>
+      <li>Quem pode e quem não pode, em cada receita</li>
+      <li>Ache pelo que sente e vá direto ao vidrinho</li>
+      <li>Marque seus remédios e o livro avisa o que não combina</li>
+      <li>Lembra o dia de coar e a validade de cada vidrinho</li>
+      <li>75 rótulos prontos para imprimir</li>
+    </ul>
+    <p class="na-hora"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span>Você recebe tudo na hora, no seu e-mail, logo depois do pagamento. Abre no celular e dá para imprimir.</span></p>
   </div>
 </section>
 
@@ -417,39 +449,6 @@ footer p+p{margin-top:8px}
   </div>
 </section>
 
-<!-- 4b. O ARMÁRIO -->
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Como a vó fazia</span>
-    <h2>O vidrinho que a vó <mark>guardava no armário</mark></h2>
-    <figure class="foto-armario"><img src="assets/w/armario-vo.webp" width="900" height="675" alt="O armário de vidrinhos da vó" loading="lazy"></figure>
-    <ul class="check">
-      <li><span><b>Dura 1 ano</b> no armário, pronto para usar</span></li>
-      <li><span><b>10 segundos por dia:</b> umas gotas num copo d'água</span></li>
-      <li><span><b>Uma regra só:</b> 1 parte de erva para 5 de álcool</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- 6. POR DENTRO (uma imagem só, sem carrossel) -->
-<section class="creme" id="por-dentro">
-  <div class="wrap">
-    <span class="eyebrow">Tudo o que você vai receber</span>
-    <h2>Veja como é <mark>por dentro</mark></h2>
-    <figure class="mockup"><img src="assets/w/por-dentro.webp" width="1080" height="1080" alt="O livro aberto no celular: início, receita e ficha da planta" loading="lazy"></figure>
-    <span class="etiqueta">Acesso imediato</span>
-    <ul class="check">
-      <li>64 tinturas e garrafadas com a medida certa</li>
-      <li>Quem pode e quem não pode, em cada receita</li>
-      <li>Ache pelo que sente e vá direto ao vidrinho</li>
-      <li>Marque seus remédios e o livro avisa o que não combina</li>
-      <li>Lembra o dia de coar e a validade de cada vidrinho</li>
-      <li>75 rótulos prontos para imprimir</li>
-    </ul>
-    <p class="na-hora"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span>Você recebe tudo na hora, no seu e-mail, logo depois do pagamento. Abre no celular e dá para imprimir.</span></p>
-  </div>
-</section>
-
 <!-- 9. OFERTA -->
 <section class="oferta" id="oferta">
   <div class="wrap">
@@ -464,10 +463,10 @@ footer p+p{margin-top:8px}
         <li>64 tinturas e garrafadas com a medida certa</li>
         <li>Perfil de cuidado e 75 rótulos para imprimir</li>
       </ul>
-      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 1</small>A Farmacinha Sem Álcool</span><em>GRÁTIS</em></p>
-      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 2</small>Do Quintal pro Vidrinho</span><em>GRÁTIS</em></p>
-      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 3</small>Vidrinhos de Presente</span><em>GRÁTIS</em></p>
-      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 4</small>Não Jogue Fora</span><em>GRÁTIS</em></p>
+      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 1</small>A Farmacinha Sem Álcool<i>Glicerito, oximel e mel de ervas para quem não quer álcool.</i></span><em>GRÁTIS</em></p>
+      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 2</small>Do Quintal pro Vidrinho<i>As 10 ervas mais fáceis de plantar em vaso, colher e secar.</i></span><em>GRÁTIS</em></p>
+      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 3</small>Vidrinhos de Presente<i>Sal de ervas, escalda-pés e sachê feitos à mão.</i></span><em>GRÁTIS</em></p>
+      <p class="brinde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span><small>Presente 4</small>Não Jogue Fora<i>Casca de laranja e talo de erva viram vidrinho e tempero.</i></span><em>GRÁTIS</em></p>
       <ul class="check" style="margin-top:16px">
         <li>Acesso para sempre · pagamento único</li>
         <li>Garantia de 7 dias</li>
@@ -501,58 +500,8 @@ footer p+p{margin-top:8px}
   </div>
 </section>
 
-<!-- 7. PRESENTES -->
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Garantindo hoje</span>
-    <h2>Você ainda ganha <mark>4 presentes</mark></h2>
-    <p class="sub">Dentro do mesmo acesso, sem baixar mais nada.</p>
-    <div class="capas-corre" aria-hidden="true"><div class="capas-trilho">
-      <img src="assets/w/capa-botica-64.webp" alt="" loading="lazy"><img src="assets/w/presente-1.webp" alt="" loading="lazy"><img src="assets/w/presente-2.webp" alt="" loading="lazy"><img src="assets/w/presente-3.webp" alt="" loading="lazy"><img src="assets/w/presente-4.webp" alt="" loading="lazy">
-      <img src="assets/w/capa-botica-64.webp" alt="" loading="lazy"><img src="assets/w/presente-1.webp" alt="" loading="lazy"><img src="assets/w/presente-2.webp" alt="" loading="lazy"><img src="assets/w/presente-3.webp" alt="" loading="lazy"><img src="assets/w/presente-4.webp" alt="" loading="lazy">
-    </div></div>
-    <div class="presentes">
-      <div class="presente"><div class="num"><small>PRESENTE</small><b>1</b></div><div><h3>A Farmacinha Sem Álcool</h3><p>A versão sem álcool dos vidrinhos: glicerito, oximel e mel de ervas, com quem pode usar o quê.</p><s>Valor normal: R$ 37,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
-      <div class="presente"><div class="num"><small>PRESENTE</small><b>2</b></div><div><h3>Do Quintal pro Vidrinho</h3><p>As 10 ervas mais fáceis de plantar em vaso: como plantar, colher e secar.</p><s>Valor normal: R$ 37,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
-      <div class="presente"><div class="num"><small>PRESENTE</small><b>3</b></div><div><h3>Vidrinhos de Presente</h3><p>Sal de ervas, açúcar de canela, escalda-pés e sachê: presentes feitos à mão para dar em qualquer data.</p><s>Valor normal: R$ 29,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
-      <div class="presente"><div class="num"><small>PRESENTE</small><b>4</b></div><div><h3>Não Jogue Fora</h3><p>Casca de laranja, gengibre murcho, talo de erva: o que ia para o lixo vira vidrinho e tempero.</p><s>Valor normal: R$ 27,00</s><span class="gratis">HOJE: GRÁTIS</span></div></div>
-    </div>
-    <div class="acao">
-      <a class="btn" href="https://checkout.ticto.app/O7765DA1D" data-checkout="completo" data-cta="presentes">Quero os 4 presentes<small>junto com as 64 receitas, por R$ <span data-preco="completo">37,00</span></small></a>
-    </div>
-  </div>
-</section>
-
-<!-- 8. O QUE ACONTECE DEPOIS -->
-<section class="creme" id="etapas">
-  <div class="wrap">
-    <span class="eyebrow">Depois da compra</span>
-    <h2>O que acontece <mark>depois que você garante</mark></h2>
-    <ol class="etapas">
-      <li><small>Hoje, em 5 minutos</small><h3>O acesso chega no seu <span style="white-space:nowrap">e-mail.</span></h3><p>Abra no celular, marque os remédios que você toma e ponha o primeiro vidrinho de molho.</p><figure><img src="assets/w/etapa-1.webp" width="800" height="1000" alt="Mulher sorrindo com o livro aberto no celular" loading="lazy"></figure></li>
-      <li><small>Em 15 dias</small><h3>O primeiro vidrinho fica pronto.</h3><p>O livro avisa o dia de coar. Enquanto isso, os próximos já estão de molho.</p><figure><img src="assets/w/etapa-2.webp" width="800" height="1066" alt="Mulher com uma cesta de vidrinhos rotulados" loading="lazy"></figure></li>
-      <li><small>Em 1 a 2 meses</small><h3>A botica montada, e a família percebe.</h3><p>Almoço pesado, perna cansada: você abre o armário e sabe o que fazer, como a vó sabia.</p><figure><img src="assets/w/etapa-3b.webp" width="800" height="600" alt="Avó pingando gotas na xícara da neta, com o livro aberto no celular em cima da mesa" loading="lazy"></figure></li>
-    </ol>
-  </div>
-</section>
-
-<!-- 11. SEU ANTÔNIO (curto) -->
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Quem vai te ensinar</span>
-    <h2 style="margin-bottom:22px">Uma palavra do <mark>Seu Antônio</mark></h2>
-    <div class="antonio">
-      <img src="assets/w/antonio-alpendre.webp" width="700" height="875" alt="Seu Antônio sorrindo no alpendre de casa" loading="lazy">
-      <div>
-        <p>“Juntei neste livro aquele jeito que os antigos faziam, o jeito certo de fazer: a erva, a medida, os dias de molho. Tem a do joelho, a da barriga estufada, tudo com os cuidados certinhos. É o costume dos antigos, de volta à sua casa.”</p>
-        <p class="ass">Seu Antônio<small>autor de A Botica dos Antigos</small></p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- 12. FAQ -->
-<section class="creme">
+<section>
   <div class="wrap">
     <h2>Perguntas frequentes</h2>
     <div class="faq">
